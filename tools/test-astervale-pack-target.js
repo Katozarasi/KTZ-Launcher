@@ -59,6 +59,7 @@ for(const target of [
     assert.equal(inventory.loader, 'neoforge-' + target.loader)
     assert.equal(manifest.version, target.version)
     assert.equal(inventory.version, target.version)
+    assert.deepEqual(manifest.modFiles, inventory.files.filter(file => file.path.startsWith('mods/')))
     assert.equal(manifest.minimumLauncherVersion, '3.4.5-preview.1')
     const zipPath = path.join(buildRoot, target.version, manifest.fileName)
     const bytes = fs.readFileSync(zipPath)

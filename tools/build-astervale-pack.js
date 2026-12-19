@@ -276,6 +276,7 @@ function main(){
     manifest.url = `https://github.com/Katozarasi/KTZ-Launcher/releases/download/astervale-client-pack-${version}/${fileName}`
     manifest.size = zipSize
     manifest.sha256 = zipSha256
+    manifest.modFiles = nextInventory.files.filter(file => file.path.startsWith('mods/'))
     manifest.livePatch = null
     const options = fs.readFileSync(path.join(profile, 'options.txt'), 'utf8')
     const optionList = key => {

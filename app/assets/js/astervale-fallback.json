@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "packId": "astervale",
+  "version": "2.0.1",
+  "minecraftVersion": "26.3",
+  "loader": {
+    "type": "neoforge",
+    "version": "26.3.0.101"
+  },
+  "fileName": "astervale-client-pack-2.0.1.zip",
+  "url": "https://github.com/Katozarasi/KTZ-Launcher/releases/download/astervale-client-pack-2.0.1/astervale-client-pack-2.0.1.zip",
+  "minimumLauncherVersion": "3.4.5",
+  "sha256": "b1939f98840425103ff452ceb78601167fd9582d14f0643968650ee3b3b3adf0",
+  "size": 143836538,
+  "resourcePacks": [
+    {
+      "file": "SodiumTranslations.zip",
+      "incompatible": false
+    },
+    {
+      "file": "BorderLess Glass v1.zip",
+      "incompatible": false
+    },
+    {
+      "file": "Better-Leaves-9.6.zip",
+      "incompatible": false
+    },
+    {
+      "file": "Kato-Autumn-Travel-0.1.0-resourcepack.zip",
+      "incompatible": false
+    }
+  ],
+  "shaderPacks": [
+    {
+      "file": "BSL_v10.1.8.zip",
+      "optionsFile": "",
+      "enabled": false
+    },
+    {
+      "file": "ComplementaryReimagined_r5.9.3.zip",
+      "optionsFile": "",
+      "enabled": true
+    }
+  ],
+  "livePatch": null,
+  "changelog": [
+    "Minecraft 26.3과 NeoForge 26.3.0.101을 유지하고 모드 29개 중 13개를 갱신했습니다.",
+    "KatoUI 0.10.1에 게임 종료 시 글꼴 처리 충돌과 Emotecraft 연결 해제 오류에 대한 수정을 적용했습니다.",
+    "마을 상점의 구매·선택 판매·교환과 정산 전표를 개선하고 Shift+F 메뉴를 개편했습니다.",
+    "Simple Voice Chat을 2.6.28로 갱신했습니다. 음성채팅은 선택 사항이며 마이크 설정은 유지됩니다.",
+    "Sodium, Iris, Lithium, ImmediatelyFast, JourneyMap 등 그래픽과 지도 관련 모드를 갱신했습니다."
+  ],
+  "preserveClientPreferences": true,
+  "modFiles": [
+    {
+      "path": "mods/dreamdisplays-neoforge-26.3-1.9.4-esterveil.2-mc26.3.1.jar",
+      "size": 26196216,
+      "sha256": "256adc26e4b6e066184f98ba551a7947452de3ea65f391bea4bd00ee34163d03"
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.11+minecraft-26.3.0-neoforge.jar",
+      "size": 187068,
+      "sha256": "b328e382e4ad5cfdba28af30eb5792a680d7e6dc4112d6ad157a7ba5759d8bce"
+    },
+    {
+      "path": "mods/emotecraft-for-MC26.1-26.4-3.6.0-b.build.182.jar",
+      "size": 2351127,
+      "sha256": "32903265d8f91d5c21cf1b53a2a4c6472fbc869f142f70a579f386019e055773"
+    },
+    {
+      "path": "mods/entityculling-neoforge-1.12.3-mc26.3.jar",
+      "size": 1515209,
+      "sha256": "7c9b8c30f983d5a13e91cfcf3d3f157fc566668b1176562074f4d4a9e51e72ee"
+    },
+    {
+      "path": "mods/ferritecore-9.0.0-neoforge.jar",
+      "size": 71947,
+      "sha256": "a3292dadb1caf7ad220d3a4b68abff2ad58592ddd372160f9cf66c57d159b539"
+    },
+    {
+      "path": "mods/hangul-1.3.0-beta.11-ktz.26.3.0.101.1-neoforge.jar",
+      "size": 81867,
+      "sha256": "e3b84be91711fac92d2d618960d1eaa12306717a7d348566752d6cb0080c362c"
+    },
+    {
+      "path": "mods/Iceberg-26.3-neoforge-1.4.3.2.jar",
+      "size": 165630,
+      "sha256": "dc5ffd20a2dc1f582c21ecd48f117a68677dbcb7afb554bbcfbd1c1916d6a98c"
+    },
+    {
+      "path": "mods/ImmediatelyFast-NeoForge-1.17.2+26.3.jar",
+      "size": 118157,
+      "sha256": "0b205bbc103206e1beae38d289b599ca061c3e0236c99715f1f51d467e5360a1"
+    },
+    {
+      "path": "mods/iris-neoforge-1.12.3+mc26.3.jar",
+      "size": 3184514,
+      "sha256": "368430e3870eea6e6a19c33bf369dc00519364cd40abed9ef342a1e278891abf"
+    },
+    {
+      "path": "mods/journeymap-neoforge-26.3-6.0.12.jar",
+      "size": 4384504,
+      "sha256": "a7e99f17a397c3ca3629c5c2964fcb873ed32e8a9288d90c337152d8074a128e"
+    },
+    {
+      "path": "mods/KatoArtStudio-NeoForge-26.3-1.0.0-rc.4-mc26.3.1.jar",
+      "size": 596156,
+      "sha256": "9a1a6ceff6e531039e5deec7e2a9d7ee4a782ed359f7cbd2a02fa4d8d7bf62ce"
+    },
+    {
+      "path": "mods/KatoDialogue-Client-NeoForge-26.3-1.5.3-mc26.3.1.jar",
+      "size": 12060211,
+      "sha256": "83c26eb5f43bb3373a9ce31c20708c2eaee3785bd10788cef6577bcad86d4dc1"
+    },
+    {
+      "path": "mods/KatoFishingTrial-Client-NeoForge-26.3-0.6.4-mc26.3.1.jar",
+      "size": 167102,
+      "sha256": "e221bce98fb5e83fcb83f114c22e1c107e18b9bd31b3ad37e9f9f295512147e5"
+    },
+    {
+      "path": "mods/KatoQuest-Client-NeoForge-26.3-1.7.2-mc26.3.1.jar",
+      "size": 4724224,
+      "sha256": "c0286d5887ecc142a77b5883b0df3b9b528f771aa26bcd5950ffbda0ae3ecda5"
+    },
+    {
+      "path": "mods/KatoSmithing-Client-NeoForge-26.3-0.4.3-mc26.3.1.jar",
+      "size": 10882749,
+      "sha256": "7fa81f0e6781b348edebdc03c4f593cfe9ada05e4e4e69b5294da53defe8e9e5"
+    },
+    {
+      "path": "mods/KatoTaser-Client-NeoForge-26.3-0.1.1-mc26.3.1.jar",
+      "size": 45392,
+      "sha256": "3591dae9ecb948f6357b4daf8bdd6b2a981f7ec54194b7fe519380dbf57050c2"
+    },
+    {
+      "path": "mods/KatoTax-Client-NeoForge-26.3-0.2.1-mc26.3.1.jar",
+      "size": 5877917,
+      "sha256": "6025a13de0d9c31a3c37cda6842d63225803f0767b89f3b0233bb08308574ac0"
+    },
+    {
+      "path": "mods/KatoUI-NeoForge-26.3-0.10.1-mc26.3.1.jar",
+      "size": 24344777,
+      "sha256": "e73c1d742fcb829c85a0b98bbdfa5318c603e8816ec48e07fd4a24e99cccd38d"
+    },
+    {
+      "path": "mods/KatoWardrobe-Client-NeoForge-26.3-0.1.1-mc26.3.1.jar",
+      "size": 5798614,
+      "sha256": "6118c969342ef9caf99f5195ac89ef0d7dc4df7f92e8673291f4c6010251ea32"
+    },
+    {
+      "path": "mods/LegendaryTooltips-26.3-neoforge-1.6.3.jar",
+      "size": 63346,
+      "sha256": "2065b9a81c2a73b24829cedb9aab3887a0de7c271b133de857b3c0fe77f2ec2b"
+    },
+    {
+      "path": "mods/lithium-neoforge-0.26.6+mc26.3.jar",
+      "size": 913301,
+      "sha256": "ce634a4b0d060547ccc451c325d6b0d0f3546beab33915f63ab3b2788f58b4e8"
+    },
+    {
+      "path": "mods/MouseTweaks-neoforge-mc26.3-2.31.jar",
+      "size": 74133,
+      "sha256": "e9ec08badec2e36f875a6b001b456284a40e337f6f224e85c7373770bce8103f"
+    },
+    {
+      "path": "mods/PlayerAnimationLibMerged-1.3.1+mc.26.x.jar",
+      "size": 1496932,
+      "sha256": "22cdff52da8655583c4e1b01cc645c7a5945b54c45f2d60c91b490ce509c9c0d"
+    },
+    {
+      "path": "mods/Prism-26.3-neoforge-1.1.3.jar",
+      "size": 61255,
+      "sha256": "adab5bbda1147163c09b66732f3575bff0a943ee4e1e74655c2fdc7d69c614a6"
+    },
+    {
+      "path": "mods/skinlayers3d-neoforge-1.12.0-mc26.3.jar",
+      "size": 1882890,
+      "sha256": "7ac0342024a6f55ba92651d081dad6c65b808045b50b0ca570ec96362a4fc968"
+    },
+    {
+      "path": "mods/sodium-neoforge-0.9.4+mc26.3.jar",
+      "size": 1213088,
+      "sha256": "9410909a8010ce250005bfb671ea89e623e3553c64a2f47785aabc26d1aaf916"
+    },
+    {
+      "path": "mods/UniversalShop-Client-NeoForge-26.3-0.7.2-mc26.3.1.jar",
+      "size": 9485022,
+      "sha256": "5e25f83f12b7d6a23354449bd531e5ec75483ea31c2321808cf8ab056d649d79"
+    },
+    {
+      "path": "mods/voicechat-neoforge-2.6.28+26.3.jar",
+      "size": 4939439,
+      "sha256": "64dc1bcda3d76de4dd6b40bffda227510dcfad924984aeefd060edae8613cb8b"
+    },
+    {
+      "path": "mods/WallImages-NeoForge-26.3-0.1.0-rc.8-mc26.3.1.jar",
+      "size": 277466,
+      "sha256": "c24792f1c604003770a9b4f5acf12482bfafb27da7620fdb7b20957bd2896c99"
+    }
+  ]
+}

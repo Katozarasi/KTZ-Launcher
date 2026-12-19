@@ -35,12 +35,23 @@ async function main(){
     for(const required of ['/app/assets/js/javadiscovery.js', '/app/assets/js/javadiscoveryworker.js', '/app/assets/js/configureddistribution.js']) assert.ok(files.includes(required), `Missing runtime fix ${required}`)
     for(const privateRoot of ['/tools', '/admin', '/.codex-remote-attachments', '/.github', '/output', '/.ktz-cache']) assert.ok(!files.some(file => file === privateRoot || file.startsWith(privateRoot + '/')), `Private files packaged: ${privateRoot}`)
     for(const required of ['/app/assets/js/javaruntime.js', '/app/assets/js/packcompatibility.js']) assert.ok(files.includes(required), `Missing Minecraft 26 runtime support: ${required}`)
+    for(const name of ['astervalemods.js', 'astervalepackmanager.js', 'astervale-fallback.json']){
+        const relative = 'app/assets/js/' + name
+        assert.ok(files.includes('/' + relative), 'Missing pack recovery file ' + relative)
+        assert.deepEqual(asar.extractFile(archive, path.normalize(relative)), fs.readFileSync(path.join(__dirname, '..', relative)))
+    }
+    const fallback = JSON.parse(asar.extractFile(archive, path.normalize('app/assets/js/astervale-fallback.json')))
+    const inventory = require('../docs/packs/astervale-files.json')
+    assert.deepEqual(fallback, require('../docs/packs/astervale.json'))
+    assert.equal(inventory.version, fallback.version)
+    assert.ok(fallback.modFiles.length > 0)
+    assert.deepEqual(fallback.modFiles, inventory.files.filter(file => file.path.startsWith('mods/')))
     assert.equal(JSON.parse(asar.extractFile(archive, 'package.json')).version, version)
     const update = yaml.load(fs.readFileSync(path.join(directory, 'win-unpacked/resources/app-update.yml'), 'utf8'))
     assert.equal(update.provider, 'github')
     assert.equal(update.owner, 'Katozarasi')
     assert.equal(update.repo, 'KTZ-Launcher')
-    const result = { version, installer: installerName, installerSize: entry.size, installerSha256: await hash(installer, 'sha256', 'hex'), portableSha256: await hash(portable, 'sha256', 'hex'), updaterHashMatched: true, privateFilesExcluded: true }
+    const result = { version, installer: installerName, installerSize: entry.size, installerSha256: await hash(installer, 'sha256', 'hex'), portableSha256: await hash(portable, 'sha256', 'hex'), updaterHashMatched: true, privateFilesExcluded: true, fallbackVersion: fallback.version, verifiedModEntries: fallback.modFiles.length }
     console.log(JSON.stringify(result, null, 2))
     fs.writeFileSync(path.join(directory, 'release-verification.json'), JSON.stringify(result, null, 2) + '\n')
 }

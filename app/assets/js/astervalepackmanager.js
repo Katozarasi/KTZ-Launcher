@@ -1,5 +1,4 @@
 const child_process = require('child_process')
-const crypto = require('crypto')
 const fs = require('fs-extra')
 const got = require('got')
 const path = require('path')
@@ -24,30 +23,9 @@ const USER_PRESERVED_PATHS = Object.freeze([
 ])
 const pipelineAsync = promisify(pipeline)
 
-const FALLBACK_MANIFEST = {
-    schemaVersion: 1,
-    packId: SERVER_ID,
-    version: '1.3.0',
-    minecraftVersion: '1.21.4',
-    loader: {
-        type: 'neoforge',
-        version: '21.4.157'
-    },
-    fileName: 'astervale-client-pack-1.3.0.zip',
-    url: 'https://github.com/Katozarasi/KTZ-Launcher/releases/download/astervale-client-pack-1.3.0/astervale-client-pack-1.3.0.zip',
-    minimumLauncherVersion: '3.3.3',
-    sha256: '6d2c4a9c81f24c44be34becf7ed06b93daacc40abf5bf764a26062fb31f35341',
-    size: 376871978,
-    resourcePacks: [
-        { file: 'AddCook-pack.zip', incompatible: true },
-        { file: 'BorderLess Glass v1.zip', incompatible: false },
-        { file: 'Better-Leaves-9.5.zip', incompatible: false }
-    ],
-    shaderPacks: [
-        { file: '에스텔서버 쉐이더.zip', optionsFile: '에스텔서버 쉐이더.zip.txt', enabled: true }
-    ],
-    changelog: ['에스터베일 전용 쉐이더팩 자동 설치', '메뉴 배경 흐림 항상 꺼짐', '에스터베일 클라이언트 모드 갱신']
-}
+const FALLBACK_MANIFEST = require('./astervale-fallback.json')
+const mods = require('./astervalemods')
+const AdmZip = require('adm-zip')
 
 function setStatus(message, percent = null){
     try {
@@ -211,8 +189,8 @@ function normalizeManifest(value){
         throw new Error('Aster Vale pack manifest is not an object.')
     }
 
-    const manifest = Object.assign({}, FALLBACK_MANIFEST, value)
-    manifest.loader = Object.assign({}, FALLBACK_MANIFEST.loader, value.loader || {})
+    // Do not mix versions. An older remote manifest may legitimately lack modFiles.
+    const manifest = { ...value, loader: { ...value.loader } }
 
     if(manifest.packId !== SERVER_ID){
         throw new Error('Unexpected Aster Vale pack id: ' + manifest.packId)
@@ -233,6 +211,9 @@ function normalizeManifest(value){
     manifest.size = Number.isFinite(Number(manifest.size)) && Number(manifest.size) > 0
         ? Number(manifest.size)
         : null
+    if(!/^[\w-][\w.+-]*$/.test(manifest.version) || !/^[\w-][\w.+-]*\.zip$/i.test(manifest.fileName)){
+        throw new Error('Aster Vale pack version or archive name is invalid.')
+    }
     manifest.resourcePacks = (Array.isArray(value.resourcePacks) ? value.resourcePacks : [])
         .map(item => typeof item === 'string' ? { file: item, incompatible: false } : item)
         .map(item => ({
@@ -268,42 +249,71 @@ function readJsonIfValid(file){
     }
 }
 
-async function loadRemoteManifest(){
-    const root = packRoot()
-    const cached = manifestCachePath()
-    const partial = cached + '.part'
-    fs.ensureDirSync(root)
+function readRelease(value){
+    const manifest = normalizeManifest(value)
+    if(!/^[a-f0-9]{64}$/.test(manifest.sha256) || !manifest.minecraftVersion || !manifest.loader.version){
+        throw new Error('클라이언트팩 버전 또는 SHA-256 정보가 잘못되었습니다.')
+    }
+    if(manifest.modFiles != null){
+        manifest.modFiles = mods.checkIndex(manifest.modFiles, manifest.modFiles.map(item => item.path))
+    }
+    return manifest
+}
 
+function writeJsonAtomic(file, value){
+    const partial = file + '.part'
     try {
-        const separator = MANIFEST_URL.includes('?') ? '&' : '?'
-        const cacheBustedUrl = MANIFEST_URL + separator + 't=' + Date.now()
-        const body = await got(cacheBustedUrl, {
-            retry: { limit: 2 },
-            timeout: { request: 15000 }
-        }).text()
-        fs.writeFileSync(partial, body, 'utf8')
-        const manifest = normalizeManifest(JSON.parse(fs.readFileSync(partial, 'utf8')))
-        fs.moveSync(partial, cached, { overwrite: true })
-        console.log('[KTZ AsterVale] Loaded remote pack manifest:', manifest.version)
-        return manifest
-    } catch(err) {
-        fs.removeSync(partial)
-        console.warn('[KTZ AsterVale] Unable to refresh remote pack manifest. Trying cache.', err.message)
+        fs.writeFileSync(partial, JSON.stringify(value, null, 2) + '\n', 'utf8')
+        fs.renameSync(partial, file)
+    } finally {
+        fs.rmSync(partial, {force: true})
+    }
+}
 
-        const cachedManifest = readJsonIfValid(cached)
-        if(cachedManifest != null){
+// A stale CDN response or an offline launch must never downgrade a healthy installation.
+async function loadRemoteManifest(installed, expectedServer){
+    const cached = manifestCachePath()
+    fs.ensureDirSync(packRoot())
+    let remote
+    try {
+        const body = await got(MANIFEST_URL + '?t=' + Date.now(), {
+            retry: { limit: 1 },
+            timeout: { request: 5000 }
+        }).text()
+        remote = readRelease(JSON.parse(body))
+        assertPackCompatibility(remote, expectedServer)
+    } catch(err) {
+        remote = null
+        console.warn('[KTZ AsterVale] Cannot refresh compatible pack manifest:', err.message)
+    }
+
+    const candidates = [remote, installed?.manifest, readJsonIfValid(cached), FALLBACK_MANIFEST]
+    for(const candidate of candidates){
+        if(!candidate) continue
+        let manifest
+        try {
+            manifest = readRelease(candidate)
+            assertPackCompatibility(manifest, expectedServer)
+        } catch(_err) {
+            continue
+        }
+        if(installed?.installedVersion === manifest.version){
+            if(installed.sha256 && manifest.sha256 !== installed.sha256) continue
+            if((installed.livePatchRevision || 0) > (manifest.livePatch?.revision || 0)) continue
+        } else if(semver.valid(installed?.installedVersion) && semver.valid(manifest.version) &&
+            semver.gt(installed.installedVersion, manifest.version)){
+            continue
+        }
+        if(candidate === remote){
             try {
-                const manifest = normalizeManifest(cachedManifest)
-                console.log('[KTZ AsterVale] Using cached pack manifest:', manifest.version)
-                return manifest
-            } catch(_err) {
-                // Ignore an invalid cache and use the built-in fallback manifest.
+                writeJsonAtomic(cached, manifest)
+            } catch(err) {
+                console.warn('[KTZ AsterVale] Could not cache pack manifest:', err.message)
             }
         }
-
-        console.warn('[KTZ AsterVale] Using built-in fallback pack manifest:', FALLBACK_MANIFEST.version)
-        return normalizeManifest(FALLBACK_MANIFEST)
+        return manifest
     }
+    throw new Error('설치된 팩과 호환되는 배포 정보를 찾지 못했습니다. 기존 파일은 유지했습니다. 연결을 확인한 후 다시 실행하세요.')
 }
 
 function normalizeInventory(value, expectedVersion){
@@ -320,34 +330,35 @@ function normalizeInventory(value, expectedVersion){
     return managedFiles
 }
 
-async function loadManagedInventory(version){
+async function loadManagedInventory(manifest, state){
+    const version = manifest.version
     const cached = inventoryCachePath(version)
-    const partial = cached + '.part'
-    fs.ensureDirSync(path.dirname(cached))
-
-    try {
-        const separator = INVENTORY_URL.includes('?') ? '&' : '?'
-        const body = await got(INVENTORY_URL + separator + 't=' + Date.now(), {
-            retry: { limit: 2 },
-            timeout: { request: 15000 }
-        }).text()
-        fs.writeFileSync(partial, body, 'utf8')
-        const inventory = JSON.parse(fs.readFileSync(partial, 'utf8'))
-        const managedFiles = normalizeInventory(inventory, version)
-        fs.moveSync(partial, cached, { overwrite: true })
-        return managedFiles
-    } catch(err) {
-        fs.removeSync(partial)
-        const cachedInventory = readJsonIfValid(cached)
-        if(cachedInventory != null){
-            try {
-                return normalizeInventory(cachedInventory, version)
-            } catch(_err) {
-                // Ignore an invalid cache and preserve all non-mod files conservatively.
-            }
+    const validate = inventory => {
+        const managed = normalizeInventory(inventory, version)
+        if(inventory.minecraftVersion !== manifest.minecraftVersion ||
+            inventory.loader !== manifest.loader.type + '-' + manifest.loader.version){
+            throw new Error('Aster Vale inventory is for a different runtime.')
         }
-        console.warn('[KTZ AsterVale] Managed file inventory unavailable:', err.message)
-        return []
+        mods.checkIndex(inventory.files, state.managedFiles?.length ? state.managedFiles : managed)
+        return inventory
+    }
+    try {
+        return validate(readJsonIfValid(cached))
+    } catch(_err) {
+        // Older launchers only stored paths. Fetch once to seed the hash index.
+    }
+    try {
+        const body = await got(INVENTORY_URL + '?t=' + Date.now(), {
+            retry: { limit: 1 },
+            timeout: { request: 5000 }
+        }).text()
+        const inventory = validate(JSON.parse(body))
+        fs.ensureDirSync(path.dirname(cached))
+        writeJsonAtomic(cached, inventory)
+        return inventory
+    } catch(err) {
+        console.warn('[KTZ AsterVale] Managed inventory unavailable:', err.message)
+        return null
     }
 }
 
@@ -453,9 +464,9 @@ function readInstalledState(){
     return readJsonIfValid(statePath())
 }
 
-function writeInstalledState(manifest, livePatchRevision = 0, managedFiles = [], backupPath = null){
+function writeInstalledState(manifest, livePatchRevision = 0, managedFiles = [], backupPath = null, modFiles = null){
     const state = {
-        schemaVersion: 2,
+        schemaVersion: modFiles ? 3 : 2,
         packId: SERVER_ID,
         installedVersion: manifest.version,
         fileName: manifest.fileName,
@@ -463,38 +474,53 @@ function writeInstalledState(manifest, livePatchRevision = 0, managedFiles = [],
         livePatchRevision,
         managedFiles: normalizeManagedFileList(managedFiles),
         backupPath,
-        installedAt: new Date().toISOString()
+        installedAt: new Date().toISOString(),
+        ...(modFiles ? { manifest, modFiles } : {})
     }
-    fs.writeFileSync(statePath(), JSON.stringify(state, null, 2) + '\n', 'utf8')
+    writeJsonAtomic(statePath(), state)
     return state
 }
 
 async function ensureInstalledManagedInventory(manifest, state){
-    if(state == null || state.installedVersion !== manifest.version || normalizeManagedFileList(state.managedFiles).length > 0){
-        return state
+    const patch = state.livePatchRevision && state.livePatchRevision === manifest.livePatch?.revision ? manifest.livePatch : null
+    let files = manifest.modFiles && mods.patchedIndex(manifest.modFiles, patch)
+    let managed = normalizeManagedFileList(state.managedFiles)
+    if(!files && state.modFiles && state.manifest?.sha256 === manifest.sha256 && managed.length){
+        try {
+            files = mods.checkIndex(state.modFiles, managed)
+        } catch(_err) {
+            // Recreate an incomplete index from trusted distribution data.
+        }
     }
-
-    const managedFiles = await loadManagedInventory(manifest.version)
-    if(managedFiles.length === 0){
-        return state
+    if(!files){
+        const inventory = await loadManagedInventory(manifest, state)
+        if(inventory){
+            files = mods.patchedIndex(inventory.files, patch)
+            if(!managed.length) managed = normalizeInventory(inventory, manifest.version)
+        } else {
+            const archive = new AdmZip(await downloadPack(manifest))
+            files = mods.patchedIndex(mods.fromArchive(archive), patch)
+            if(!managed.length) managed = normalizeManagedFileList(archive.getEntries().filter(e => !e.isDirectory).map(e => e.entryName))
+        }
     }
-
-    state.schemaVersion = 2
-    state.managedFiles = managedFiles
-    state.inventoryRecordedAt = new Date().toISOString()
-    fs.writeFileSync(statePath(), JSON.stringify(state, null, 2) + '\n', 'utf8')
-    console.log('[KTZ AsterVale] Recorded managed file inventory:', managedFiles.length)
-    return state
-}
-
-function sha256(file){
-    return new Promise((resolve, reject) => {
-        const hash = crypto.createHash('sha256')
-        const stream = fs.createReadStream(file)
-        stream.on('data', chunk => hash.update(chunk))
-        stream.once('error', reject)
-        stream.once('end', () => resolve(hash.digest('hex')))
-    })
+    if(!managed.length) managed = files.map(item => item.path)
+    const index = mods.checkIndex(files, managed)
+    const protectedMods = mods.localOverrides(gameDirectory(), manifest.version, index)
+    if(protectedMods.size && (manifest.livePatch?.revision || 0) > (state.livePatchRevision || 0)){
+        throw new Error('로컬 개발 모드 설정을 확인한 후 실시간 패치를 진행하세요.')
+    }
+    setStatus('에스터베일 모드 파일을 검사하고 있어요...')
+    const invalid = await mods.damaged(gameDirectory(), index, protectedMods)
+    if(invalid.length){
+        setStatus('누락되거나 손상된 모드 ' + invalid.length + '개를 복구하고 있어요...')
+        await mods.repair(gameDirectory(), invalid, () => downloadPack(manifest), patch, async (item, file) => {
+            await downloadUrl(item.url, file, '패치 모드 복구 중...')
+            await verifyDownload(file, item)
+        }, path.join(packRoot(), 'mod-backups'))
+    }
+    if(state.schemaVersion !== 3 || !state.manifest || JSON.stringify(index) !== JSON.stringify(state.modFiles)){
+        writeJsonAtomic(statePath(), { ...state, schemaVersion: 3, manifest, managedFiles: managed, modFiles: index })
+    }
 }
 
 async function verifyDownload(file, manifest){
@@ -509,7 +535,7 @@ async function verifyDownload(file, manifest){
 
     if(manifest.sha256.length > 0){
         setStatus('에스터베일 클라이언트팩을 검사하고 있어요...')
-        const actual = await sha256(file)
+        const actual = await mods.sha256(file)
         if(actual !== manifest.sha256){
             throw new Error('Aster Vale client pack SHA-256 mismatch.')
         }
@@ -562,8 +588,12 @@ function markLivePatchApplied(manifest, patch){
         }
         state.managedFiles = Array.from(managedFiles).sort((a, b) => a.localeCompare(b, 'ko'))
     }
+    if(state.modFiles){
+        state.modFiles = mods.checkIndex(mods.patchedIndex(state.modFiles, patch), state.managedFiles)
+        state.manifest = manifest
+    }
     state.lastPatchedAt = new Date().toISOString()
-    fs.writeFileSync(statePath(), JSON.stringify(state, null, 2) + '\n', 'utf8')
+    writeJsonAtomic(statePath(), state)
 }
 
 async function applyLivePatch(manifest){
@@ -652,8 +682,12 @@ async function downloadPack(manifest){
     console.log('[KTZ AsterVale] Downloading client pack ' + manifest.version + ':', manifest.url)
 
     await downloadUrl(manifest.url, partial, '에스터베일 클라이언트팩 다운로드 중...')
-    fs.moveSync(partial, destination, { overwrite: true })
-    await verifyDownload(destination, manifest)
+    try {
+        await verifyDownload(partial, manifest)
+        fs.renameSync(partial, destination)
+    } finally {
+        fs.rmSync(partial, {force: true})
+    }
     return destination
 }
 
@@ -665,8 +699,10 @@ async function extractPack(zipPath, manifest){
     setStatus('에스터베일 클라이언트팩의 압축을 풀고 있어요...', 82)
     console.log('[KTZ AsterVale] Extracting client pack:', extractDir)
 
-    const command = 'Expand-Archive -LiteralPath ' + quotePowerShell(zipPath) +
-        ' -DestinationPath ' + quotePowerShell(extractDir) + ' -Force'
+    // A launch from PowerShell 7 may pass its incompatible Archive module to powershell.exe 5.
+    const command = '$env:PSModulePath = [System.IO.Path]::Combine($PSHOME, "Modules"); ' +
+        'Expand-Archive -LiteralPath ' + quotePowerShell(zipPath) +
+        ' -DestinationPath ' + quotePowerShell(extractDir) + ' -Force -ErrorAction Stop'
     await runPowerShell(command)
     return extractDir
 }
@@ -816,7 +852,6 @@ function removePreviousMergedManagedFiles(gameDir, managedFiles, managedDir){
 }
 
 function retainLatestBackup(backupRoot, previousVersion){
-    const backupParent = path.dirname(backupRoot)
     if(!fs.existsSync(backupRoot) || fs.readdirSync(backupRoot).length === 0){
         fs.removeSync(backupRoot)
         return null
@@ -829,13 +864,19 @@ function retainLatestBackup(backupRoot, previousVersion){
         createdAt: new Date().toISOString()
     }, null, 2) + '\n', 'utf8')
 
+    return path.basename(backupRoot)
+}
+
+// Only prune previous successful launcher backups after the new state is durable.
+function pruneBackups(backupRoot){
+    const backupParent = path.dirname(backupRoot)
     for(const entry of fs.readdirSync(backupParent, { withFileTypes: true })){
         const candidate = path.join(backupParent, entry.name)
-        if(entry.isDirectory() && path.resolve(candidate) !== path.resolve(backupRoot)){
+        if(entry.isDirectory() && path.resolve(candidate) !== path.resolve(backupRoot) &&
+            readJsonIfValid(path.join(candidate, '.ktz-backup.json'))?.packId === SERVER_ID){
             fs.removeSync(candidate)
         }
     }
-    return path.basename(backupRoot)
 }
 
 function mergeConfigDefaults(defaults, previous){
@@ -876,12 +917,16 @@ function preserveExistingConfig(backupRoot, gameDir){
     visit(source)
 }
 
-function installStagedPayload(stagingRoot, manifest){
+function installStagedPayload(stagingRoot, manifest, modFiles = null){
     const gameDir = gameDirectory()
-    const backupRoot = path.join(packRoot(), 'backup', Date.now().toString())
+    const backupParent = path.join(packRoot(), 'backup')
+    fs.ensureDirSync(backupParent)
+    const backupRoot = fs.mkdtempSync(path.join(backupParent, Date.now() + '-'))
     const movedToBackup = []
     const installedTargets = []
     const previousState = readInstalledState()
+    const options = path.join(gameDir, 'options.txt')
+    const originalOptions = fs.existsSync(options) ? fs.readFileSync(options) : null
     const previousManagedFiles = normalizeManagedFileList(previousState?.managedFiles)
     const nextManagedFiles = collectManagedFiles(stagingRoot)
 
@@ -890,6 +935,8 @@ function installStagedPayload(stagingRoot, manifest){
     setStatus('에스터베일 클라이언트팩을 적용하고 있어요...', 96)
 
     try {
+        if(originalOptions) fs.writeFileSync(path.join(backupRoot, 'options.txt'), originalOptions)
+        if(fs.existsSync(statePath())) fs.copyFileSync(statePath(), path.join(backupRoot, '.ktz-pack-state.json'))
         for(const name of MANAGED_DIRS){
             const target = path.join(gameDir, name)
             if(fs.existsSync(target)){
@@ -910,12 +957,12 @@ function installStagedPayload(stagingRoot, manifest){
             const source = path.join(stagingRoot, name)
             const target = path.join(gameDir, name)
             const backup = path.join(backupRoot, name)
+            installedTargets.push(target)
             if(fs.existsSync(backup)){
                 fs.copySync(backup, target, { overwrite: true, errorOnExist: false })
             } else {
                 fs.ensureDirSync(target)
             }
-            installedTargets.push(target)
             if(!(manifest.preserveClientPreferences === true && name === 'shaderpacks')){
                 removePreviousMergedManagedFiles(gameDir, previousManagedFiles, name)
             }
@@ -942,7 +989,7 @@ function installStagedPayload(stagingRoot, manifest){
         enableManagedResourcePacks(manifest)
         applyManagedClientPreferences(manifest)
         const backupId = retainLatestBackup(backupRoot, previousState?.installedVersion)
-        writeInstalledState(manifest, 0, nextManagedFiles, backupId)
+        writeInstalledState(manifest, modFiles ? manifest.livePatch?.revision || 0 : 0, nextManagedFiles, backupId, modFiles)
         console.log('[KTZ AsterVale] Client pack installation complete:', manifest.version)
     } catch(err) {
         console.error('[KTZ AsterVale] Installation failed. Restoring previous client pack.', err)
@@ -955,8 +1002,15 @@ function installStagedPayload(stagingRoot, manifest){
                 fs.moveSync(item.backup, item.target, { overwrite: true })
             }
         }
+        if(originalOptions) fs.writeFileSync(options, originalOptions)
+        else fs.rmSync(options, {force: true})
         fs.removeSync(backupRoot)
         throw err
+    }
+    try {
+        pruneBackups(backupRoot)
+    } catch(err) {
+        console.warn('[KTZ AsterVale] Existing backups retained:', err.message)
     }
 }
 
@@ -1068,20 +1122,22 @@ async function prepare(serverId, expectedServer){
     }
 
     setStatus('에스터베일 클라이언트팩 업데이트를 확인하고 있어요...')
-    const manifest = await loadRemoteManifest()
+    const installed = readInstalledState()
+    const manifest = await loadRemoteManifest(installed, expectedServer)
     assertPackCompatibility(manifest, expectedServer)
     enforceMinimumLauncherVersion(manifest)
 
-    const installed = readInstalledState()
-
-    if(installed?.installedVersion === manifest.version && hasValidPayload(gameDirectory(), manifest)){
+    if(installed?.installedVersion === manifest.version && !installed.forceReinstall){
         await ensureInstalledManagedInventory(manifest, installed)
-        console.log('[KTZ AsterVale] Client pack is up to date:', manifest.version)
-        await applyLivePatch(manifest)
-        applyManagedClientPreferences(manifest)
-        return manifest
+        if(hasValidPayload(gameDirectory(), manifest)){
+            await applyLivePatch(manifest)
+            applyManagedClientPreferences(manifest)
+            return manifest
+        }
     }
 
+    // Never replace the strict mods folder behind the back of an opted-in developer.
+    mods.localOverrides(gameDirectory())
     console.log(
         '[KTZ AsterVale] Client pack update required. Installed=' +
         (installed?.installedVersion || 'none') + ', Remote=' + manifest.version
@@ -1090,16 +1146,33 @@ async function prepare(serverId, expectedServer){
     const zipPath = await downloadPack(manifest)
     const extractDir = await extractPack(zipPath, manifest)
     const stagingRoot = await createStagingInstance(extractDir, manifest)
-    installStagedPayload(stagingRoot, manifest)
-    await applyLivePatch(manifest)
-    applyManagedClientPreferences(manifest)
+    // Apply any cumulative live patch in staging. A failed patch leaves the
+    // current profile, its settings and its previous backup untouched.
+    const patch = manifest.livePatch
+    if(patch){
+        const prepared = await prepareLivePatchFiles(patch)
+        for(const name of patch.remove) fs.removeSync(managedPath(stagingRoot, name))
+        for(const item of patch.files){
+            fs.copySync(managedPath(prepared.stagingRoot, item.path), managedPath(stagingRoot, item.path))
+        }
+    }
+    const managed = collectManagedFiles(stagingRoot)
+    const index = manifest.modFiles
+        ? mods.checkIndex(mods.patchedIndex(manifest.modFiles, patch), managed)
+        : await mods.fromStaging(stagingRoot, managed)
+    if(manifest.modFiles && (await mods.damaged(stagingRoot, index, new Set())).length){
+        throw new Error('설치 후보의 모드가 배포 명세와 일치하지 않습니다. 기존 팩은 유지했습니다.')
+    }
+    installStagedPayload(stagingRoot, manifest, index)
 
     fs.removeSync(path.join(packRoot(), 'staging', manifest.version))
     return manifest
 }
 
 function reset(){
-    fs.removeSync(statePath())
+    mods.localOverrides(gameDirectory())
+    const state = readInstalledState()
+    if(state) writeJsonAtomic(statePath(), { ...state, forceReinstall: true })
     fs.removeSync(path.join(packRoot(), 'staging'))
     fs.removeSync(path.join(packRoot(), 'live-patches'))
 }

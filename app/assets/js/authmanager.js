@@ -220,8 +220,8 @@ async function fullMicrosoftAuthFlow(entryCode, authMode) {
             mcToken: mcTokenResponse.data,
             mcProfile: mcProfileResponse.data
         }
-    } catch(err) {
-        log.error(err)
+    } catch(_err) {
+        log.warn('Microsoft authorization failed.')
         return Promise.reject(microsoftErrorDisplayable(MicrosoftErrorCode.UNKNOWN))
     }
 }
@@ -352,59 +352,43 @@ async function validateSelectedMojangAccount(){
  * @returns {Promise.<boolean>} Promise which resolves to true if the access token is valid,
  * otherwise false.
  */
-async function validateSelectedMicrosoftAccount(){
-    const current = ConfigManager.getSelectedAccount()
-    const now = new Date().getTime()
-    const mcExpiresAt = current.expiresAt
-    const mcExpired = now >= mcExpiresAt
+const refreshing = new WeakMap()
 
-    if(!mcExpired) {
-        return true
-    }
-
-    // MC token expired. Check MS token.
-
-    const msExpiresAt = current.microsoft.expires_at
-    const msExpired = now >= msExpiresAt
-
-    if(msExpired) {
-        // MS expired, do full refresh.
+async function refreshMicrosoft(current){
+    const now = Date.now()
+    const ms = current.microsoft
+    if(!ms) return false
+    let res
+    if(ms.access_token && ms.expires_at > now + 60000) {
         try {
-            const res = await fullMicrosoftAuthFlow(current.microsoft.refresh_token, AUTH_MODE.MS_REFRESH)
-
-            ConfigManager.updateMicrosoftAuthAccount(
-                current.uuid,
-                res.mcToken.access_token,
-                res.accessToken.access_token,
-                res.accessToken.refresh_token,
-                calculateExpiryDate(now, res.accessToken.expires_in),
-                calculateExpiryDate(now, res.mcToken.expires_in)
-            )
-            ConfigManager.save()
-            return true
+            res = await fullMicrosoftAuthFlow(ms.access_token, AUTH_MODE.MC_REFRESH)
         } catch(_err) {
-            return false
-        }
-    } else {
-        // Only MC expired, use existing MS token.
-        try {
-            const res = await fullMicrosoftAuthFlow(current.microsoft.access_token, AUTH_MODE.MC_REFRESH)
-
-            ConfigManager.updateMicrosoftAuthAccount(
-                current.uuid,
-                res.mcToken.access_token,
-                current.microsoft.access_token,
-                current.microsoft.refresh_token,
-                current.microsoft.expires_at,
-                calculateExpiryDate(now, res.mcToken.expires_in)
-            )
-            ConfigManager.save()
-            return true
-        }
-        catch(_err) {
-            return false
+            // The MS access token may have been revoked before its recorded expiry.
         }
     }
+    if(!res && ms.refresh_token && ConfigManager.getSelectedAccount() === current) {
+        res = await fullMicrosoftAuthFlow(ms.refresh_token, AUTH_MODE.MS_REFRESH)
+    }
+    if(!res?.mcToken?.access_token || res.mcProfile?.id !== current.uuid ||
+        ConfigManager.getSelectedAccount() !== current) return false
+    ConfigManager.updateMicrosoftAuthAccount(
+        current.uuid, res.mcToken.access_token,
+        res.accessToken?.access_token || ms.access_token,
+        res.accessToken?.refresh_token || ms.refresh_token,
+        res.accessToken ? calculateExpiryDate(now, res.accessToken.expires_in) : ms.expires_at,
+        calculateExpiryDate(now, res.mcToken.expires_in)
+    )
+    ConfigManager.save()
+    return true
+}
+
+async function validateSelectedMicrosoftAccount(current, options){
+    if(refreshing.has(current)) return refreshing.get(current)
+    const margin = options.forLaunch ? 120000 : 0
+    if(!options.force && current.accessToken && current.expiresAt > Date.now() + margin) return true
+    const pending = refreshMicrosoft(current).catch(() => false).finally(() => refreshing.delete(current))
+    refreshing.set(current, pending)
+    return pending
 }
 
 /**
@@ -413,11 +397,12 @@ async function validateSelectedMicrosoftAccount(){
  * @returns {Promise.<boolean>} Promise which resolves to true if the access token is valid,
  * otherwise false.
  */
-exports.validateSelected = async function(){
+exports.validateSelected = async function(options = {}){
     const current = ConfigManager.getSelectedAccount()
 
+    if(!current) return false
     if(current.type === 'microsoft') {
-        return await validateSelectedMicrosoftAccount()
+        return await validateSelectedMicrosoftAccount(current, options)
     } else {
         return await validateSelectedMojangAccount()
     }

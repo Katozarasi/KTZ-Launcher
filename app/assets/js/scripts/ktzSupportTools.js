@@ -94,22 +94,6 @@ function ktzAsterValePackVersion(){
 
 function ktzGetSupportInfo(){
     const pkg = require('../package.json')
-    let selectedServer = null
-    let selectedAccount = null
-
-    try {
-        selectedServer = ConfigManager.getSelectedServer()
-    } catch(_err) {
-        // Diagnostics can still be copied without a selected server.
-    }
-
-    try {
-        const account = ConfigManager.getSelectedAccount()
-        selectedAccount = account?.displayName || account?.username || null
-    } catch(_err) {
-        // Diagnostics can still be copied without a selected account.
-    }
-
     return [
         'KTZ Launcher Support Info',
         `Time: ${new Date().toISOString()}`,
@@ -118,11 +102,9 @@ function ktzGetSupportInfo(){
         `Chrome: ${process.versions.chrome}`,
         `Node: ${process.versions.node}`,
         `Platform: ${process.platform} ${process.arch}`,
-        `Selected Server: ${selectedServer || '-'}`,
-        `Selected Account: ${selectedAccount || '-'}`,
-        `Aster Vale Pack: ${ktzAsterValePackVersion() || '-'}`,
-        `Launcher Directory: ${ConfigManager.getLauncherDirectory()}`,
-        `Data Directory: ${ConfigManager.getDataDirectory()}`
+        'Server: ' + (['astervale', 'tokemon'].includes(ConfigManager.getSelectedServer()) ? ConfigManager.getSelectedServer() : '-'),
+        'Pack: ' + (/^[\d.]+$/.test(ktzAsterValePackVersion()) ? ktzAsterValePackVersion() : '-'),
+        'Diagnosis: ' + (window.ktzCare?.code() || '-')
     ].join('\n')
 }
 
@@ -200,8 +182,7 @@ async function ktzResetLauncherCache(){
     const cacheTargets = [
         path.join(launcherDir, 'Cache'),
         path.join(launcherDir, 'Code Cache'),
-        path.join(launcherDir, 'GPUCache'),
-        path.join(launcherDir, 'logs')
+        path.join(launcherDir, 'GPUCache')
     ]
 
     for(const target of cacheTargets){

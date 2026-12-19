@@ -8,14 +8,9 @@ const {
     getServerStatus
 }                             = require('helios-core/mojang')
 const {
-    RestResponseStatus,
-    isDisplayableError
+    RestResponseStatus
 }                             = require('helios-core/common')
-const {
-    FullRepair,
-    DistributionIndexProcessor,
-    MojangIndexProcessor
-}                             = require('helios-core/dl')
+const { prepareFiles } = require('./assets/js/gamefiles')
 const {
     ensureJavaDirIsRoot,
     javaExecFromRoot
@@ -61,7 +56,7 @@ function toggleLaunchArea(loading){
  * @param {string} details The new text for the loading details.
  */
 function setLaunchDetails(details){
-    launch_details_text.innerHTML = details
+    launch_details_text.textContent = details
 }
 
 /**
@@ -91,14 +86,18 @@ function setDownloadPercentage(percent){
  * @param {boolean} val True to enable, false to disable.
  */
 function setLaunchEnabled(val){
-    document.getElementById('launch_button').disabled = !val
+    document.getElementById('launch_button').disabled = !val || ['starting', 'running'].includes(window.ktzLaunchState)
 }
 
 // Bind launch button
 document.getElementById('launch_button').addEventListener('click', async e => {
     loggerLanding.info('Launching game..')
     try {
+        window.ktzCare.start(false)
+        await window.ktzCare.session()
+        window.ktzCare.stage('java')
         const server = (await DistroAPI.getDistribution()).getServerById(ConfigManager.getSelectedServer())
+        window.ktzCare.loader(server.rawServer.ktz?.loader === 'neoforge')
         const jExe = ConfigManager.getJavaExecutable(ConfigManager.getSelectedServer())
         if(jExe == null){
             await asyncSystemScan(server.effectiveJavaOptions)
@@ -118,21 +117,20 @@ document.getElementById('launch_button').addEventListener('click', async e => {
             }
         }
     } catch(err) {
-        loggerLanding.error('Unhandled error in during launch process.', err)
-        showLaunchFailure(Lang.queryJS('landing.launch.failureTitle'), Lang.queryJS(
-            err.code === 'JAVA_SCAN_TIMEOUT' ? 'landing.systemScan.timeoutMessage' : 'landing.launch.failureText'
-        ))
+        window.ktzCare.fail(err)
     }
 })
 
 // Bind settings button
 document.getElementById('settingsMediaButton').onclick = async e => {
+    if(window.ktzLaunchState === 'starting') return
     await prepareSettings()
     switchView(getCurrentView(), VIEWS.settings)
 }
 
 // Bind avatar overlay button.
 document.getElementById('avatarOverlay').onclick = async e => {
+    if(window.ktzLaunchState === 'starting') return
     await prepareSettings()
     switchView(getCurrentView(), VIEWS.settings, 500, 500, () => {
         settingsNavItemListener(document.getElementById('settingsNavAccount'), false)
@@ -162,7 +160,7 @@ function updateSelectedServer(serv){
     }
     ConfigManager.setSelectedServer(serv != null ? serv.rawServer.id : null)
     ConfigManager.save()
-    server_selection_button.innerHTML = '&#8226; ' + (serv != null ? serv.rawServer.name : Lang.queryJS('landing.noSelection'))
+    server_selection_button.textContent = '• ' + (serv != null ? serv.rawServer.name : Lang.queryJS('landing.noSelection'))
     if(getCurrentView() === VIEWS.settings){
         animateSettingsTabRefresh()
     }
@@ -317,10 +315,8 @@ async function asyncSystemScan(effectiveJavaOptions, launchAfter = true){
             effectiveJavaOptions.supported
         )
     } catch(err) {
-        loggerLanding.error('Java discovery failed.', err)
-        showLaunchFailure(Lang.queryJS('landing.launch.failureTitle'), Lang.queryJS(
-            err.code === 'JAVA_SCAN_TIMEOUT' ? 'landing.systemScan.timeoutMessage' : 'landing.launch.failureText'
-        ))
+        if(launchAfter) window.ktzCare.fail(err)
+        else showLaunchFailure(Lang.queryJS('landing.launch.failureTitle'), Lang.queryJS('landing.systemScan.timeoutMessage'))
         return
     }
 
@@ -340,8 +336,8 @@ async function asyncSystemScan(effectiveJavaOptions, launchAfter = true){
             try {
                 await downloadJava(effectiveJavaOptions, launchAfter)
             } catch(err) {
-                loggerLanding.error('Unhandled error in Java Download', err)
-                showLaunchFailure(Lang.queryJS('landing.systemScan.javaDownloadFailureTitle'), Lang.queryJS('landing.systemScan.javaDownloadFailureText'))
+                if(launchAfter) window.ktzCare.fail(err)
+                else showLaunchFailure(Lang.queryJS('landing.systemScan.javaDownloadFailureTitle'), Lang.queryJS('landing.systemScan.javaDownloadFailureText'))
             }
         })
         setDismissHandler(() => {
@@ -354,7 +350,8 @@ async function asyncSystemScan(effectiveJavaOptions, launchAfter = true){
                     Lang.queryJS('landing.systemScan.javaRequiredCancel')
                 )
                 setOverlayHandler(() => {
-                    toggleLaunchArea(false)
+                    if(launchAfter) window.ktzCare.stop()
+                    else toggleLaunchArea(false)
                     toggleOverlay(false)
                 })
                 setDismissHandler(() => {
@@ -395,7 +392,7 @@ async function downloadJava(effectiveJavaOptions, launchAfter = true) {
                 remote.getCurrentWindow().setProgressBar(2)
                 setLaunchDetails(Lang.queryJS('landing.downloadJava.extractingJava'))
             }
-        })
+        }, { hooks: launchAfter ? window.ktzCare.hooks : undefined })
         ConfigManager.setJavaExecutable(serverId, executable)
         ConfigManager.save()
         setLaunchDetails(Lang.queryJS('landing.downloadJava.javaInstalled'))
@@ -417,137 +414,53 @@ const MIN_LINGER = 5000
 
 async function dlAsync(login = true) {
 
-    // Login parameter is temporary for debug purposes. Allows testing the validation/downloads without
-    // launching the game.
-
     const loggerLaunchSuite = LoggerUtil.getLogger('LaunchSuite')
-
+    const care = window.ktzCare
+    care.stage('files')
     setLaunchDetails(Lang.queryJS('landing.dlAsync.loadingServerInfo'))
-
-    let distro
-
-    try {
-        distro = await DistroAPI.refreshDistributionOrFallback()
-        onDistroRefresh(distro)
-    } catch(err) {
-        loggerLaunchSuite.error('Unable to refresh distribution index.', err)
-        showLaunchFailure(Lang.queryJS('landing.dlAsync.fatalError'), Lang.queryJS('landing.dlAsync.unableToLoadDistributionIndex'))
-        return
-    }
-
-    const serv = distro.getServerById(ConfigManager.getSelectedServer())
-
-    if(login) {
-        if(ConfigManager.getSelectedAccount() == null){
-            loggerLanding.error('You must be logged into an account.')
-            return
-        }
-    }
-
-    setLaunchDetails(Lang.queryJS('landing.dlAsync.pleaseWait'))
-    toggleLaunchArea(true)
-    setLaunchPercentage(0, 100)
-
-    const fullRepairModule = new FullRepair(
-        ConfigManager.getCommonDirectory(),
-        ConfigManager.getInstanceDirectory(),
-        ConfigManager.getLauncherDirectory(),
-        ConfigManager.getSelectedServer(),
-        DistroAPI.isDevMode()
-    )
-
-    fullRepairModule.spawnReceiver()
-
-    fullRepairModule.childProcess.on('error', (err) => {
-        loggerLaunchSuite.error('Error during launch', err)
-        showLaunchFailure(Lang.queryJS('landing.dlAsync.errorDuringLaunchTitle'), err.message || Lang.queryJS('landing.dlAsync.errorDuringLaunchText'))
-    })
-    fullRepairModule.childProcess.on('close', (code, _signal) => {
-        if(code !== 0){
-            loggerLaunchSuite.error(`Full Repair Module exited with code ${code}, assuming error.`)
-            showLaunchFailure(Lang.queryJS('landing.dlAsync.errorDuringLaunchTitle'), Lang.queryJS('landing.dlAsync.seeConsoleForDetails'))
-        }
-    })
-
-    loggerLaunchSuite.info('Validating files.')
+    const distro = await DistroAPI.refreshDistributionOrFallback()
+    onDistroRefresh(distro)
+    const serv = distro.getServerById(care.server())
+    if(!serv) throw new Error('No compatible distribution')
+    const raw = serv.rawServer
+    care.loader(raw.ktz?.loader === 'neoforge')
+    care.snapshot()
     setLaunchDetails(Lang.queryJS('landing.dlAsync.validatingFileIntegrity'))
-    let invalidFileCount = 0
-    try {
-        invalidFileCount = await fullRepairModule.verifyFiles(percent => {
-            setLaunchPercentage(percent)
-        })
-        setLaunchPercentage(100)
-    } catch (err) {
-        loggerLaunchSuite.error('Error during file validation.')
-        showLaunchFailure(Lang.queryJS('landing.dlAsync.errorDuringFileVerificationTitle'), err.displayable || Lang.queryJS('landing.dlAsync.seeConsoleForDetails'))
+    const {versionData, modLoaderData} = await prepareFiles(ConfigManager, distro, raw, {
+        checked: (n, total) => setLaunchPercentage(Math.floor(n * 100 / total)),
+        downloading: () => setLaunchDetails(Lang.queryJS('landing.dlAsync.downloadingFiles')),
+        hooks: care.hooks
+    })
+    care.server()
+    care.stage('pack')
+    if(raw.ktz?.packManifest != null){
+        await require('./assets/js/astervalepackmanager').prepare(raw.id, raw, care.hooks)
+    }
+    if(!login){
+        care.complete()
         return
     }
-    
-
-    if(invalidFileCount > 0) {
-        loggerLaunchSuite.info('Downloading files.')
-        setLaunchDetails(Lang.queryJS('landing.dlAsync.downloadingFiles'))
-        setLaunchPercentage(0)
-        try {
-            await fullRepairModule.download(percent => {
-                setDownloadPercentage(percent)
-            })
-            setDownloadPercentage(100)
-        } catch(err) {
-            loggerLaunchSuite.error('Error during file download.')
-            showLaunchFailure(Lang.queryJS('landing.dlAsync.errorDuringFileDownloadTitle'), err.displayable || Lang.queryJS('landing.dlAsync.seeConsoleForDetails'))
-            return
-        }
-    } else {
-        loggerLaunchSuite.info('No invalid files, skipping download.')
+    if(raw.ktz?.loader === 'neoforge' || String(modLoaderData?.id || '').startsWith('neoforge-')){
+        care.stage('loader')
+        const Builder = require('./assets/js/neoforgeprocessbuilder')
+        const installer = new Builder(serv, versionData, modLoaderData, null, remote.app.getVersion())
+        await installer.ensureRuntime(care.hooks)
     }
-
-    // Remove download bar.
-    remote.getCurrentWindow().setProgressBar(-1)
-
-    fullRepairModule.destroyReceiver()
-
-    setLaunchDetails(Lang.queryJS('landing.dlAsync.preparingToLaunch'))
-
-    const mojangIndexProcessor = new MojangIndexProcessor(
-        ConfigManager.getCommonDirectory(),
-        serv.rawServer.minecraftVersion)
-    const distributionIndexProcessor = new DistributionIndexProcessor(
-        ConfigManager.getCommonDirectory(),
-        distro,
-        serv.rawServer.id
-    )
-
-    const modLoaderData = await distributionIndexProcessor.loadModLoaderVersionJson(serv)
-    const versionData = await mojangIndexProcessor.getVersionJson()
-
     if(login) {
-        if(serv.rawServer.ktz?.packManifest != null){
-            try {
-                setLaunchDetails('에스터베일 클라이언트팩 업데이트를 확인하고 있어요...')
-                await require('./assets/js/astervalepackmanager').prepare(serv.rawServer.id, serv.rawServer)
-            } catch(err) {
-                loggerLaunchSuite.error('Error while preparing the managed server pack.', err)
-                showLaunchFailure(
-                    Lang.queryJS('landing.dlAsync.errorDuringLaunchTitle'),
-                    err.message || Lang.queryJS('landing.dlAsync.checkConsoleForDetails')
-                )
-                if(typeof window.ktzUnlockLaunch === 'function'){
-                    window.ktzUnlockLaunch()
-                }
-                return
-            }
-        }
-
+        care.stage('launch')
+        await care.session()
+        care.server()
         const authUser = ConfigManager.getSelectedAccount()
-        loggerLaunchSuite.info(`Sending selected account (${authUser.displayName}) to ProcessBuilder.`)
+        loggerLaunchSuite.info('Starting Minecraft with the selected account.')
         let pb = new ProcessBuilder(serv, versionData, modLoaderData, authUser, remote.app.getVersion())
         setLaunchDetails(Lang.queryJS('landing.dlAsync.launchingGame'))
 
         // const SERVER_JOINED_REGEX = /\[.+\]: \[CHAT\] [a-zA-Z0-9_]{1,16} joined the game/
         const SERVER_JOINED_REGEX = new RegExp(`\\[.+\\]: \\[CHAT\\] ${authUser.displayName} joined the game`)
 
+        let launched
         const onLoadComplete = () => {
+            if(!launched || launched !== proc || launched.exitCode != null) return
             toggleLaunchArea(false)
             if(hasRPC){
                 DiscordWrapper.updateDetails(Lang.queryJS('landing.discord.loading'))
@@ -593,7 +506,10 @@ async function dlAsync(login = true) {
 
         try {
             // Build Minecraft process.
+            proc = null
             proc = pb.build()
+            launched = proc
+            care.monitor(proc)
 
             // Bind listeners to stdout.
             proc.stdout.on('data', tempListener)
@@ -615,8 +531,8 @@ async function dlAsync(login = true) {
 
         } catch(err) {
 
-            loggerLaunchSuite.error('Error during launch', err)
-            showLaunchFailure(Lang.queryJS('landing.dlAsync.errorDuringLaunchTitle'), Lang.queryJS('landing.dlAsync.checkConsoleForDetails'))
+            if(!proc || proc.exitCode != null) throw err
+            loggerLaunchSuite.warn('Unable to attach optional game listeners.')
 
         }
     }
@@ -802,11 +718,14 @@ async function digestMessage(str) {
  * @returns {Promise.<void>} A promise which resolves when the news
  * content has finished loading and transitioning.
  */
+let ktzNewsRequest = 0
 async function initNews(){
+    const request = ++ktzNewsRequest
 
     setNewsLoading(true)
 
     const news = await loadNews()
+    if(request !== ktzNewsRequest) return
 
     newsArr = news?.articles || null
     document.dispatchEvent(new CustomEvent('ktz:news', { detail: { articles: newsArr } }))
@@ -838,7 +757,7 @@ async function initNews(){
         const lN = newsArr[0]
         const cached = ConfigManager.getNewsCache()
         let newHash = await digestMessage(lN.content)
-        let newDate = new Date(lN.date)
+        let newDate = new Date(lN.rawDate ?? lN.date)
         let isNew = false
 
         if(cached.date != null && cached.content != null){

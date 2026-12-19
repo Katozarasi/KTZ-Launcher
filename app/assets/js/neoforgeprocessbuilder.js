@@ -21,14 +21,7 @@ class NeoForgeProcessBuilder extends ProcessBuilder {
 
         const officialMinecraftDir = this._officialMinecraftDir()
         if(officialMinecraftDir != null) {
-            let runtime = this._findOfficialRuntime(officialMinecraftDir)
-
-            if(runtime == null) {
-                logger.info('Official NeoForge runtime not found. Installing NeoForge runtime automatically.')
-                this._installOfficialNeoForgeRuntime(officialMinecraftDir)
-                runtime = this._findOfficialRuntime(officialMinecraftDir)
-            }
-
+            const runtime = this._findOfficialRuntime(officialMinecraftDir)
             if(runtime != null) {
                 if(this._usesUnobfuscatedRuntime()) this.modManifest = fs.readJsonSync(runtime.json)
                 this.neoForgeRuntimeId = runtime.id
@@ -40,13 +33,21 @@ class NeoForgeProcessBuilder extends ProcessBuilder {
                     logger.info('NeoForge generated version jar missing; using launcher-provided generated jar fallback.')
                 }
             } else {
-                if(this._usesUnobfuscatedRuntime()) throw new Error('NeoForge 26.x 설치를 확인할 수 없습니다. 다시 시도해 주세요.')
-                logger.warn('Official NeoForge runtime is still missing. Falling back to launcher common directory.')
+                this.needsRuntime = true
             }
         }
     }
 
+    async ensureRuntime(hooks) {
+        if(!this.needsRuntime) return
+        const root = this._officialMinecraftDir()
+        if(!await this._installOfficialNeoForgeRuntime(root, hooks) || !this._findOfficialRuntime(root)) {
+            throw new Error('NeoForge installation failed')
+        }
+    }
+
     build() {
+        if(this.needsRuntime && this._usesUnobfuscatedRuntime()) throw new Error('NeoForge runtime missing')
         logger.info('Using dedicated NeoForge process builder.')
         return super.build()
     }
@@ -184,59 +185,30 @@ class NeoForgeProcessBuilder extends ProcessBuilder {
         return path.join(this.commonDir, 'installers', 'neoforge', version, 'neoforge-' + version + '-installer.jar')
     }
 
-    _downloadInstallerIfNeeded() {
-        const installerPath = this._installerPath()
-        fs.ensureDirSync(path.dirname(installerPath))
-        logger.info('Verifying NeoForge installer:', this._installerUrl())
-        const quote = value => '\'' + value.replace(/'/g, '\'\'') + '\''
-        const psCommand = [
-            '$ErrorActionPreference=\'Stop\'',
-            '$ProgressPreference=\'SilentlyContinue\'',
-            '$url=' + quote(this._installerUrl()),
-            '$target=' + quote(installerPath),
-            '$checksumPath=$target+\'.sha256\'',
-            'Invoke-WebRequest -UseBasicParsing -TimeoutSec 60 -Uri ($url+\'.sha256\') -OutFile $checksumPath',
-            '$expected=((Get-Content -LiteralPath $checksumPath -Raw) -split \'\\s+\')[0].Trim()',
-            'if($expected -notmatch \'^[0-9a-fA-F]{64}$\'){throw \'Invalid NeoForge checksum\'}',
-            'function Get-InstallerHash([string]$file){$stream=[IO.File]::OpenRead($file);$sha=[Security.Cryptography.SHA256]::Create();try{[BitConverter]::ToString($sha.ComputeHash($stream)).Replace(\'-\',\'\').ToLowerInvariant()}finally{$stream.Dispose();$sha.Dispose()}}',
-            'if(!(Test-Path -LiteralPath $target) -or (Get-InstallerHash $target) -ne $expected){' +
-                '$partial=$target+\'.part\'; Invoke-WebRequest -UseBasicParsing -TimeoutSec 180 -Uri $url -OutFile $partial; ' +
-                'if((Get-InstallerHash $partial) -ne $expected){throw \'NeoForge installer checksum mismatch\'}; ' +
-                'Move-Item -LiteralPath $partial -Destination $target -Force}'
-        ].join('; ')
-        const result = child_process.spawnSync('powershell.exe', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-Command', psCommand], {
-            encoding: 'utf8',
-            windowsHide: true,
-            timeout: 300000
-        })
-
-        if(result.status !== 0 || !fs.existsSync(installerPath)) {
-            logger.error('Failed to download NeoForge installer.', result.stderr || result.stdout)
-            throw new Error('Failed to download NeoForge installer.')
+    async _downloadInstallerIfNeeded(hooks) {
+        const {download, digest} = require('./transfer')
+        const url = this._installerUrl()
+        const file = this._installerPath()
+        const raw = await require('got')(url + '.sha256', {timeout: {request: 30000}}).text()
+        const hash = raw.trim().split(/\s+/)[0].toLowerCase()
+        if(!/^[a-f0-9]{64}$/.test(hash)) throw new Error('NeoForge installer checksum missing')
+        if(!await fs.pathExists(file) || await digest(file, 'sha256') !== hash) {
+            await download([{url, path: file, hash, algo: 'sha256'}], hooks)
         }
-
-        return installerPath
+        return file
     }
 
-    _runInstallerAttempt(javaExec, installerPath, minecraftDir, args) {
+    async _runInstallerAttempt(javaExec, installerPath, minecraftDir, args) {
         logger.info('Running NeoForge installer:', args.join(' '))
-        const result = child_process.spawnSync(javaExec, ['-jar', installerPath].concat(args), {
-            cwd: minecraftDir,
-            encoding: 'utf8',
-            windowsHide: true,
-            timeout: 600000,
-            maxBuffer: 8 * 1024 * 1024
+        const status = await new Promise((resolve, reject) => {
+            const installer = child_process.spawn(javaExec, ['-jar', installerPath, ...args], {
+                cwd: minecraftDir, windowsHide: true, timeout: 600000, stdio: 'ignore'
+            })
+            installer.once('error', reject)
+            installer.once('close', resolve)
         })
-
-        if(result.stdout) {
-            logger.info('NeoForge installer stdout:', result.stdout)
-        }
-        if(result.stderr) {
-            logger.warn('NeoForge installer stderr:', result.stderr)
-        }
-
-        if(result.status !== 0) {
-            logger.warn('NeoForge installer attempt failed with exit code ' + result.status + '.')
+        if(status !== 0) {
+            logger.warn('NeoForge installer attempt failed with exit code ' + status + '.')
             return false
         }
 
@@ -249,34 +221,21 @@ class NeoForgeProcessBuilder extends ProcessBuilder {
         return false
     }
 
-    _installOfficialNeoForgeRuntime(minecraftDir) {
-        try {
-            fs.ensureDirSync(minecraftDir)
-            this._ensureLauncherProfiles(minecraftDir)
-            const installerPath = this._downloadInstallerIfNeeded()
-            const javaExec = ConfigManager.getJavaExecutable(this.server.rawServer.id) || 'java'
-
-            const attempts = this._usesUnobfuscatedRuntime() ? [
-                ['--install-client', minecraftDir]
-            ] : [
-                ['--install-client'],
-                ['--installClient'],
-                ['--install-client', minecraftDir],
-                ['--installClient', minecraftDir]
-            ]
-
-            for(const args of attempts) {
-                if(this._runInstallerAttempt(javaExec, installerPath, minecraftDir, args)) {
-                    return true
-                }
-            }
-
-            logger.error('All NeoForge installer attempts failed verification.')
-            return false
-        } catch(err) {
-            logger.error('Unable to install NeoForge runtime automatically.', err)
-            return false
+    async _installOfficialNeoForgeRuntime(minecraftDir, hooks) {
+        fs.ensureDirSync(minecraftDir)
+        this._ensureLauncherProfiles(minecraftDir)
+        const installerPath = await this._downloadInstallerIfNeeded(hooks)
+        const javaExec = ConfigManager.getJavaExecutable(this.server.rawServer.id) || 'java'
+        const attempts = this._usesUnobfuscatedRuntime() ? [
+            ['--install-client', minecraftDir]
+        ] : [
+            ['--install-client'], ['--installClient'],
+            ['--install-client', minecraftDir], ['--installClient', minecraftDir]
+        ]
+        for(const args of attempts) {
+            if(await this._runInstallerAttempt(javaExec, installerPath, minecraftDir, args)) return true
         }
+        return false
     }
 
     _neoForgeVersion() {

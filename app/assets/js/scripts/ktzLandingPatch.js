@@ -266,11 +266,13 @@ async function ktzFetchNewsFeed(newsFeed, label){
     }
 
     return await new Promise((resolve) => {
-        const newsHost = new URL(newsFeed).origin + '/'
+        if(!/^https:\/\//i.test(newsFeed)) return resolve([])
         $.ajax({
             url: newsFeed,
+            dataType: 'text',
             success: (data) => {
-                const items = $(data).find('item')
+                const xml = new DOMParser().parseFromString(data, 'application/xml')
+                const items = $(xml).find('item')
                 const articles = []
 
                 for(let i=0; i<items.length; i++){
@@ -283,11 +285,6 @@ async function ktzFetchNewsFeed(newsFeed, label){
                     comments = comments + ' Comment' + (comments === '1' ? '' : 's')
 
                     let content = el.find('content\\:encoded').text() || el.find('description').text()
-                    let regex = /src="(?!http:\/\/|https:\/\/)(.+?)"/g
-                    let matches
-                    while((matches = regex.exec(content))){
-                        content = content.replace(`"${matches[1]}"`, `"${newsHost + matches[1]}"`)
-                    }
 
                     let link   = el.find('link').text()
                     let title  = el.find('title').text()
@@ -326,11 +323,20 @@ loadNews = async function(){
     const serverNews = selectedServer?.rawServer?.ktz?.news
     const serverName = selectedServer?.rawServer != null ? ktzLocalizedServerName(selectedServer.rawServer) : null
 
-    const globalArticles = await ktzFetchNewsFeed(globalNews, ktzLandingText('globalNews'))
-    const serverArticles = await ktzFetchNewsFeed(serverNews, serverName)
+    const [globalArticles, serverArticles, notes] = await Promise.all([
+        ktzFetchNewsFeed(globalNews, ktzLandingText('globalNews')),
+        ktzFetchNewsFeed(serverNews, serverName),
+        selectedServer?.rawServer?.id === 'astervale'
+            ? require('./assets/js/astervalepackmanager').notes(selectedServer.rawServer, Boolean(serverNews))
+            : null
+    ])
     const articles = [...globalArticles, ...serverArticles]
-
     articles.sort((a, b) => (b.rawDate || 0) - (a.rawDate || 0))
+    if(notes){
+        const match = articles.find(item => item.link === notes.link)
+        if(match) match.content = notes.content
+        else articles.unshift(notes)
+    }
 
     return { articles }
 }

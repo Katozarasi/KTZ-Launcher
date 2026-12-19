@@ -126,11 +126,15 @@
         }
         byId('ktzAutoConnect').checked = ConfigManager.getAutoConnect()
         if(view === VIEWS.library) refreshLibrary()
-        if(view === VIEWS.support) ktzInjectSupportTools()
+        if(view === VIEWS.support){
+            ktzInjectSupportTools()
+            window.ktzCare?.refreshBackups()
+        }
         syncLaunchState()
     }
 
     async function navigate(page, settingsTab = null){
+        if(window.ktzLaunchState === 'starting') return false
         if(navigating || !routes[page] || ConfigManager.getSelectedAccount() == null) return false
         const current = getCurrentView()
         if(!current) return false
@@ -341,6 +345,6 @@
     }
 
     // Test/debug API contains only renderer actions, never tokens or account data.
-    window.ktzShell = { navigate, refreshLibrary, renderNews, textFromHTML, safeWebURL }
+    window.ktzShell = { navigate, toast, refreshLibrary, renderNews, textFromHTML, safeWebURL }
     mount()
 })()

@@ -36,6 +36,9 @@ function initAutoUpdater(event, data) {
     autoUpdater.on('update-available', (info) => {
         event.sender.send('autoUpdateNotification', 'update-available', info)
     })
+    autoUpdater.on('download-progress', ({percent, transferred, total, bytesPerSecond}) => {
+        if(!event.sender.isDestroyed()) event.sender.send('autoUpdateNotification', 'download-progress', {percent, transferred, total, bytesPerSecond})
+    })
     autoUpdater.on('update-downloaded', (info) => {
         event.sender.send('autoUpdateNotification', 'update-downloaded', info)
     })
@@ -148,8 +151,8 @@ ipcMain.on(MSFT_OPCODE.OPEN_LOGIN, (ipcEvent, ...arguments_) => {
             let queryMap = {}
             
             new URL(uri).searchParams.forEach((v, k) => {
-                queryMap[k] = v;
-            });
+                queryMap[k] = v
+            })
 
             ipcEvent.reply(MSFT_OPCODE.REPLY_LOGIN, MSFT_REPLY_TYPE.SUCCESS, queryMap, msftAuthViewSuccess)
 

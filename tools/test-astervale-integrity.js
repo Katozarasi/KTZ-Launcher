@@ -53,7 +53,9 @@ const got = url => ({
 got.stream = () => {
     downloads++
     if(!network) throw new Error('Simulated download failure')
-    return Readable.from([network])
+    const response = Readable.from([network])
+    process.nextTick(() => response.emit('response', {statusCode: 200, headers: {}}))
+    return response
 }
 const source = path.join(__dirname, '..', 'app/assets/js/astervalepackmanager.js')
 const projectRequire = createRequire(source)

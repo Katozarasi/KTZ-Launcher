@@ -18,7 +18,6 @@ function ktzInstallLaunchGuard(){
         const originalButtonText = launchButton.textContent
         let launchState = 'idle'
         let currentProcess = null
-        let launchStartedAt = 0
         let launchMonitorTimer = null
 
         function currentLanguage(){
@@ -109,7 +108,6 @@ function ktzInstallLaunchGuard(){
 
         function lockLaunch(){
             launchState = 'starting'
-            launchStartedAt = Date.now()
             launchButton.disabled = true
             launchButton.textContent = text('buttonRunning')
             launchButton.setAttribute('aria-busy', 'true')
@@ -145,7 +143,6 @@ function ktzInstallLaunchGuard(){
             }
             launchState = 'idle'
             currentProcess = null
-            launchStartedAt = 0
             launchButton.textContent = originalButtonText
             launchButton.removeAttribute('aria-busy')
             launchButton.disabled = ConfigManager.getSelectedServer() == null
@@ -172,9 +169,8 @@ function ktzInstallLaunchGuard(){
 
                 const detailsHidden = launchDetails == null || window.getComputedStyle(launchDetails).display === 'none'
                 const contentVisible = launchContent != null && window.getComputedStyle(launchContent).display !== 'none'
-                const timedOut = launchStartedAt > 0 && Date.now() - launchStartedAt > 30 * 60 * 1000
 
-                if((detailsHidden && contentVisible) || timedOut){
+                if(detailsHidden && contentVisible && !window.ktzCare?.busy()){
                     unlockLaunch()
                     return
                 }
@@ -187,6 +183,11 @@ function ktzInstallLaunchGuard(){
         window.ktzSetLaunchStatus = setStatus
         window.ktzLaunchState = launchState
         window.ktzUnlockLaunch = unlockLaunch
+        window.ktzLockPreload = () => {
+            if(launchState !== 'idle' || !ConfigManager.getSelectedServer()) return false
+            lockLaunch()
+            return true
+        }
 
         // Capture the click before the stock launcher handler. The first click is allowed;
         // every following click is ignored until the Minecraft process exits or launch fails.
@@ -211,8 +212,7 @@ function ktzInstallLaunchGuard(){
                     throw new Error('Minecraft is already running for this launcher session.')
                 }
 
-                const usesManagedPack = this.server?.rawServer?.ktz?.packManifest != null
-                setStatus(usesManagedPack ? text('checkingPack') : text('launching'))
+                setStatus(text('launching'))
 
                 let child
                 try {

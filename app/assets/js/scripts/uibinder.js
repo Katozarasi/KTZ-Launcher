@@ -338,7 +338,12 @@ async function validateSelectedAccount(){
     const selectedAcc = ConfigManager.getSelectedAccount()
     if(selectedAcc != null){
         const val = await AuthManager.validateSelected()
-        if(!val){
+        if(!val && selectedAcc === ConfigManager.getSelectedAccount()){
+            // A transient failure must not erase the saved Microsoft account.
+            if(selectedAcc.type === 'microsoft'){
+                if(window.ktzLaunchState !== 'starting') window.ktzCare?.sessionWarning()
+                return
+            }
             ConfigManager.removeAuthAccount(selectedAcc.uuid)
             ConfigManager.save()
             const accLen = Object.keys(ConfigManager.getAuthAccounts()).length

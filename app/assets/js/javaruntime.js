@@ -1,5 +1,5 @@
 const { latestOpenJDK, extractJdk, ensureJavaDirIsRoot } = require('helios-core/java')
-const { downloadFile } = require('helios-core/dl')
+const { download } = require('./transfer')
 const { validateLocalFile } = require('helios-core/common')
 const { validateJvm } = require('./javadiscovery')
 
@@ -19,13 +19,18 @@ function applyMinecraftJavaRequirements(distribution) {
 }
 
 async function installJavaRuntime(options, dataDirectory, progress = () => {}, dependencies = {}) {
-    const api = { latestOpenJDK, downloadFile, validateLocalFile, extractJdk, validateJvm, ...dependencies }
+    const api = { latestOpenJDK, validateLocalFile, extractJdk, validateJvm, ...dependencies }
     const asset = await api.latestOpenJDK(options.suggestedMajor, dataDirectory, options.distribution)
     if(!asset) throw new Error(`Java ${options.suggestedMajor} 다운로드 정보를 찾을 수 없습니다.`)
     progress('download', 0)
-    await api.downloadFile(asset.url, asset.path, ({ transferred }) => {
+    const onProgress = ({ transferred }) => {
         progress('download', asset.size > 0 ? Math.min(100, Math.trunc(transferred / asset.size * 100)) : 0)
-    })
+    }
+    if(api.downloadFile) await api.downloadFile(asset.url, asset.path, onProgress)
+    else await download([asset], { ...api.hooks, progress(info) {
+        onProgress(info)
+        api.hooks?.progress?.(info)
+    }})
     // An equal-sized corrupt download must never be extracted or selected.
     if(!await api.validateLocalFile(asset.path, asset.algo, asset.hash)) {
         throw new Error('Java 설치 파일 검증에 실패했습니다. 다시 시도해 주세요.')

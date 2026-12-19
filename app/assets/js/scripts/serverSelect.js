@@ -196,6 +196,7 @@ async function ktzPopulateServerSelect(){
 }
 
 async function ktzShowServerSelect(fromView = getCurrentView()){
+    if(window.ktzLaunchState === 'starting') return
     ktzServerSelectShownThisSession = true
     ktzServerSelectPreviousView = fromView || VIEWS.landing
     await ktzPopulateServerSelect()
@@ -211,6 +212,7 @@ ktzServerSelectConfirm.onclick = async () => {
 
     if(selectedServer != null){
         updateSelectedServer(selectedServer)
+        initNews()
         refreshServerStatus(true)
     }
 

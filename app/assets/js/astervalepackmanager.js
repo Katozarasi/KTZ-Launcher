@@ -3,8 +3,7 @@ const fs = require('fs-extra')
 const got = require('got')
 const path = require('path')
 const semver = require('semver')
-const { pipeline } = require('stream')
-const { promisify } = require('util')
+const {download} = require('./transfer')
 
 const ConfigManager = require('./configmanager')
 const { assertPackCompatibility } = require('./packcompatibility')
@@ -21,7 +20,7 @@ const USER_PRESERVED_PATHS = Object.freeze([
     'config/voicechat',
     'config/pastelpocket-client.properties'
 ])
-const pipelineAsync = promisify(pipeline)
+let transferHooks = null
 
 const FALLBACK_MANIFEST = require('./astervale-fallback.json')
 const mods = require('./astervalemods')
@@ -68,24 +67,13 @@ function runPowerShell(command){
     })
 }
 
-function formatBytes(bytes){
-    if(!Number.isFinite(bytes) || bytes <= 0){
-        return '0 MB'
-    }
-    return (bytes / (1024 * 1024)).toFixed(bytes >= 100 * 1024 * 1024 ? 0 : 1) + ' MB'
-}
-
-async function downloadUrl(url, destination, label){
-    const stream = got.stream(url, {
-        retry: { limit: 2 },
-        timeout: { request: 30 * 60 * 1000 }
-    })
-    stream.on('downloadProgress', progress => {
-        const percent = Number.isFinite(progress.percent) ? Math.round(progress.percent * 80) : null
-        const total = progress.total != null ? ` / ${formatBytes(progress.total)}` : ''
-        setStatus(`${label} ${formatBytes(progress.transferred)}${total}`, percent)
-    })
-    await pipelineAsync(stream, fs.createWriteStream(destination))
+async function downloadUrl(item, destination, label){
+    setStatus(label)
+    const cached = path.join(packRoot(), 'downloads', 'patches', item.sha256)
+    const target = item.fileName ? destination : cached
+    await download([{url: item.url, path: target, algo: 'sha256', hash: item.sha256, size: item.size}],
+        {...transferHooks, stream: got.stream})
+    if(target !== destination) fs.moveSync(target, destination, {overwrite: true})
 }
 
 function packRoot(){
@@ -514,7 +502,7 @@ async function ensureInstalledManagedInventory(manifest, state){
     if(invalid.length){
         setStatus('누락되거나 손상된 모드 ' + invalid.length + '개를 복구하고 있어요...')
         await mods.repair(gameDirectory(), invalid, () => downloadPack(manifest), patch, async (item, file) => {
-            await downloadUrl(item.url, file, '패치 모드 복구 중...')
+            await downloadUrl(item, file, '패치 모드 복구 중...')
             await verifyDownload(file, item)
         }, path.join(packRoot(), 'mod-backups'))
     }
@@ -563,7 +551,7 @@ async function prepareLivePatchFiles(patch){
         fs.ensureDirSync(path.dirname(destination))
 
         console.log('[KTZ AsterVale] Downloading live patch file:', item.path)
-        await downloadUrl(item.url, partial, '에스터베일 패치 다운로드 중...')
+        await downloadUrl(item, partial, '에스터베일 패치 다운로드 중...')
         await verifyDownload(partial, item)
         fs.moveSync(partial, destination, { overwrite: true })
     }
@@ -663,7 +651,6 @@ async function applyLivePatch(manifest){
 async function downloadPack(manifest){
     const downloadDir = path.join(packRoot(), 'downloads', manifest.version)
     const destination = path.join(downloadDir, manifest.fileName)
-    const partial = destination + '.part'
     fs.ensureDirSync(downloadDir)
 
     if(fs.existsSync(destination)){
@@ -677,17 +664,10 @@ async function downloadPack(manifest){
         }
     }
 
-    fs.removeSync(partial)
     setStatus('에스터베일 클라이언트팩을 다운로드하고 있어요...')
     console.log('[KTZ AsterVale] Downloading client pack ' + manifest.version + ':', manifest.url)
 
-    await downloadUrl(manifest.url, partial, '에스터베일 클라이언트팩 다운로드 중...')
-    try {
-        await verifyDownload(partial, manifest)
-        fs.renameSync(partial, destination)
-    } finally {
-        fs.rmSync(partial, {force: true})
-    }
+    await downloadUrl(manifest, destination, '에스터베일 클라이언트팩 다운로드 중...')
     return destination
 }
 
@@ -1116,7 +1096,17 @@ function applyManagedClientPreferences(manifest){
     console.log('[KTZ AsterVale] Selected managed shaderpack:', selected.file)
 }
 
-async function prepare(serverId, expectedServer){
+async function prepare(serverId, expectedServer, hooks = {}){
+    if(transferHooks) throw new Error('Pack update already in progress')
+    transferHooks = hooks
+    try {
+        return await preparePack(serverId, expectedServer)
+    } finally {
+        transferHooks = null
+    }
+}
+
+async function preparePack(serverId, expectedServer){
     if(serverId !== SERVER_ID){
         return null
     }
@@ -1177,12 +1167,29 @@ function reset(){
     fs.removeSync(path.join(packRoot(), 'live-patches'))
 }
 
+// Reading the news must never modify the installed state or download cache.
+async function notes(server, online){
+    let manifest = readInstalledState()?.manifest || FALLBACK_MANIFEST
+    if(online){
+        try {
+            const latest = readRelease(await got(MANIFEST_URL, {retry: {limit: 0}, timeout: {request: 3500}}).json())
+            assertPackCompatibility(latest, server)
+            if(!semver.valid(manifest.version) || semver.gte(latest.version, manifest.version)) manifest = latest
+        } catch(_err) { /* Offline: show the last installed notes. */ }
+    }
+    if(!Array.isArray(manifest.changelog) || !manifest.changelog.length) return null
+    const link = 'https://github.com/Katozarasi/KTZ-Launcher/releases/tag/astervale-client-pack-' + encodeURIComponent(manifest.version)
+    const content = manifest.changelog.filter(note => typeof note === 'string').map(note => '• ' + note).join('\n')
+    return {title: 'Aster Vale · ' + manifest.version, link, content, date: '', rawDate: 0, author: 'KTZ'}
+}
+
 function installedVersion(){
     return readInstalledState()?.installedVersion || null
 }
 
 module.exports = {
     MANIFEST_URL,
+    notes,
     prepare,
     reset,
     installedVersion,

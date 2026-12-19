@@ -35,7 +35,7 @@ async function main(){
     for(const required of ['/app/assets/js/javadiscovery.js', '/app/assets/js/javadiscoveryworker.js', '/app/assets/js/configureddistribution.js']) assert.ok(files.includes(required), `Missing runtime fix ${required}`)
     for(const privateRoot of ['/tools', '/admin', '/.codex-remote-attachments', '/.github', '/output', '/.ktz-cache']) assert.ok(!files.some(file => file === privateRoot || file.startsWith(privateRoot + '/')), `Private files packaged: ${privateRoot}`)
     for(const required of ['/app/assets/js/javaruntime.js', '/app/assets/js/packcompatibility.js']) assert.ok(files.includes(required), `Missing Minecraft 26 runtime support: ${required}`)
-    for(const name of ['astervalemods.js', 'astervalepackmanager.js', 'astervale-fallback.json']){
+    for(const name of ['astervalemods.js', 'astervalepackmanager.js', 'astervale-fallback.json', 'scripts/ktzCare.js', 'gamefiles.js', 'transfer.js', 'preferences.js', 'diagnosis.js']){
         const relative = 'app/assets/js/' + name
         assert.ok(files.includes('/' + relative), 'Missing pack recovery file ' + relative)
         assert.deepEqual(asar.extractFile(archive, path.normalize(relative)), fs.readFileSync(path.join(__dirname, '..', relative)))

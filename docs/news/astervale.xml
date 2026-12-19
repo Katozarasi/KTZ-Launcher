@@ -6,10 +6,10 @@
     <description>에스터베일 서버 공지 및 업데이트</description>
     <language>ko-kr</language>
     <item>
-      <title>에스터베일 클라이언트 준비</title>
-      <link>https://github.com/Katozarasi/KTZ-Launcher</link>
-      <description>NeoForge 1.21.4 클라이언트와 Leaf 서버를 위한 에스터베일 전용 환경을 준비했어요.</description>
-      <pubDate>Sun, 30 Aug 2026 00:00:00 +0900</pubDate>
+      <title>에스터베일 클라이언트팩 2.0.1</title>
+      <link>https://github.com/Katozarasi/KTZ-Launcher/releases/tag/astervale-client-pack-2.0.1</link>
+      <description>Minecraft 26.3 · NeoForge 26.3.0.101. 마을 상점과 Shift+F 메뉴를 개선하고 KatoUI 충돌 및 Emotecraft 연결 해제 문제를 수정했습니다.</description>
+      <pubDate>Sat, 19 Dec 2026 11:16:28 GMT</pubDate>
     </item>
   </channel>
 </rss>

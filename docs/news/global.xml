@@ -5,16 +5,10 @@
     <link>https://github.com/Katozarasi/KTZ-Launcher</link>
     <description>KTZ 런처 전체 공지사항</description>
     <item>
-      <title>KTZ 런처 통합 뉴스 테스트</title>
-      <link>https://github.com/Katozarasi/KTZ-Launcher</link>
-      <description>이 공지는 전체 뉴스 테스트용입니다. 어떤 서버를 선택해도 NEWS 화면에서 함께 표시됩니다.</description>
-      <pubDate>Thu, 04 Jun 2026 09:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>KTZ 런처 전체 공지 테스트</title>
-      <link>https://github.com/Katozarasi/KTZ-Launcher</link>
-      <description>전체 서버에 공통으로 표시되는 공지입니다.</description>
-      <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
+      <title>KTZ Launcher 3.5.0 · 다운로드 이어받기와 개인 설정 복원</title>
+      <link>https://github.com/Katozarasi/KTZ-Launcher/releases/tag/v3.5.0</link>
+      <description>라이브러리에서 게임을 켜지 않고 팩을 미리 받아보세요. 중단된 다운로드는 다시 시도하면 이어받습니다. 지원 탭에서 최근 게임 로그를 진단하고 음성채팅·외형·키 설정을 백업하거나 복원할 수 있어요.</description>
+      <pubDate>Sat, 19 Dec 2026 15:15:00 GMT</pubDate>
     </item>
   </channel>
 </rss>

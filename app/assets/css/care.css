@@ -1,0 +1,32 @@
+.ktz-redesign :is(#ktzCancelSlot, #ktzSpeed, #ktzPhases, #ktzAppTransfer, #ktzDiagnosis button)[hidden] { display: none !important; }
+.ktz-redesign #launch_details { max-width: 620px; gap: 12px; }
+.ktz-redesign #launch_details_right { display: flex; flex-direction: column; align-items: stretch; height: auto; }
+#ktzPhases { display: flex; flex-wrap: wrap; gap: 5px 12px; margin: 0 0 10px; font-size: 11px; line-height: 16px; }
+#ktzPhases [data-state="next"] { color: #96a2b8; }
+#ktzPhases [data-state="active"] { color: #abc3ff; font-weight: 800; }
+#ktzPhases [data-state="active"]::before { content: '› '; }
+#ktzPhases [data-state="done"] { color: #7bdfbf; }
+#ktzSpeed { color: #a9bffa; font-size: 11px; font-variant-numeric: tabular-nums; margin-top: 4px; white-space: normal; }
+#ktzCancelDownload { padding: 8px 10px; font-size: 11px; }
+#ktzUpdateSlot { display: flex; align-items: center; gap: 8px; }
+#ktzAppTransfer { color: #d2deff; background: #10192ded; font-size: 11px; max-width: 370px; font-variant-numeric: tabular-nums; }
+#ktzAppTransfer:disabled { opacity: 1; }
+.ktzPackActions { flex-wrap: wrap; }
+#ktzPreload { background: #5776e622; border-color: #91abff66; }
+#ktzLastLog { margin-top: 10px; }
+.ktzBackups { border-top: 1px solid #ffffff17; padding-top: 22px; margin-top: 24px; }
+.ktzBackups p, #ktzAdvice { font-size: 13px; line-height: 1.75; color: #b6c4dc; margin: 10px 0 16px; }
+.ktzBackups select { background: #0c111c; color: #d1dcf3; font-size: 13px; padding: 11px; border-radius: 9px; width: 100%; border: 1px solid #35405a; margin-bottom: 12px; }
+#ktzDiagnosis { background: #141b29; color: #f5f8ff; border-radius: 20px; padding: 26px; width: min(480px, 85vw); margin: auto; border: 1px solid #374667; box-shadow: 0 25px 120px #0009; }
+#ktzDiagnosis::backdrop { background: #020712b3; backdrop-filter: blur(6px); }
+#ktzDiagnosis > div { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+#ktzDismiss { color: #c1d3fe; font-size: 12px; border: none; background: transparent; }
+#ktzProblemTitle { font-size: 22px; margin-top: 20px; }
+#ktzDiagnosis .ktzRemedies { justify-content: start; margin-top: 22px; }
+#ktzDiagnosis .ktzRemedies button { font-size: 12px; padding: 10px 14px; border-radius: 10px; min-width: 0; }
+@media(max-width: 1100px), (max-height: 660px) {
+    .ktz-redesign #launch_details { gap: 8px; padding: 10px; }
+    #ktzPhases { gap: 3px 8px; margin-bottom: 6px; }
+    .ktzHeroCopy:has(#ktzPhases:not([hidden])) #ktzHeroDescription { display: none; }
+    #ktzAppTransfer { max-width: 235px; }
+}

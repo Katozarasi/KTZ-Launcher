@@ -1,0 +1,2 @@
+# Preserve binary and text defaults byte for byte for SHA-256 verification.
+app/assets/prominence2/defaults/** -text

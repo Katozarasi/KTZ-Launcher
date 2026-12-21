@@ -4,9 +4,10 @@ const { applyMinecraftJavaRequirements } = require('./javaruntime')
 // Helios caches resolved module paths. Rebuild that cache when the user
 // changes the data directory, including when a refresh falls back offline.
 class ConfiguredDistributionAPI extends DistributionAPI {
-    constructor(launcherDirectory, resolveDirectories, remoteUrl, devMode) {
+    constructor(launcherDirectory, resolveDirectories, remoteUrl, devMode, bundledServer = null) {
         super(launcherDirectory, null, null, remoteUrl, devMode)
         this.resolveDirectories = resolveDirectories
+        this.bundledServer = bundledServer
     }
 
     syncDirectories() {
@@ -19,19 +20,32 @@ class ConfiguredDistributionAPI extends DistributionAPI {
         }
     }
 
+    // Only launchers that ship the corresponding installer can offer the
+    // bundled pack. Never persist this extra entry in older versions' cache.
+    resolveDistribution(data) {
+        if(data && this.bundledServer && !data.getServerById(this.bundledServer.id)) {
+            const raw = data.rawDistribution
+            this.distribution = new HeliosDistribution({
+                ...raw, servers: [...raw.servers, this.bundledServer]
+            }, this.commonDir, this.instanceDir)
+            data = this.distribution
+        }
+        return applyMinecraftJavaRequirements(data)
+    }
+
     async getDistribution() {
         this.syncDirectories()
-        return applyMinecraftJavaRequirements(await super.getDistribution())
+        return this.resolveDistribution(await super.getDistribution())
     }
 
     async getDistributionLocalLoadOnly() {
         this.syncDirectories()
-        return applyMinecraftJavaRequirements(await super.getDistributionLocalLoadOnly())
+        return this.resolveDistribution(await super.getDistributionLocalLoadOnly())
     }
 
     async refreshDistributionOrFallback() {
         this.syncDirectories()
-        return applyMinecraftJavaRequirements(await super.refreshDistributionOrFallback())
+        return this.resolveDistribution(await super.refreshDistributionOrFallback())
     }
 }
 

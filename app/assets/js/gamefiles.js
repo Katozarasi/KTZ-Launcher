@@ -6,6 +6,9 @@ const { download } = require('./transfer')
 // Only their transport is replaced; verified files remain valid after an interrupted batch.
 async function prepareFiles(config, distro, raw, ui) {
     const common = config.getCommonDirectory()
+    if(raw.id === 'prominence2') {
+        await require('./prominence2').installLoader(common, distro.getServerById(raw.id))
+    }
     const roots = [common, path.join(config.getInstanceDirectory(), raw.id)].map(dir => path.resolve(dir) + path.sep)
     const mojang = new MojangIndexProcessor(common, raw.minecraftVersion)
     const distribution = new DistributionIndexProcessor(common, distro, raw.id)

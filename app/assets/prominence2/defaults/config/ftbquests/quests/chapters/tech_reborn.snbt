@@ -1,0 +1,2794 @@
+{
+	autofocus_id: "0B606A84A47E6984"
+	default_hide_dependency_lines: false
+	default_min_width: 320
+	default_quest_shape: ""
+	filename: "tech_reborn"
+	group: "49D52BD6447C5CC0"
+	icon: "techreborn:uu_matter"
+	id: "163D00BF8D9779C4"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4C244A59E076A502"
+			rewards: [{
+				id: "549B6A7BC52F7B2E"
+				type: "xp"
+				xp: 25
+			}]
+			subtitle: "Tech Reborn에 오신 것을 환영합니다! 이 기술 모드는 발전, 에너지 저장, 대량 아이템 보관, 도구 제작, 그리고 에너지와 고철을 이용한 재료 생산 기능을 제공합니다."
+			tasks: [{
+				id: "2A8A14E3AE26CD95"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4C244A59E076A502"]
+			description: [
+				"이제 수액을 채취해 볼 시간입니다."
+				"시작하시는 데 도움이 될 묘목을 준비했습니다."
+				""
+				"고무나무의 주황색 지점에 나무 꼭지를 우클릭하면 수액을 얻을 수 있으며,"
+				"이를 가열하여 고무로 만들 수 있습니다."
+			]
+			id: "0FECC424EA9A9500"
+			rewards: [
+				{
+					id: "7CAE99715D437227"
+					item: "techreborn:rubber_sapling"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "23D03C47BAD3F92E"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					id: "53C696F638ABEECF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "34D264E11AE94E6E"
+				item: {
+					Count: 1
+					id: "techreborn:treetap"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["4C244A59E076A502"]
+			id: "4B8D34860B127B5C"
+			subtitle: "향상된 특성을 지닌 정련된 철은 첨단 장치와 복잡한 회로를 구축하는 데 있어 토대가 됩니다."
+			tasks: [{
+				id: "1C5A76594ECF949E"
+				item: "techreborn:refined_iron_ingot"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"0FECC424EA9A9500"
+				"4B8D34860B127B5C"
+			]
+			icon: "techreborn:electronic_circuit"
+			id: "0B606A84A47E6984"
+			rewards: [{
+				id: "7155552E71BDD134"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.5d
+			subtitle: "이것들은 Tech Reborn 초반 단계의 기본 구성 요소입니다."
+			tasks: [
+				{
+					id: "5D724882A1DB66C7"
+					item: "techreborn:electronic_circuit"
+					type: "item"
+				}
+				{
+					id: "5318E64733931D32"
+					item: "techreborn:basic_machine_frame"
+					type: "item"
+				}
+			]
+			title: "기본 구성 요소"
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "321F9684523A91C8"
+			rewards: [
+				{
+					count: 6
+					id: "00CAF829AF3D6EB8"
+					item: "techreborn:insulated_copper_cable"
+					type: "item"
+				}
+				{
+					id: "2BDF6C690B03E6E0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "석탄 대신 에너지를 사용하여 작동할 수 있도록 업그레이드된 용광로입니다."
+			tasks: [{
+				id: "51B12088B713C89C"
+				item: "techreborn:electric_furnace"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1DD5BD434117A8DE"]
+			id: "7C20055475FCD3E8"
+			rewards: [{
+				id: "690F2F8FBD84705C"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "두 개의 철광석 제련로와 정련된 철을 사용하면 원시적인 합금 제련기를 제작할 수 있으며, 이를 통해 새로운 소재를 만들 수 있게 됩니다."
+			tasks: [{
+				id: "6679518F4EA446D9"
+				item: "techreborn:iron_alloy_furnace"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "0530526EE1A4901E"
+			rewards: [{
+				id: "7AE1271713CBDC76"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "석탄 대신 에너지를 사용하여 작동할 수 있도록 업그레이드된 철 합금 제련기입니다."
+			tasks: [{
+				id: "5E3E493E895A8172"
+				item: "techreborn:alloy_smelter"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "6E8C527CBF07F476"
+			rewards: [
+				{
+					count: 16
+					id: "6C2733BFFF4408A8"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "4F188AB8F83830FC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6F78F50B101FEB15"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "652C8E2B06F11F7A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [{
+				id: "71F14AE612B0B094"
+				item: "techreborn:grinder"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "184C7C8DE8D3C466"
+			rewards: [{
+				id: "0018F185E344814B"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "거침없는 힘과 정밀함을 자랑하는 이 기계적 걸작은 원자재에 엄청난 압력을 가합니다. \\n\\n이 기계는 Tech Reborn을 즐기는 여정에서 매우 유용하게 쓰일 것입니다."
+			tasks: [{
+				id: "07F8124CD1DA92EA"
+				item: "techreborn:compressor"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "1494D4D023A96CB4"
+			rewards: [
+				{
+					count: 4
+					id: "54FF71126B0AB965"
+					item: "techreborn:sap"
+					type: "item"
+				}
+				{
+					id: "754CA89815B79BAC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "원자재를 더 효율적으로 사용할 수 있게 해주는 기계로, 특히 대량으로 필요한 고무를 처리하는 데 유용합니다."
+			tasks: [{
+				id: "5A06A00223C86F71"
+				item: "techreborn:extractor"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "2A0E4313C171CC6C"
+			rewards: [{
+				count: 32
+				id: "644E1F0CA62D2ACF"
+				item: "techreborn:scrap"
+				type: "item"
+			}]
+			subtitle: "재활용기는 불필요한 물건을 처리하기 위한 궁극의 기계로, 어떤 물건이든 받아들여 에너지를 사용해 간단히 고철로 변환합니다."
+			tasks: [{
+				id: "2AA8BB537CAED9E3"
+				item: "techreborn:recycler"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "580F229A31EACBEB"
+			optional: true
+			rewards: [
+				{
+					count: 12
+					id: "4D61196FC6C934E3"
+					item: "techreborn:hv_cable"
+					type: "item"
+				}
+				{
+					id: "0137AE2CC473A208"
+					type: "xp"
+					xp: 50
+				}
+			]
+			subtitle: "주괴를 와이어로 가공하여 재료를 더 효율적으로 사용할 수 있게 해주는 기본적인 기계입니다."
+			tasks: [{
+				id: "380703B271FC9EC6"
+				item: "techreborn:wire_mill"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4B8D34860B127B5C"]
+			description: ["석탄 1개당 아이템 12.5개를 가열할 수 있습니다."]
+			id: "1DD5BD434117A8DE"
+			rewards: [
+				{
+					count: 8
+					id: "6D1E51ECDC221E10"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "2B02B0326D4E1E49"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "이는 기존 용광로에 비해 획기적으로 개선된 것으로, \\n손쉬운 자동화와 연료 효율이 더 뛰어난 제련 기능을 제공합니다."
+			tasks: [{
+				id: "3684F1DBE604A0D2"
+				item: "techreborn:iron_furnace"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"6E8C527CBF07F476"
+				"184C7C8DE8D3C466"
+			]
+			icon: "techreborn:carbon_plate"
+			id: "1D20EBA7D1490E46"
+			rewards: [{
+				id: "6712D49AB5CF2A0C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "3562F6023F1E61D6"
+					item: "techreborn:coal_dust"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "63A4CBFCA149C1BD"
+					item: "techreborn:carbon_fiber"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3E86AE4CD69F97CD"
+					item: "techreborn:carbon_mesh"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3DA4FFA735E199D7"
+					item: "techreborn:carbon_plate"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["184C7C8DE8D3C466"]
+			icon: "techreborn:advanced_alloy_plate"
+			id: "2B0A6AFE90C8D59C"
+			rewards: [{
+				id: "4D026D395893986F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "00B83AF65A092D15"
+					item: "techreborn:mixed_metal_ingot"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "62D4A655B9E2519E"
+					item: "techreborn:advanced_alloy_ingot"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "451A35D74A713F78"
+					item: "techreborn:advanced_alloy_plate"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"2B0A6AFE90C8D59C"
+				"1D20EBA7D1490E46"
+			]
+			id: "1293EEC801BC50DB"
+			rewards: [
+				{
+					id: "6DA9EA135FBF422C"
+					item: "techreborn:advanced_machine_frame"
+					type: "item"
+				}
+				{
+					id: "30B5E0E95E93A5CA"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.5d
+			subtitle: "축하합니다. 이곳이 바로 Tech Reborn의 중반부가 시작되는 지점입니다."
+			tasks: [
+				{
+					id: "2D038516235AF2D5"
+					item: "techreborn:advanced_machine_frame"
+					type: "item"
+				}
+				{
+					id: "13255A86D5736AD0"
+					item: "techreborn:advanced_circuit"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1293EEC801BC50DB"]
+			id: "54636677E54B866A"
+			rewards: [
+				{
+					id: "4F78C5834766F014"
+					item: "techreborn:overclocker_upgrade"
+					type: "item"
+				}
+				{
+					id: "419987A4AAB85B49"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.5d
+			subtitle: "산업용 원심분리기는 원심력을 활용하여 여러 새로운 자원을 추출할 수 있게 해줍니다."
+			tasks: [{
+				id: "4C6928017A7FB3DD"
+				item: "techreborn:industrial_centrifuge"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1293EEC801BC50DB"]
+			icon: "techreborn:industrial_blast_furnace"
+			id: "2D78300F936E7A0C"
+			tasks: [
+				{
+					id: "1226E757D14EDD3C"
+					item: "techreborn:industrial_blast_furnace"
+					type: "item"
+				}
+				{
+					count: 34L
+					id: "7002AE808B1E5790"
+					item: "techreborn:basic_machine_casing"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "1EE7521BEE92A9BD"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 20.0d
+		}
+		{
+			dependencies: ["1293EEC801BC50DB"]
+			icon: "techreborn:industrial_grinder"
+			id: "74A405518E3CD8F9"
+			tasks: [
+				{
+					id: "4CD8E57371485BD9"
+					item: "techreborn:industrial_grinder"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "6C338202D371D2D1"
+					item: "techreborn:basic_machine_casing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "37EEFDAE19491ED9"
+					item: "techreborn:advanced_machine_casing"
+					type: "item"
+				}
+				{
+					id: "0065BE8304BA85CA"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["1293EEC801BC50DB"]
+			id: "4E77F0C6FFEC6105"
+			tasks: [{
+				id: "72224FA916E2AAF7"
+				item: "techreborn:industrial_electrolyzer"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["4E77F0C6FFEC6105"]
+			dependency_requirement: "one_completed"
+			id: "798A2936F8F101CE"
+			rewards: [
+				{
+					count: 8
+					id: "4810F46DFEC9FF9F"
+					item: "techreborn:clay_dust"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "32CB967E54E34ADF"
+					item: "techreborn:bauxite_ore"
+					type: "item"
+				}
+			]
+			subtitle: "알루미늄은 주변의 다양한 물건에 포함된 성분입니다. 하지만 가장 쉽게 구할 수 있는 원료는 점토와 수반(bauxite)입니다. \\n\\n알루미늄을 얻으려면 점토 가루나 수반 가루를 전기 분해하거나, 수반 광석을 산업용 분쇄기로 분쇄하는 것이 권장됩니다."
+			tasks: [{
+				id: "02A3EB332C1AB3EA"
+				item: "techreborn:aluminum_dust"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["7C20055475FCD3E8"]
+			id: "04F3AC097C350502"
+			rewards: [{
+				id: "3905E75A63425523"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "니켈로 강화된 철로, 각 성분의 특성을 합친 것보다 더 강력한 합금입니다. \\n\\n혼합 금속 주괴를 제작할 때 더 높은 수율을 얻는 데 사용하거나, 중급 발전기 제작용 판재로 활용할 수 있습니다."
+			tasks: [{
+				id: "3C5858080E818E4B"
+				item: "techreborn:invar_ingot"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7C20055475FCD3E8"]
+			id: "0E82BECAC4A8AEAC"
+			rewards: [{
+				id: "0D27D050609A6F83"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "금과 은의 심플하고 우아한 조화."
+			tasks: [{
+				id: "3A9DB76F105E8215"
+				item: "techreborn:electrum_ingot"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7C20055475FCD3E8"]
+			id: "12D83CB0796A933C"
+			rewards: [{
+				id: "1A3B26DDD7A2744D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "주로 혼합 합금 주괴를 만드는 데 유용한 합금입니다."
+			tasks: [{
+				id: "5ABBEECED68127B8"
+				item: "techreborn:bronze_ingot"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2D78300F936E7A0C"]
+			id: "6C9B0FDA7EE4B25D"
+			rewards: [{
+				id: "7A20330E38BA86DE"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "산업용 용광로 제작에 필요함"
+			tasks: [{
+				id: "11F128742A956CB1"
+				item: "techreborn:aluminum_ingot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "092DCB6155BE06E0"
+			rewards: [{
+				id: "1E2EEAF93F7B7190"
+				type: "xp"
+				xp: 25
+			}]
+			subtitle: "업그레이드당 대기 시간을 25% 단축하는 놀라운 혁신, '오버클럭 업그레이드'로 기계의 진정한 잠재력을 끌어내십시오."
+			tasks: [{
+				id: "3812CF7D67D80458"
+				item: "techreborn:overclocker_upgrade"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			icon: "techreborn:transformer_upgrade"
+			id: "65503022D5B1F4E8"
+			rewards: [{
+				id: "7365B40CFA455252"
+				type: "xp"
+				xp: 25
+			}]
+			subtitle: "&8변압기는 지나간 시대의 잔재이자 과거의 유물입니다."
+			tasks: [{
+				id: "2180E191F6508826"
+				type: "checkmark"
+			}]
+			title: "&8변압기 업그레이드(비활성화)"
+			x: 9.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "35C85EA3FCAA00F7"
+			rewards: [{
+				id: "6F7E927090141567"
+				type: "xp"
+				xp: 25
+			}]
+			subtitle: "기계의 에너지 저장 용량을 늘려주는 다소 소박한 업그레이드입니다. \\n외부 에너지 버퍼를 마련하기 어려운 상황에서 유용합니다."
+			tasks: [{
+				id: "24742AD588296FAE"
+				item: "techreborn:energy_storage_upgrade"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "0AEB03456EB0F57B"
+			rewards: [{
+				id: "6EB6DEDAB55765BF"
+				type: "xp"
+				xp: 25
+			}]
+			subtitle: "작동할 때마다 기계에서 나는 그 귀에 거슬리는 징징거리는 소리, 지긋지긋하지 않으신가요? 딱 좋은 해결책이 있습니다. \\n기계에 머플러 업그레이드 부품을 장착하기만 하면... \\n\\n \"정전된 도서관에 갇힌 마임 연기자보다 더 조용해질 겁니다.\""
+			tasks: [{
+				id: "23342907C2834700"
+				item: "techreborn:muffler_upgrade"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1293EEC801BC50DB"]
+			icon: "techreborn:vacuum_freezer"
+			id: "269B6488664B348B"
+			rewards: [
+				{
+					count: 8
+					id: "71A6ABC37A2E1030"
+					item: "croptopia:kale_smoothie"
+					type: "item"
+				}
+				{
+					id: "1CD6B59FD74D711E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "글쎄요, 작동은 했어요. 하지만 이제 온도가 내려가질 않네요. 그건 기계가 좀 필요할 것 같아요."
+			tasks: [
+				{
+					id: "70D989DE9F7D5219"
+					item: "techreborn:vacuum_freezer"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "3708D32F7B370C08"
+					item: "techreborn:advanced_machine_casing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "33383711E431B7DC"
+					item: "techreborn:industrial_machine_casing"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["2D78300F936E7A0C"]
+			id: "295E413CB213B957"
+			rewards: [{
+				id: "4609F3E5198F6C2D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "강철과 텅스텐은 보통 합금할 수 없지만, 산업용 용광로라면 충분히 높은 온도에 도달할 수 있지 않을까요?"
+			tasks: [{
+				id: "6D9CA529DA493EA3"
+				item: "techreborn:hot_tungstensteel_ingot"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"269B6488664B348B"
+				"295E413CB213B957"
+			]
+			icon: "techreborn:tungstensteel_plate"
+			id: "4B1A6E2F469AAE0B"
+			rewards: [{
+				id: "0670C327D57DEC90"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "진공 동결 방식이 효과가 있는 것 같네요. 이제 이걸 좀 더 활용하기 좋은 형태로 만들어봐야겠습니다."
+			tasks: [
+				{
+					id: "02E0F3E0C75AC21D"
+					item: "techreborn:tungstensteel_ingot"
+					type: "item"
+				}
+				{
+					id: "6C9E879EB44A795C"
+					item: "techreborn:tungstensteel_plate"
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 20.5d
+		}
+		{
+			dependencies: ["4C244A59E076A502"]
+			hide_dependency_lines: true
+			id: "1693870F4F722022"
+			rewards: [
+				{
+					id: "11B458707ABFBAB9"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+				{
+					id: "650C661A3F147C46"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "가장 단순한 형태의 에너지 생산 방식으로, 연소 가능한 모든 물체를 소비하여 에너지로 변환합니다."
+			tasks: [{
+				id: "4552BEF1B44EFC04"
+				item: "techreborn:solid_fuel_generator"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "51A9F4178437FD07"
+			rewards: [{
+				id: "1613A8E14E54B31A"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "용암을 소모하여 16 E/t를 생성합니다."
+			tasks: [{
+				id: "165EF8ADBDF06081"
+				item: "techreborn:thermal_generator"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "04B3A406760469E3"
+			rewards: [{
+				id: "7F8E4B51EDFE4EA3"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "태양 에너지를 공급하며, 시간대에 따라 0 e/t에서 3 e/t 사이의 에너지를 생산합니다."
+			tasks: [{
+				id: "4A0FE367C19C4AAB"
+				item: "techreborn:basic_solar_panel"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "431ED7C239E9EAAD"
+			rewards: [{
+				id: "1B0706006E67E948"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "태양 에너지를 공급하며, 시간대에 따라 4 e/t에서 24 e/t 사이의 에너지를 생산합니다."
+			tasks: [{
+				id: "2091EDF29176543C"
+				item: "techreborn:industrial_solar_panel"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "1FFD224FD482EF52"
+			rewards: [{
+				id: "06008E4BD97EB4A1"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "태양 에너지를 공급하며, 시간대에 따라 0 e/t에서 12 e/t 사이의 에너지를 생성합니다."
+			tasks: [{
+				id: "16B83920347F3C2E"
+				item: "techreborn:advanced_solar_panel"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "5D007FE75F9D49CD"
+			rewards: [{
+				id: "7DC2FE3B0460E59C"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "태양 에너지를 공급하며, 시간대에 따라 8 e/t에서 48 e/t 사이의 전력을 생산합니다."
+			tasks: [{
+				id: "45F8A9240ED24AC2"
+				item: "techreborn:ultimate_solar_panel"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "3D1AAE6D95AE2CD1"
+			rewards: [{
+				id: "350F93D6450616AE"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "태양 에너지를 공급하며, 시간대에 따라 32 e/t에서 512 e/t 사이의 전력을 생산합니다."
+			tasks: [{
+				id: "5F8EC4A4168E505D"
+				item: "techreborn:quantum_solar_panel"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "155DDD4B9922FA5E"
+			rewards: [{
+				id: "380683C595DC06CE"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "디젤 또는 니트로 디젤을 소모하여 20 E/t를 생산합니다."
+			tasks: [{
+				id: "4CE7501F33BC237A"
+				item: "techreborn:diesel_generator"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "7312551AD8A0A859"
+			rewards: [{
+				id: "1CF785E7E3A1265B"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "헬륨 플라즈마를 소모하여 500 E/t를 생성합니다."
+			tasks: [{
+				id: "520114AF319D3149"
+				item: "techreborn:plasma_generator"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "45A0A55BF2CA1F2B"
+			rewards: [{
+				id: "0EA293B3691B5943"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "물과 접하는 면당 10 E/t를 생성합니다."
+			tasks: [{
+				id: "1BBBC06411C8F9A5"
+				item: "techreborn:water_mill"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "02382BFB96614F9C"
+			rewards: [{
+				id: "62577B37711241DE"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "15 E/t를 생성하며(뇌우 시 5배), y좌표 64 이상에 설치해야 합니다."
+			tasks: [{
+				id: "542F567D4B904633"
+				item: "techreborn:wind_mill"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "58AAB586CA993879"
+			rewards: [{
+				id: "2947DA3D896CBA29"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "3CE21F50680EA782"
+				item: "techreborn:semi_fluid_generator"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			id: "70132A3A1D58A70B"
+			rewards: [{
+				id: "347AD0396E500841"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "게임 후반부에는 많은 양의 텅스텐이 필요합니다. 이를 얻는 한 가지 방법은 용암이나 엔드스톤 가루를 원심분리하는 것입니다."
+			tasks: [{
+				id: "589E6DF494C9899A"
+				item: "techreborn:tungsten_small_dust"
+				type: "item"
+			}]
+			x: -9.0d
+			y: 17.5d
+		}
+		{
+			icon: "techreborn:tungsten_ore"
+			id: "2C0BD10615F7ECCA"
+			rewards: [
+				{
+					id: "717D232CEE2DF665"
+					item: "techreborn:tungsten_ore"
+					type: "item"
+				}
+				{
+					id: "4480A4526BFDF83A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "[\"\",\"다음 장소에서 찾을 수 있습니다: \",{\"text\":\"엔드\",\"color\":\"dark_purple\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"45D9C9CD7B2568A0\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":[]}},\".\"]"
+			tasks: [{
+				id: "6A1248D8D9D0D60A"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "techreborn:tungsten_ore"
+							}
+							{
+								Count: 1b
+								id: "oreclumps:raw_tungsten"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "텅스텐 광석"
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"111C5864D82F7986"
+				"0B606A84A47E6984"
+			]
+			id: "65E79EAA20C0778C"
+			optional: true
+			rewards: [{
+				id: "1FF224776EB64660"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "\"이 기계가 알아서 척척 해드립니다!\" \\n\\n양손에 스크랩 상자가 너무 많아 감당하기 힘드셨나요? 잘됐네요, 지금 바로 제작해 보세요! \\n'스크랩 상자 처리기'는 단 32 E/t의 저렴한 비용으로 어떤 스크랩박스든 열어줍니다."
+			tasks: [{
+				id: "291D48EFB3135E0D"
+				item: "techreborn:scrapboxinator"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["2A0E4313C171CC6C"]
+			id: "111C5864D82F7986"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "1F8E6EBAC4A39984"
+				item: "techreborn:scrap_box"
+				type: "item"
+			}]
+			subtitle: "새로 획득한 고철 조각 9개를 모으면 '스크랩 상자'를 만들 수 있는데, 이는 본질적으로 무작위 아이템이 들어 있는 전리품 상자입니다. 드디어 주변에 굴러다니던 그 수많은 조약돌을 제대로 활용할 수 있게 되었네요."
+			tasks: [{
+				id: "4EDB2AB05D681D47"
+				item: "techreborn:scrap_box"
+				type: "item"
+			}]
+			title: "누가 재활용이 재미있을 수 없다고 했나요?"
+			x: -1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "3B94C5DE174F2129"
+			rewards: [
+				{
+					id: "18E20C8A42EE6DCF"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "128AF7A40220E9A7"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+			]
+			subtitle: "아, 화학 반응기군요. 이 장치는 수많은 화학 물질을 결합할 수 있게 해주며, 썩은 살을 가죽으로 변환하거나 무엇보다도 &4'합성 레드스톤 결정'&r을 제작할 수 있게 해줍니다."
+			tasks: [{
+				id: "61A585395D8A4B9D"
+				item: "techreborn:chemical_reactor"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["1293EEC801BC50DB"]
+			icon: "techreborn:implosion_compressor"
+			id: "021AE38A81AD9FAC"
+			rewards: [
+				{
+					count: 16
+					id: "64040F09E5A3BCB7"
+					item: "minecraft:tnt"
+					type: "item"
+				}
+				{
+					id: "0E974A2C5E8B0C14"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "이리듐 합금은 워낙 단단해서 일반적인 압축기로는 판재로 가공하기 어려울 겁니다. 아마 폭발을 이용해야 할지도 모르겠네요. 물론, 철저히 제어된 폭발이어야 하겠지만요."
+			tasks: [
+				{
+					id: "3A1046333BFC28A7"
+					item: "techreborn:implosion_compressor"
+					type: "item"
+				}
+				{
+					count: 26L
+					id: "615F78673F0F5B4A"
+					item: "techreborn:advanced_machine_casing"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "7B86674432D514BF"
+			optional: true
+			rewards: [
+				{
+					id: "285FFEEE947C7397"
+					item: "minecraft:end_rod"
+					type: "item"
+				}
+				{
+					id: "0758D6620583173E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			subtitle: "자원이 부족하다면 지금이 바로 조립 기계를 장만할 때일지도 모릅니다. 이를 이용하면 비용을 절감할 수 있는 회로 제작법을 활용할 수 있기 때문이죠. \\n\\n특히 흥미로울 만한 제작법으로 '겉날개'가 있는데, 과연 '엔드 막대기'는 어떻게 구하실 건가요?"
+			tasks: [{
+				id: "78C15C1B7EE47356"
+				item: "techreborn:assembly_machine"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			icon: "techreborn:industrial_sawmill"
+			id: "40E8EBF7F584D035"
+			optional: true
+			rewards: [
+				{
+					count: 16
+					id: "577E0B7D6DCC3A4A"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					id: "0604545F2866F0C9"
+					type: "xp"
+					xp: 125
+				}
+			]
+			subtitle: "모든 절단 작업에 필요한 솔루션을 제공합니다."
+			tasks: [
+				{
+					id: "42F4868A18350546"
+					item: "techreborn:industrial_sawmill"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "3EF3F0E1C9E6A79A"
+					item: "techreborn:basic_machine_casing"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "63B51FC12E117C0B"
+					item: "techreborn:advanced_machine_casing"
+					type: "item"
+				}
+				{
+					id: "5148D4CFF61103D7"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "1C6065E1743B9C52"
+			rewards: [
+				{
+					id: "637208C8ED2F0392"
+					item: "techreborn:cupronickel_heating_coil"
+					type: "item"
+				}
+				{
+					id: "313C45BF7E92EF5C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "백동 반지와 니크롬 가열 코일을 만드는 데 필수적입니다."
+			tasks: [{
+				id: "61EB29D2429158AB"
+				item: "techreborn:rolling_machine"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			id: "5531416A72A727DD"
+			rewards: [{
+				id: "3EF3E3AC8E313DE4"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "메탄이나 수소를 사용하여 16 E/t를 생성합니다."
+			tasks: [{
+				id: "5F7EAFB0DA50BA3D"
+				item: "techreborn:gas_turbine"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"35B27CC7FEF8F5A2"
+				"57706419A89EA464"
+			]
+			id: "5C320307CEC5B785"
+			rewards: [{
+				id: "7D4B408C552F1B4E"
+				type: "xp"
+				xp: 250
+			}]
+			size: 1.5d
+			subtitle: "이제 마지막 단계에 접어들었습니다!"
+			tasks: [{
+				id: "47F1A5E80CBC5BDB"
+				item: "techreborn:industrial_machine_frame"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"17F560332DD3CF3D"
+				"1975556CF28F04D1"
+				"5C320307CEC5B785"
+			]
+			id: "5158324CF1B1D4B6"
+			rewards: [
+				{
+					count: 120
+					id: "4D1D147C3C17F7EF"
+					item: "techreborn:scrap"
+					type: "item"
+				}
+				{
+					id: "036775AF46B6BB54"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					id: "1B00B4EF18C0F950"
+					item: "prominent:molten_remnant"
+					type: "item"
+				}
+			]
+			size: 1.5d
+			subtitle: "UU물질 하나당 30ke와 30개의 스크랩이 필요합니다."
+			tasks: [{
+				id: "1BBA400588034739"
+				item: "techreborn:matter_fabricator"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 28.5d
+		}
+		{
+			dependencies: ["5158324CF1B1D4B6"]
+			id: "6270F1A6D37F24CD"
+			rewards: [
+				{
+					count: 8
+					id: "364A5EA8244C92CC"
+					item: "techreborn:uu_matter"
+					type: "item"
+				}
+				{
+					id: "3615BE92ED69050A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "이 가공하기 쉬운 물질로 다양한 재료를 만들어낼 수 있는데, 고철과 에너지로만 만들어졌다는 사실이 놀라울 따름입니다."
+			tasks: [{
+				id: "0BBF4D7C215F638C"
+				item: "techreborn:uu_matter"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["6FB5FA2FACF2C776"]
+			id: "1975556CF28F04D1"
+			rewards: [{
+				id: "67A45204F840430F"
+				type: "xp"
+				xp: 500
+			}]
+			subtitle: "에너지 흐름에 최적화된 칩으로, 더 높은 전력을 소비하는 기계를 제작할 수 있게 해줍니다."
+			tasks: [{
+				id: "3ECBC4143FC5A363"
+				item: "techreborn:energy_flow_chip"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 28.5d
+		}
+		{
+			dependencies: [
+				"1ACA7BC9FA7FE69D"
+				"1C0835381B14085C"
+			]
+			id: "6FB5FA2FACF2C776"
+			rewards: [{
+				count: 2
+				id: "2B9168ECE7151CE9"
+				item: "techreborn:industrial_circuit"
+				type: "item"
+			}]
+			subtitle: "더 높은 수준의 에너지 저장이 가능한 개량형 에너지 결정."
+			tasks: [{
+				id: "45E5F8FC569EE84B"
+				item: "techreborn:lapotron_crystal"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 23.5d
+		}
+		{
+			dependencies: ["6FB5FA2FACF2C776"]
+			id: "17F560332DD3CF3D"
+			rewards: [
+				{
+					count: 4
+					id: "05D623F419071631"
+					item: "techreborn:raw_iridium"
+					type: "item"
+				}
+				{
+					id: "7453EE95C442F24E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "일반적인 배터리보다 훨씬 더 많은 전력을 보유하고 있습니다."
+			tasks: [{
+				id: "5F242A10C40929D6"
+				item: "techreborn:lapotronic_orb"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 26.0d
+		}
+		{
+			dependencies: [
+				"0EA4DBE7B695EF01"
+				"4D85BA63BD54984A"
+				"57026EAE5D560F4F"
+				"56FAF66CFEE8E937"
+			]
+			icon: "techreborn:fusion_control_computer"
+			id: "2567CBAC31932921"
+			rewards: [
+				{
+					id: "25521FA4B1BC8EB1"
+					type: "xp"
+					xp: 10000
+				}
+				{
+					id: "6026CF9C2D1DD4C4"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+			]
+			size: 1.5d
+			subtitle: "무한한 힘! 뭐, 적어도 그에 버금가는 수준이죠. \\n\\n핵융합로를 사용하면 16ke/t의 에너지를 생산하거나, 구하기 힘든 이리듐을 추가로 얻을 수도 있습니다."
+			tasks: [
+				{
+					id: "51219F8329031846"
+					item: "techreborn:fusion_control_computer"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "754F0211C1C0E7C1"
+					item: "techreborn:fusion_coil"
+					type: "item"
+				}
+			]
+			x: -11.5d
+			y: 21.25d
+		}
+		{
+			dependencies: ["7B86674432D514BF"]
+			id: "413301782F770B3C"
+			rewards: [{
+				id: "6C2EF701F589D509"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "최상위 등급의 회로로, 라포트론 크리스탈을 만드는 데 많이 사용됩니다. 또한 조립 기계에서 칩을 더 저렴하게 제작하는 데에도 유용합니다."
+			tasks: [{
+				id: "0DBB0836120AC951"
+				item: "techreborn:industrial_circuit"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["165D860455970922"]
+			id: "1ACA7BC9FA7FE69D"
+			rewards: [
+				{
+					count: 16
+					id: "74896DDB6D03AB80"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "4168B11729B6DC63"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "01A6D88A5F6AD03F"
+				item: "techreborn:energy_crystal"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			icon: "techreborn:lazurite_dust"
+			id: "1C0835381B14085C"
+			rewards: [{
+				id: "7A08AD74BB2E804D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "청금석을 원심분리하면 천람석 가루를 추출할 수 있습니다."
+			tasks: [{
+				id: "0EB8463992259B6E"
+				item: "techreborn:lazurite_dust"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["2D78300F936E7A0C"]
+			id: "768D5C3D77FF6E73"
+			rewards: [{
+				id: "0B7555C7BE1F0351"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "산업용 용광로 제작에 필요함"
+			tasks: [{
+				id: "35998FD4169397FC"
+				item: "techreborn:platinum_ingot"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["021AE38A81AD9FAC"]
+			icon: "techreborn:iridium_alloy_plate"
+			id: "7667BBB2FDBEE6FD"
+			rewards: [{
+				id: "5E7476CAEB1053F3"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "가장 강력한 아이템에만 사용되는, 믿을 수 없을 만큼 강력한 합금입니다."
+			tasks: [
+				{
+					id: "6DED9BED3775F9AF"
+					item: "techreborn:iridium_alloy_ingot"
+					type: "item"
+				}
+				{
+					id: "0B908B5351EFC006"
+					item: "techreborn:iridium_alloy_plate"
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["74A405518E3CD8F9"]
+			id: "6F8C6808A1DFFAF6"
+			rewards: [
+				{
+					id: "7099324AE0D1605F"
+					item: "techreborn:platinum_dust"
+					type: "item"
+				}
+				{
+					id: "47510D8E617D8D6F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "산업용 분쇄기를 사용하여 이리듐 광석, 셸던나이트 광석 또는 바다의 심장을 분쇄하면 백금 가루를 얻을 수 있습니다."
+			tasks: [
+				{
+					count: 4L
+					id: "207DA8DE7EC31384"
+					item: "techreborn:platinum_small_dust"
+					type: "item"
+				}
+				{
+					id: "4AB61620ACA37D7C"
+					item: "techreborn:platinum_dust"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 19.0d
+		}
+		{
+			dependencies: ["20EEBAECDE001362"]
+			id: "35B27CC7FEF8F5A2"
+			rewards: [{
+				id: "007AC751CDEB1E05"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "주괴를 압축하는 것만큼이나 간단합니다."
+			tasks: [{
+				id: "06CACE2DE8C79372"
+				item: "techreborn:titanium_plate"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["18502D23303A1E69"]
+			id: "57706419A89EA464"
+			rewards: [{
+				id: "4E1C47C0C85612C7"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "주괴를 압축하는 것만큼이나 간단합니다."
+			tasks: [{
+				id: "07DE61C5409C8499"
+				item: "techreborn:chrome_plate"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 24.0d
+		}
+		{
+			dependencies: ["3B94C5DE174F2129"]
+			id: "4F602E2F6FAB89A4"
+			rewards: [{
+				id: "0F249FDA1DFDD4A6"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "이 결정들은 에너지 저장에 매우 적합하지만, 단독으로는 어렵고 아마도 실리콘과 같은 물질을 함께 사용해야 할 것입니다."
+			tasks: [{
+				count: 2L
+				id: "7FC5FFEDE19B9B09"
+				item: "techreborn:synthetic_redstone_crystal"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["09E861B40170663A"]
+			id: "165D860455970922"
+			rewards: [{
+				id: "59C10F6F3DA9253C"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "실리콘 판은 수많은 전자 기기에 훌륭한 기반이 됩니다."
+			tasks: [{
+				id: "02F7A547AD759DF7"
+				item: "techreborn:silicon_plate"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["1975556CF28F04D1"]
+			id: "57026EAE5D560F4F"
+			tasks: [{
+				id: "4FB683F05FE662F0"
+				item: "techreborn:superconductor"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["74A405518E3CD8F9"]
+			id: "17CA52458876D1A2"
+			rewards: [
+				{
+					id: "679D64F176FE8AC8"
+					item: "techreborn:chrome_dust"
+					type: "item"
+				}
+				{
+					id: "141EEB1DBF1C774D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			subtitle: "&d붉은 스피넬 가루&r 또는 &d우바로바이트 가루&r를 전기분해하여 획득"
+			tasks: [{
+				id: "534064218996E258"
+				item: "techreborn:chrome_dust"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["2D78300F936E7A0C"]
+			id: "18502D23303A1E69"
+			rewards: [{
+				id: "09AC3B453C3195FB"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "산업용 용광로 제작에 필요함"
+			tasks: [{
+				id: "70A1F2E53F54E6BC"
+				item: "techreborn:chrome_ingot"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 23.0d
+		}
+		{
+			dependencies: ["5158324CF1B1D4B6"]
+			icon: "techreborn:fluid_replicator"
+			id: "450844598EA2B15C"
+			rewards: [
+				{
+					count: 8
+					id: "2CE88053F984353E"
+					item: "techreborn:uu_matter"
+					type: "item"
+				}
+				{
+					id: "6B31E96B29695381"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			size: 1.5d
+			subtitle: "UU물질과 에너지를 사용하여 유체를 생성할 수 있게 합니다."
+			tasks: [
+				{
+					id: "0CE334E96C157044"
+					item: "techreborn:fluid_replicator"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "151464870E891833"
+					item: "techreborn:advanced_machine_casing"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 30.0d
+		}
+		{
+			dependencies: ["2D78300F936E7A0C"]
+			id: "20EEBAECDE001362"
+			rewards: [{
+				id: "75A1FFD14C987E3F"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "산업용 용광로 제작에 필요함"
+			tasks: [{
+				id: "343344D621957055"
+				item: "techreborn:titanium_ingot"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 23.0d
+		}
+		{
+			dependencies: ["4E77F0C6FFEC6105"]
+			dependency_requirement: "one_completed"
+			id: "3C7470C5AD12685B"
+			rewards: [
+				{
+					id: "190B40D5363C0971"
+					item: "techreborn:titanium_dust"
+					type: "item"
+				}
+				{
+					id: "0FD2ED29DC948BEE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			subtitle: "수반 가루를 전기 분해하거나 '바다의 심장'을 산업용으로 분쇄하여 얻을 수 있습니다."
+			tasks: [
+				{
+					count: 4L
+					id: "0DA297D99037F6EF"
+					item: "techreborn:titanium_small_dust"
+					type: "item"
+				}
+				{
+					id: "0E4CF6F0FC9209F6"
+					item: "techreborn:titanium_dust"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			id: "09E861B40170663A"
+			rewards: [{
+				id: "7611E87DBC8FCEFB"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "잘게 부순 부싯돌을 전기 분해하면 그 안에서 규소를 추출할 수 있습니다. 어쩌면 이를 활용해 전력 저장 능력을 강화할 수 있지 않을까요? \\n\\n 규소 전지를 얻으려면 부싯돌 가루 8개 또는 모래 16개를 전기 분해해야 합니다."
+			tasks: [{
+				id: "5CE6032CC87B34F1"
+				item: {
+					Count: 1
+					id: "techreborn:cell"
+					tag: {
+						fluid: "techreborn:silicon"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -7.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["4E77F0C6FFEC6105"]
+			id: "47F58263B3BC7423"
+			rewards: [{
+				id: "4AA19910297C408D"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "에메랄드 가루 또는 엔더 진주 가루를 전기 분해하여 획득"
+			tasks: [{
+				id: "0AF35CD2565EEA8F"
+				item: {
+					Count: 1
+					id: "techreborn:cell"
+					tag: {
+						fluid: "techreborn:beryllium"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 5.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["47F58263B3BC7423"]
+			hide_dependency_lines: true
+			id: "56FAF66CFEE8E937"
+			tasks: [{
+				id: "15A70C1F6B1EC78D"
+				item: "techreborn:iridium_neutron_reflector"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 25.0d
+		}
+		{
+			dependencies: ["2D78300F936E7A0C"]
+			id: "2E3FBB60A25E5D78"
+			rewards: [{
+				id: "5165EEB904E8D8CC"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "산업용 용광로 제작에 필요함"
+			tasks: [{
+				id: "05CF67CC863B72AE"
+				item: "techreborn:steel_ingot"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 21.0d
+		}
+		{
+			dependencies: [
+				"413301782F770B3C"
+				"05B36051F3720CE6"
+			]
+			id: "0329BD60DC6D06EE"
+			rewards: [{
+				id: "73E410ED47ED5529"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "12D7BEBA244E1F33"
+				item: "techreborn:data_storage_chip"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 9.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "1C8A1CCA830490CB"
+			rewards: [{
+				count: 2
+				id: "27DCBCD49AA5DE6E"
+				item: "techreborn:raw_iridium"
+				type: "item"
+			}]
+			subtitle: "오버월드의 y: -64에서 y: 0 사이에서 찾을 수 있습니다."
+			tasks: [{
+				icon: "techreborn:iridium_ore"
+				id: "06B0300A6DEE26B1"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "techreborn:iridium_ore"
+							}
+							{
+								Count: 1b
+								id: "techreborn:deepslate_iridium_ore"
+							}
+							{
+								Count: 1b
+								id: "techreborn:raw_iridium"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "이리듐 광석"
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			id: "3205EC70BE4459B5"
+			rewards: [{
+				id: "2DE71BA6FC1F2791"
+				item: "techreborn:iridium_ingot"
+				type: "item"
+			}]
+			subtitle: "이리듐 광석은 매우 희귀하므로, 대신 &d백금 가루&r를 원심분리해 보는 것도 좋습니다."
+			tasks: [{
+				count: 9L
+				id: "0C94799CDB680ED0"
+				item: "techreborn:iridium_nugget"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			id: "2F55B192381ACFEA"
+			rewards: [{
+				id: "455CFE7BF5FBD6B0"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "드디어 니켈을 얻을 수 있는 확실한 방법이 생겼습니다. \\n\\n금 원석, 철 원석 또는 구리 원석을 원심 분리하여 얻을 수 있습니다."
+			tasks: [{
+				id: "0F54F493D0225711"
+				item: "techreborn:nickel_nugget"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			id: "7BCA3069494D846D"
+			rewards: [
+				{
+					id: "09DD04D133D7E69A"
+					item: "techreborn:advanced_circuit"
+					type: "item"
+				}
+				{
+					id: "70E6D44C49EEB274"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "산업용 분쇄기에 물 대신 수은을 사용하면 생산량을 크게 늘릴 수 있습니다.레드스톤 가루나 진사 가루를 원심분리하여 얻을 수 있습니다."
+			tasks: [{
+				id: "7EB84992550383DB"
+				item: {
+					Count: 1
+					id: "techreborn:cell"
+					tag: {
+						fluid: "techreborn:mercury"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -5.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["7B86674432D514BF"]
+			id: "05B36051F3720CE6"
+			rewards: [{
+				id: "54A48134879E23CC"
+				type: "xp"
+				xp: 250
+			}]
+			tasks: [{
+				id: "74DCB6BD9F14606B"
+				item: "techreborn:data_storage_core"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["6FDBDD89518BE8CC"]
+			id: "00B093F4B096E8AD"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55E794C08540EC36"
+				type: "random"
+			}]
+			subtitle: "나무 꼭지와 배수관을 결합하면 고무나무 옆에 설치하는 것만으로 수액 채취를 완전히 자동화할 수 있어, 수액이 생성될 때마다 자동으로 수집하게 됩니다. 또한 수집된 수액을 바로 아래에 있는 인벤토리로 옮겨 담는 기능도 갖추고 있습니다."
+			tasks: [{
+				id: "4201C27A6E90A694"
+				item: "techreborn:resin_basin"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["12D83CB0796A933C"]
+			id: "1714FE36622421C5"
+			rewards: [{
+				id: "22156D7D3E9DE422"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "주먹으로 기계를 13번이나 부수고 나서야, 당신은 더 좋은 방법이 있을 것이라는 사실을 깨닫습니다. \\n\\n렌치를 사용하면 Shift+우클릭으로 기계를 즉시 부술 수 있으며, 단순히 우클릭하는 것만으로 기계를 회전시킬 수도 있습니다."
+			tasks: [{
+				id: "337C97BACC685BC4"
+				item: "techreborn:wrench"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "6FDBDD89518BE8CC"
+			rewards: [
+				{
+					id: "30C94AA0135DEE4F"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					id: "4387693E0F246DB8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "배수구를 사용하면 그보다 높은 위치에 있는 액체를 안으로 끌어들일 수 있는데, 이를 활용한 간단한 예로 무한 물을 생성하는 것을 들 수 있습니다."
+			tasks: [{
+				id: "444C97DD9E4D08BF"
+				item: "techreborn:drain"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["2E3FBB60A25E5D78"]
+			id: "4EC6EDCA11D03D33"
+			tasks: [{
+				id: "2F8549741E0DE995"
+				item: "techreborn:advanced_machine_casing"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			hide_dependency_lines: true
+			id: "572DF2570C4C66DB"
+			rewards: [{
+				id: "0C47668538334F9D"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "번개 한 번당 262 kE의 에너지를 생성합니다. 그 위에 철제 울타리를 설치하십시오. 여러 개를 연결하면 번개가 피뢰침에 떨어질 확률이 높아집니다."
+			tasks: [{
+				id: "15146E5AA52C1488"
+				item: "techreborn:lightning_rod"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1693870F4F722022"]
+			hide_dependency_lines: true
+			id: "743284A1B75A8DF4"
+			rewards: [{
+				id: "533E6573740B052E"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "diamond"
+			subtitle: "위에 드래곤 알이 놓여 있는 동안 4 E/t를 생성합니다."
+			tasks: [{
+				id: "605DE8DE7039EC01"
+				item: "techreborn:dragon_egg_syphon"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4C244A59E076A502"]
+			description: [
+				"기계 설정 시스템은 다소 복잡하게 느껴질 수 있습니다."
+				"하지만 도움이 필요한 분들을 위해 간단히 설명해 드리겠습니다."
+				""
+				"설정 시스템을 열려면 Tech Reborn 기계 UI 왼쪽에 있는 렌치 아이콘을 클릭하세요. 그런 다음 설정하려는 슬롯을 누르면 해당 면의 현재 설정 상태의 팝업창이 뜹니다. 여기서 설정할 면을 클릭하여 입력(input), 출력(output), 비활성화(disabled) 상태를 순서대로 변경할 수 있습니다. 또한 자동 입력이나 자동 출력(auto-output) 상자를 체크하면, 설정된 면에 인접한 인벤토리와 아이템을 자동으로 주고받도록 기계를 작동시킬 수 있습니다. 영상으로 확인하고 싶으시다면 아래 모드 제작자가 만든 시스템 관련 영상을 시청해보세요."
+				""
+				"{\"text\":\"여기를 클릭하세요 \",\"color\":\"light_purple\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.youtube.com/watch?v=ZPFeYfYnbZ8\"}}"
+			]
+			icon: "techreborn:wrench"
+			id: "75F9505657FC73C7"
+			min_width: 300
+			rewards: [{
+				id: "0CD65CB1DD39DE23"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7F660A99AE621E58"
+				title: "Power Explained"
+				type: "checkmark"
+			}]
+			title: "장비 구성"
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4C244A59E076A502"]
+			description: [
+				"이 모드의 구버전(v1.12)에서는 기기가 감당할 수 있는 것보다 높은 등급의"
+				"전력을 사용하면 기기가 폭발하거나 케이블이 파손되곤 했습니다."
+				""
+				"하지만 현재는 더 이상 그렇지 않습니다."
+				"REI(아이템 확인 모드)에서 변압기(transformer)를 여전히 볼 수는 있지만,"
+				"실제로는 사용할 필요가 없습니다. "
+				""
+				"요약하자면, 변압기는 에너지 흐름을 제한하는 용도로만 유용합니다."
+			]
+			icon: "techreborn:mv_transformer"
+			id: "5A13FA3A0CA0D42E"
+			rewards: [{
+				id: "1F09C044E56D1A97"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3230525C56067DC2"
+				type: "checkmark"
+			}]
+			title: "에너지 등급"
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7ADC3916197FD452"]
+			id: "6F3656370E280D7E"
+			rewards: [{
+				id: "50940BB0E3324BD8"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&4[주의]&r 최고 설정으로 작동 시 약 250블록 높이로 튕겨 올라가게 됩니다."
+			tasks: [{
+				id: "46185A68133BECF9"
+				item: "techreborn:launchpad"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			id: "7ADC3916197FD452"
+			rewards: [{
+				id: "1E8E96C0A2672560"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "대리석 가루 8개를 원심분리하면 소량의 마그네슘 가루를 얻을 수 있습니다."
+			tasks: [{
+				id: "280F862450B60870"
+				item: "techreborn:magnesium_dust"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			id: "51C20BC96894193F"
+			rewards: [{
+				id: "0EB90446B6F1DCA7"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&d점토 가루&r를 전기분해하여 얻습니다."
+			tasks: [{
+				id: "5F81C31F20D5C3FF"
+				item: {
+					Count: 1
+					id: "techreborn:cell"
+					tag: {
+						fluid: "techreborn:lithium"
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -6.5d
+			y: 15.5d
+		}
+		{
+			dependencies: ["51C20BC96894193F"]
+			id: "23E8B5EC08A0E818"
+			rewards: [{
+				id: "587A79E9F5F0497A"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "레드 셀 배터리보다 약간 향상된 아이템"
+			tasks: [{
+				id: "6A5DDDDDBFA199C9"
+				item: "techreborn:lithium_ion_battery"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["17F560332DD3CF3D"]
+			id: "2CB5CC1C5578F55C"
+			rewards: [{
+				id: "0C7C80ABE27B5F8D"
+				type: "xp"
+				xp: 500
+			}]
+			subtitle: "에너지 출력 속도를 조절할 수 있는 배터리."
+			tasks: [{
+				id: "4EC8F12E4FAE7017"
+				item: "techreborn:adjustable_su"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 25.0d
+		}
+		{
+			dependencies: ["2CB5CC1C5578F55C"]
+			id: "0755F9408C40BEAF"
+			rewards: [
+				{
+					id: "4EAEB06E8D84AFF2"
+					item: "techreborn:interdimensional_su"
+					type: "item"
+				}
+				{
+					id: "599492957C88789F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			subtitle: "\"에너지용 엔더 상자\" – 설치한 모든 차원간 SU는 동일한 에너지 저장소를 공유합니다. \\n\\n즉, 이제 번거로운 전선 없이도 어디로든 전력을 전송할 수 있습니다."
+			tasks: [{
+				id: "1EC10578A151B015"
+				item: "techreborn:interdimensional_su"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["1ACA7BC9FA7FE69D"]
+			id: "171A4C89C39736B6"
+			rewards: [{
+				count: 2
+				id: "3F035872FD37D72A"
+				item: "techreborn:synthetic_redstone_crystal"
+				type: "item"
+			}]
+			subtitle: "배터리 박스의 대규모 업그레이드로, 전력 저장 용량이 100배 증가합니다."
+			tasks: [{
+				id: "570F0A8582EBE17D"
+				item: "techreborn:medium_voltage_su"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["171A4C89C39736B6"]
+			id: "3B37983AD8B3CF2E"
+			rewards: [{
+				id: "6AED6A4BB5656CDD"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "MFE에 래포트론 크리스탈을 통합하면 동일한 공간에 10배 더 많은 전력을 저장할 수 있습니다."
+			tasks: [{
+				id: "4DA5E0CAEF44963D"
+				item: "techreborn:high_voltage_su"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["17F560332DD3CF3D"]
+			id: "6B52D321A0EF5F16"
+			rewards: [{
+				id: "71947EDEDDC8429A"
+				type: "xp"
+				xp: 500
+			}]
+			subtitle: "기기를 하나씩 충전하는 데 지치셨다면 딱 맞는 제품이 있습니다. 바로 'Charge-o-mat'인데요, 이 제품을 사용하면 기기 6대를 동시에 충전할 수 있습니다."
+			tasks: [{
+				id: "6D62105FFC0F091C"
+				item: "techreborn:charge_o_mat"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 26.0d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			id: "027AD844F4FB9141"
+			rewards: [{
+				id: "679717B6EEF25686"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "&d발광석 가루&r 또는 &d엔드스톤 가루&r를 원심분리하여 획득"
+			tasks: [{
+				id: "4A1E3052BA466275"
+				item: {
+					Count: 1
+					id: "techreborn:cell"
+					tag: {
+						fluid: "techreborn:helium"
+					}
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["027AD844F4FB9141"]
+			id: "294215B4FB3EECE0"
+			subtitle: "헬륨을 원심분리하면 발전용 핵융합로에 사용할 수 있는 헬륨-3를 얻을 수 있습니다."
+			tasks: [{
+				id: "25A4B89E70351DEC"
+				item: {
+					Count: 1
+					id: "techreborn:cell"
+					tag: {
+						fluid: "techreborn:helium3"
+					}
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: 16.0d
+		}
+		{
+			dependencies: ["294215B4FB3EECE0"]
+			id: "36F930BA493C2C11"
+			subtitle: "헬륨 셀을 캔에 담아 가공하면 헬륨 냉각재 셀을 얻을 수 있으며, 이는 초전도체나 속도 업그레이드를 제작하는 데 유용하게 쓰입니다."
+			tasks: [{
+				id: "4F7F2D652B05C988"
+				item: "techreborn:helium_coolant_cell_60k"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "27BCA249C899D9D9"
+			rewards: [{
+				id: "2E2112C5B7ECDC53"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "온갖 종류의 통조림을 만드는 데 유용합니다."
+			tasks: [{
+				id: "08B194682125468C"
+				item: "techreborn:solid_canning_machine"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0B606A84A47E6984"]
+			id: "012565300A42D6AF"
+			rewards: [
+				{
+					id: "481D5660F8E3DAB4"
+					item: "techreborn:red_cell_battery"
+					type: "item"
+				}
+				{
+					id: "03801F4061592D3B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "이 작은 물건으로 인벤토리에 있는 모든 아이템을 충전할 수 있습니다."
+			tasks: [{
+				id: "0639682D9D4A3097"
+				item: "techreborn:red_cell_battery"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["012565300A42D6AF"]
+			id: "62CF041CC3936840"
+			rewards: [{
+				id: "37EF23391958E4DB"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.5d
+			subtitle: "가장 기본적인 형태의 전력 저장 장치입니다. \\n\\nTech Reborn의 모든 전력 저장 블록에서 점(dot)으로 표시된 부분은 출력(output)이며, 그 외의 모든 부분은 입력(input)이라는 점을 유념해 주십시오."
+			tasks: [{
+				id: "008657CBA0FB8DEF"
+				item: "techreborn:low_voltage_su"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["23E8B5EC08A0E818"]
+			id: "08539D3A6DD8CCC4"
+			rewards: [{
+				id: "1BB0A925FFF7DDFF"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "기본 드릴의 업그레이드 버전."
+			tasks: [{
+				id: "0EB012CDC43799A4"
+				item: "techreborn:advanced_drill"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["23E8B5EC08A0E818"]
+			id: "6F294BDDCBE56ADC"
+			rewards: [{
+				id: "7E88CC83CBB70143"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "기본 전기톱의 업그레이드 버전입니다."
+			tasks: [{
+				id: "4925568E8F7BE505"
+				item: "techreborn:advanced_chainsaw"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["23E8B5EC08A0E818"]
+			id: "3A48F4CC869FF2D2"
+			rewards: [{
+				id: "7D018429EB105030"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "기본 착암기의 업그레이드 버전입니다.\\n\\nShift + 우클릭으로 모드를 전환하세요."
+			tasks: [{
+				id: "76AB7E201181D97C"
+				item: "techreborn:advanced_jackhammer"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["62CF041CC3936840"]
+			id: "2138553C5281A8D4"
+			rewards: [
+				{
+					count: 3
+					id: "727F65BE59A9B308"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "38BBBE0A9A8036A4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "기본 곡괭이를 대체할 수 있는 전동 공구입니다."
+			tasks: [{
+				id: "3F29383093AA2D0B"
+				item: "techreborn:basic_drill"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["62CF041CC3936840"]
+			id: "1A2F3CF0B221FD05"
+			rewards: [
+				{
+					count: 3
+					id: "7F43AB882922E89C"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "3A00B1CD2314425A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "기존의 일반 도끼를 대체할 수 있는 전동 공구입니다."
+			tasks: [{
+				id: "737943C5E3E57F9F"
+				item: "techreborn:basic_chainsaw"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["62CF041CC3936840"]
+			id: "5377541DA4BDA88B"
+			rewards: [
+				{
+					count: 3
+					id: "37911770DB8476BC"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "6E048672CC0043B7"
+					type: "xp"
+					xp: 25
+				}
+			]
+			subtitle: "돌과 같은 블록을 채굴하기 위해 특별히 제작된 도구입니다. \\n\\n즉, 광석은 채굴하지 않습니다. 터널을 뚫거나 공간을 확보하는 데 유용합니다."
+			tasks: [{
+				id: "38A8E198F2C91E95"
+				item: "techreborn:basic_jackhammer"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"08539D3A6DD8CCC4"
+				"6F294BDDCBE56ADC"
+			]
+			id: "62C3A712591A293B"
+			rewards: [{
+				id: "53B61AE783443EBF"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "\"팔방미인이지만 어느 하나 제대로 하는 것은 없다.\" \\n\\n이 도구는 곡괭이, 도끼, 삽, 그리고 검의 기능을 모두 갖추고 있습니다."
+			tasks: [{
+				id: "62CB9A8C633A22BA"
+				item: "techreborn:omni_tool"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["62CF041CC3936840"]
+			id: "4AE8F4A153B06D00"
+			rewards: [{
+				count: 4
+				id: "36DA5236403CD13D"
+				item: "techreborn:sap"
+				type: "item"
+			}]
+			subtitle: "나무 수액 채취용 탭을 너무 많이 써보다 보니, 이제는 이를 대체할 전동 도구를 만들어야 할 때가 된 것 같습니다."
+			tasks: [{
+				id: "5A4F9B374B9A0AA3"
+				item: "techreborn:electric_treetap"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["62CF041CC3936840"]
+			id: "1F2AC22D367D6FFF"
+			rewards: [{
+				id: "4F03B110EE741B5A"
+				item: "minecraft:diamond_ore"
+				type: "item"
+			}]
+			subtitle: "광석 등을 그 형태를 온전히 유지한 채 채취하기 위한 도구."
+			tasks: [{
+				id: "3B3E16367B5812BD"
+				item: {
+					Count: 1
+					id: "techreborn:rock_cutter"
+					tag: {
+						Enchantments: [{
+							id: "minecraft:silk_touch"
+							lvl: 1s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6FB5FA2FACF2C776"]
+			id: "511F3C68A35B3376"
+			rewards: [{
+				id: "2336DC04A6A1FB93"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "고급 드릴의 업그레이드로, 활성화 시 3x3 범위의 채굴이 가능해집니다."
+			tasks: [{
+				id: "18F910715867129C"
+				item: "techreborn:industrial_drill"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 24.5d
+		}
+		{
+			dependencies: ["6FB5FA2FACF2C776"]
+			id: "550922A9A8A74FE9"
+			rewards: [{
+				id: "13021EB777D29A63"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "고급 전기톱의 업그레이드로, 한 번의 휘두르기로 나무 전체를 베어낼 수 있게 해줍니다."
+			tasks: [{
+				id: "6F5585FDEC1776A9"
+				item: "techreborn:industrial_chainsaw"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 22.5d
+		}
+		{
+			dependencies: ["6FB5FA2FACF2C776"]
+			id: "00B67CACCECF1701"
+			rewards: [{
+				id: "41DBC212B02B6CA7"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "고급 착암기의 업그레이드로, 채굴 범위를 더욱 확장할 수 있습니다."
+			tasks: [{
+				id: "2362AABD36C3AA96"
+				item: "techreborn:industrial_jackhammer"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["1975556CF28F04D1"]
+			id: "5C37197479F5BFC1"
+			tasks: [{
+				id: "7478EF4685BA3CE3"
+				item: "techreborn:player_detector"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 28.5d
+		}
+		{
+			dependencies: ["57026EAE5D560F4F"]
+			id: "34E1E575091AA498"
+			rewards: [{
+				id: "6A071CA925EDEED2"
+				item: "techreborn:superconductor_cable"
+				type: "item"
+			}]
+			subtitle: "궁극의 케이블"
+			tasks: [{
+				id: "2E93F9B8361D923E"
+				item: "techreborn:superconductor_cable"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["54636677E54B866A"]
+			icon: {
+				Count: 1
+				id: "techreborn:cell"
+				tag: {
+					fluid: "techreborn:deuterium"
+				}
+			}
+			id: "0EA4DBE7B695EF01"
+			rewards: [
+				{
+					count: 16
+					id: "64C7182DA50C8F90"
+					item: "techreborn:cell"
+					type: "item"
+				}
+				{
+					id: "5558AC68627F877F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "중수소를 얻는 과정은 3단계로 이루어집니다.\\n\\n1. 물 셀 5개를 전기분해합니다.\\n2. 물 셀 5개를 원심분리하여 수소 셀 4개를 얻습니다.\\n3. 수소 셀 4개를 원심분리하여 중수소 셀 1개를 얻습니다."
+			tasks: [
+				{
+					id: "1D57F91C9BB9BDD0"
+					item: {
+						Count: 1
+						id: "techreborn:cell"
+						tag: {
+							fluid: "techreborn:electrolyzed_water"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3DACC8581655E639"
+					item: {
+						Count: 1
+						id: "techreborn:cell"
+						tag: {
+							fluid: "indrev:hydrogen_still"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0473DB90779BB954"
+					item: {
+						Count: 1
+						id: "techreborn:cell"
+						tag: {
+							fluid: "techreborn:deuterium"
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Deuterium Cell"
+			x: -11.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["0EA4DBE7B695EF01"]
+			id: "4D85BA63BD54984A"
+			rewards: [{
+				id: "261E9C91CC2C52A5"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "삼중수소는 4개의 중수소 셀을 단순히 원심분리하여 얻을 수 있습니다."
+			tasks: [{
+				id: "45796A556B155191"
+				item: {
+					Count: 1
+					id: "techreborn:cell"
+					tag: {
+						fluid: "techreborn:tritium"
+					}
+				}
+				type: "item"
+			}]
+			x: -12.0d
+			y: 18.0d
+		}
+		{
+			id: "458F77D5647A05A9"
+			subtitle: "[\"\",\"다음 장소에서 찾을 수 있습니다: \",{\"text\":\"엔드\",\"color\":\"dark_purple\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"45D9C9CD7B2568A0\"},\"hoverEvent\":{\"action\":\"show_text\",\"contents\":[]}},\".\"]"
+			tasks: [{
+				id: "1B7DF5ACF6C0B3CE"
+				item: "techreborn:sheldonite_ore"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+	]
+	title: "&f테크 리본"
+}

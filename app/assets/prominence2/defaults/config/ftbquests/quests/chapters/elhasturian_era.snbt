@@ -1,0 +1,2442 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 320
+	default_quest_shape: ""
+	filename: "elhasturian_era"
+	group: "3DBADFFDA1FDAD84"
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "eldritch_end:textures/mob_effect/hastur_presence.png"
+		}
+	}
+	id: "38345D0552E8A4AF"
+	images: [
+		{
+			dependency: "73DA5990952CEA35"
+			height: 1.0d
+			image: "derelict:item/fancy_cobweb_with_spider_nest"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.2544642857142847d
+			y: -1.8125d
+		}
+		{
+			color: 6066477
+			dependency: "1B7B89009822EDC3"
+			height: 2.0d
+			image: "bosses_of_mass_destruction:textures/particle/magic_circle_23.png"
+			order: 4
+			rotation: 0.0d
+			width: 2.0d
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.3d
+			image: "decorative_blocks:block/bonfire"
+			order: 1
+			rotation: 0.0d
+			width: 1.3d
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "chipped:block/deepslate/rough_deepslate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "chipped:block/deepslate/rough_deepslate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "chipped:block/deepslate/rough_deepslate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "chipped:block/deepslate/rough_deepslate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/cracked_deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "supplementaries:block/ash"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: -2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/cracked_deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/cracked_deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/cracked_deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "supplementaries:block/ash"
+			rotation: 0.0d
+			width: 1.2d
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 12.0d
+			y: -1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 11.0d
+			y: -2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 13.0d
+			y: 1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "chipped:block/deepslate/rough_deepslate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/cracked_deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 7.0d
+			y: -1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependency: "7BFDABFDF6FB2206"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependency: "1B7B89009822EDC3"
+			height: 3.0d
+			image: "enchanted:item/circle_talisman_large_1"
+			order: 2
+			rotation: 0.0d
+			width: 3.0d
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependency: "1B7B89009822EDC3"
+			height: 1.0d
+			image: "enchanted:block/glyph_10"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependency: "1B7B89009822EDC3"
+			height: 1.0d
+			image: "enchanted:block/glyph_3"
+			rotation: 0.0d
+			width: 1.0d
+			x: 12.5d
+			y: -1.0d
+		}
+		{
+			dependency: "1B7B89009822EDC3"
+			height: 1.0d
+			image: "enchanted:block/glyph_6"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			dependency: "1B7B89009822EDC3"
+			height: 1.0d
+			image: "enchanted:block/glyph_5"
+			rotation: 0.0d
+			width: 1.0d
+			x: 14.5d
+			y: 1.0d
+		}
+		{
+			dependency: "73DA5990952CEA35"
+			height: 1.0d
+			image: "enchanted:block/glyph_gold"
+			rotation: 180.0d
+			width: 1.0d
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.0d
+			image: "derelict:item/fancy_cobweb"
+			order: 33
+			rotation: 0.0d
+			width: 1.0d
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.0d
+			image: "derelict:item/fancy_cobweb_with_spider_nest"
+			order: 33
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.0d
+			image: "derelict:block/spider_egg"
+			order: 33
+			rotation: 22.0d
+			width: 1.0d
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_18"
+			rotation: 0.0d
+			width: 1.2d
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_9"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_23"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_12"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_16"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.2d
+			image: "chipped:block/black_concrete/ctm/black_concrete_panel_ctm/0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_16"
+			rotation: 0.0d
+			width: 1.2d
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_23"
+			rotation: 0.0d
+			width: 1.2d
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_18"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 8.0d
+			y: 7.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.1d
+			image: "derelict:block/spider_silk_strand_top"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.33d
+			image: "derelict:block/spider_silk_strand"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.1d
+			image: "derelict:block/spider_silk_strand_bottom"
+			rotation: 0.0d
+			width: 1.0d
+			x: 9.0d
+			y: 9.0d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 17.0d
+			y: 3.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/polished/deepslate_cut_polished"
+			order: 1
+			rotation: 0.0d
+			width: 1.2d
+			x: 18.0d
+			y: 2.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 17.0d
+			y: 4.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 17.0d
+			y: 2.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 17.0d
+			y: 1.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 17.0d
+			y: 0.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 19.0d
+			y: 0.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 19.0d
+			y: 1.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 19.0d
+			y: 2.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 19.0d
+			y: 3.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 19.0d
+			y: 4.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/polished/deepslate_cut_polished"
+			order: 1
+			rotation: 0.0d
+			width: 1.2d
+			x: 18.0d
+			y: 1.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/polished/deepslate_cut_polished"
+			order: 1
+			rotation: 0.0d
+			width: 1.2d
+			x: 18.0d
+			y: 0.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/polished/deepslate_cut_polished"
+			rotation: 0.0d
+			width: 1.2d
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/polished/deepslate_cut_polished"
+			rotation: 0.0d
+			width: 1.2d
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			order: 1
+			rotation: 0.0d
+			width: 1.2d
+			x: 16.0d
+			y: 4.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 15.0d
+			y: 4.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles1"
+			rotation: 0.0d
+			width: 1.2d
+			x: 16.0d
+			y: 3.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "minecraft:block/cracked_deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 15.0d
+			y: 3.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles1"
+			rotation: 0.0d
+			width: 1.2d
+			x: 16.0d
+			y: 2.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "minecraft:block/cracked_deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 15.0d
+			y: 2.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "minecraft:block/deepslate_tiles"
+			rotation: 0.0d
+			width: 1.2d
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "botania:block/apothecary_deepslate_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: 17.0d
+			y: -0.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "botania:block/apothecary_deepslate_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: 19.0d
+			y: -0.5d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "create:block/palettes/stone_types/cut/deepslate_cut"
+			rotation: 0.0d
+			width: 1.2d
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "supplementaries:block/fire_pit_side"
+			rotation: 0.0d
+			width: 1.2d
+			x: 18.0d
+			y: -1.0d
+		}
+		{
+			dependency: "6E9C9D719B4FF675"
+			height: 1.2d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 1.2d
+			x: 18.0d
+			y: -1.23d
+		}
+		{
+			dependency: "1927685D184EE33C"
+			height: 1.7d
+			image: "testosterone:block/beer_fluid_flow"
+			rotation: 0.0d
+			width: 1.7d
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependency: "1927685D184EE33C"
+			height: 2.0d
+			image: "minecraft:block/bamboo_trapdoor_frame"
+			rotation: 0.0d
+			width: 2.0d
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependency: "1927685D184EE33C"
+			height: 4.5d
+			image: "ftblibrary:icons/nbt/list"
+			rotation: 0.0d
+			width: 4.5d
+			x: 0.15d
+			y: 6.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 0.75d
+			image: "minecraft:textures/gui/checkmark.png"
+			rotation: 0.0d
+			width: 0.75d
+			x: 1.5d
+			y: 6.79d
+		}
+		{
+			dependency: "4F5307B3779A6AB9"
+			height: 0.75d
+			image: "minecraft:textures/gui/checkmark.png"
+			rotation: 0.0d
+			width: 0.75d
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependency: "42D4036B51BBB3F1"
+			height: 0.75d
+			image: "minecraft:textures/gui/checkmark.png"
+			rotation: 0.0d
+			width: 0.75d
+			x: 1.5d
+			y: 5.25d
+		}
+		{
+			dependency: "3030011D88FE9091"
+			height: 2.0d
+			image: "prominent:item/hourglass"
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 11.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "chipped:block/deepslate/ctm/overlapping_deepslate_tiles_ctm/2"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: 10.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "chipped:block/deepslate/ctm/overlapping_deepslate_tiles_ctm/2"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: 10.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "chipped:block/deepslate/ctm/overlapping_deepslate_tiles_ctm/2"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: 10.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "chipped:block/deepslate/ctm/overlapping_deepslate_tiles_ctm/2"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "chipped:block/deepslate/ctm/overlapping_deepslate_tiles_ctm/2"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: 9.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "chipped:block/deepslate/ctm/overlapping_deepslate_tiles_ctm/2"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: 9.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "regions_unexplored:block/brimwood_planks"
+			rotation: 0.0d
+			width: 1.2d
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "regions_unexplored:block/brimwood_planks"
+			rotation: 0.0d
+			width: 1.2d
+			x: -0.5d
+			y: 8.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "regions_unexplored:block/brimwood_planks"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.5d
+			y: 8.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "thaumon:block/arcane_stone_pillar"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 10.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "thaumon:block/arcane_stone_pillar"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 9.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "thaumon:block/arcane_stone_pillar"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "thaumon:block/arcane_stone_pillar"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: 10.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "thaumon:block/arcane_stone_pillar"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "thaumon:block/arcane_stone_pillar"
+			rotation: 0.0d
+			width: 1.2d
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "chipped:block/pointed_dripstone/deepslate_pointed_dripstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 7.0d
+		}
+		{
+			dependency: "4A6D6413952D62ED"
+			height: 1.2d
+			image: "chipped:block/pointed_dripstone/deepslate_pointed_dripstone_down_frustum"
+			rotation: 0.0d
+			width: 1.2d
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependency: "3B4199AF98C58326"
+			height: 1.2d
+			image: "prominent:block/volcanic_cinderstone"
+			rotation: 0.0d
+			width: 1.2d
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependency: "34CA824A855AF82F"
+			height: 1.0d
+			image: "eldritch_end:textures/mob_effect/corruption.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependency: "66FA883FD0CBC7E7"
+			height: 1.0d
+			image: "eldritch_end:item/etyr_ingot"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependency: "07F912CCB09E8B1C"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_0"
+			rotation: 0.0d
+			width: 1.2d
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_16"
+			rotation: 0.0d
+			width: 1.2d
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependency: "6BFBEE564664116B"
+			height: 1.2d
+			image: "derelict:block/arachnite/arachnite_16"
+			rotation: 0.0d
+			width: 1.2d
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/exploration/bosses/arachne"
+			dependency: "6BFBEE564664116B"
+			height: 1.0d
+			hover: ["Wiki Entry"]
+			image: "prominent:textures/icon/dialogue/heads/skellak.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/game-mechanics/mechanics/cinders"
+			dependency: "3030011D88FE9091"
+			height: 1.0d
+			hover: ["click for the Cinders wiki entry"]
+			image: "prominent:textures/gui/cinders.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: 11.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["04AF2E026BB918AE"]
+			description: ["&c공허의 침공 모든 챕터를 완료하면 이 확장판의 이야기가 열립니다."]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "eldritch_end:textures/mob_effect/hastur_presence.png"
+				}
+			}
+			id: "73DA5990952CEA35"
+			rewards: [{
+				advancement: "prominent:level_50"
+				auto: "invisible"
+				criterion: ""
+				id: "1D56AC4A22CDB24A"
+				title: "&e51~65레벨 해금"
+				type: "advancement"
+			}]
+			shape: "diamond"
+			size: 1.5d
+			tasks: [{
+				advancement: "prominent:end_of_voids_invasion"
+				criterion: ""
+				id: "190537CB8ABEDC05"
+				title: "&d공허의 침공 메인 퀘스트 끝내기"
+				type: "advancement"
+			}]
+			title: "&e하스투르의 시대"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["73DA5990952CEA35"]
+			description: [
+				"&7&o아주 오래 전, 스켈락은 이계의 존재들과 맞서 크툴루라는 원시 존재를 쓰러뜨려 가뒀다."
+				"&7&o그 추종자들이 흩어질 쯤, 크툴루의 먼 친척인 &e촉수 달린 키 큰 두건의 괴물&7이 봉인에서 풀려났다. 스켈락은 그의 탈출을 저지하지 못했고, 긴 세월동안 다시 보지 못했다."
+				"&7&o그 후 공허 속 남은 세력이 서로를 노린 끝에, 모든 영역은 한없이 나약해졌다."
+				"{@pagebreak}"
+				"&e&o황색의 제왕이 돌아오고 말았다."
+				"&e&o모든 이들이 그 앞에 무릎 끓을 때까지 그는 멈추지 않을 것이다."
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "579138B8DB19724C"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "3E72FE8109B34FDF"
+				title: "계속하기"
+				type: "checkmark"
+			}]
+			title: "&6챕터 I &f지평선 아래 그림자"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["579138B8DB19724C"]
+			description: [
+				"&8편지에는 이렇게 적혀있다:"
+				""
+				"&7&o「챔피언이여. 상황이 급박하네."
+				"&7&o그가 바로 모든 불경한 존재들의 원초이며, 하스투르라 불리는 것을 확인했네."
+				"&7&o그의 기운이 가까이 느껴져."
+				"&7&o모든 방어 태세를 갖춰야 하네. 왕국이 위험에 처했을지도 모르네."
+				"&7&o가능한 한 빠리 이곳으로 오게. 자네가 필요하네, 플레임본이여."
+				"&7&o무기에 '강타' 부여를 하는 것도 잊지 말게."
+				"&7&o하스투르의 추종자들은 언데드일터이니. 최악의 상황에 꼭 대비하게.」"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "soulsweapons:blood_vial_recipe_page"
+			id: "440126C71C47DB94"
+			shape: "octagon"
+			tasks: [{
+				icon: "prominent:flameborn_stone"
+				id: "449870D454BEB253"
+				title: "플레임본 돌을 사용해 왕국으로 돌아가기"
+				type: "custom"
+			}]
+			title: "&e스켈락에게서 온 긴급 편지"
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["440126C71C47DB94"]
+			description: [
+				"&6권장 레벨 60"
+				""
+				"&7한때 대마법사이자 헥스들의 수장이었던 자."
+				"&7바즈의 용사들에게 쓰러졌던 그가, 하스투르의 손에 다시 살아났다."
+				""
+				"&7이제 교단의 일원이자 하스투르의 힘을 부여받은 그는"
+				"&7스켈락의 계획을 저지하는 임무를 맡게 되었다. 그는 신더스톤 깊은 곳으로"
+				"&7향하려는 자들을 납치하고 살해하고 있다."
+				""
+				"&e주문력이 부족하면 강타로 그의 방벽을 찢어라!"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "2D24C45915E27222"
+			rewards: [
+				{
+					count: 3
+					id: "6E0F1E016DBC1DDF"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "1130E573AFE26B87"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					advancement: "prominent:bosses/fallen_archmage"
+					auto: "invisible"
+					criterion: ""
+					id: "60AC3AD41DA68C0E"
+					title: "The Fallen Archmage"
+					type: "advancement"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				entity: "sbprom:hasturmagus"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "eldritch_end:item/hastur_crown"
+					}
+				}
+				id: "3247325A58CE070C"
+				title: "&e부활한 구마스 처치하기"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&fLv.60 &6구마스, 타락한 대마법사"
+			x: 2.25d
+			y: 2.25d
+		}
+		{
+			dependencies: ["579138B8DB19724C"]
+			description: [
+				"&7&o타락 주입으로 방어구에 타락을 더할 수도 있다. 타락에 따라 강해지는 능력에 쓰인다."
+				""
+				"&7&o특성 트리의 액티브 스킬은 특수한 효과를 지니게 되며, 타락 수치에 따라 성능이 강화된다."
+				""
+				"&7&o타락 주입 형판은 엔드 도시 전리품으로 찾을 수 있다."
+				""
+				"&e대장간 작업대에 원하는 장비와 재료를 함께 놓고 쓸 수 있습니다."
+				""
+				"&e대음 재료를 주입할 수 있다."
+				"&f대장장이 형판(타락)  |  방어구  |  &6특수아이템"
+				""
+				"&6특수 아이템"
+				"&f· 돌연변이의 사지 (+10 타락 증가)"
+				"&f· 돌연변이의 심장 (+20 타락 증가)"
+				"&f· 크살, 얼굴 없는 눈 (+35 타락 증가)"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "34CA824A855AF82F"
+			rewards: [{
+				id: "54A81371F005122B"
+				item: "prominent:molten_remnant"
+				type: "item"
+			}]
+			shape: "octagon"
+			tasks: [{
+				id: "14FE830D52563C60"
+				item: "eldritch_end:corruption_upgrade_pattern"
+				type: "item"
+			}]
+			title: "&e타락으로 향하는 길: 주입"
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["579138B8DB19724C"]
+			description: [
+				"&7&o에티르 주입을 사용하면 방어구에 타락 저항력을 부여하며, 축적된 오염 수치에 대응할 수 있다."
+				""
+				"&7&o긍정적 효과는 타락 수치만으로 적용되지만, 부정적 효과는 에티르 수치를 포함한 총 타락 수치로 결정된다."
+				""
+				"&e에티르 주입 형판은 엔드 도시 전리품으로 찾을 수 있습니다."
+				"&e대장장이 작업대에 원하는 장비와 재료를 함께 놓고 쓸 수 있습니다."
+				""
+				"&e다음 아이템으로 주입할 수 있습니다:"
+				"대장장이 형판(에티르)  |  방어구  |  &6에티르 주괴 (+10 타락 저항력)"
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "66FA883FD0CBC7E7"
+			rewards: [{
+				id: "0CF598B77802C9EA"
+				item: "prominent:molten_remnant"
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "40986AEC7D527067"
+				item: "eldritch_end:etyr_upgrade_pattern"
+				type: "item"
+			}]
+			title: "&e에티르로 향하는 길: 주입"
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2D24C45915E27222"]
+			description: ["&7이제 구마스가 쓰러졌으니, 그 어떤 것도 돌의 힘을 방해하지 못할 것입니다."]
+			hide_until_deps_complete: true
+			id: "3B4199AF98C58326"
+			rewards: [{
+				id: "35A23DE50A6FE289"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			subtitle: "플레임본 스톤을 사용하여 왕국으로 돌아가세요"
+			tasks: [{
+				icon: "prominent:flameborn_stone"
+				id: "02FDC0AF50942BCF"
+				title: "플레임본 돌을 사용하기"
+				type: "custom"
+			}]
+			title: "&e희망의 부름"
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3B4199AF98C58326"]
+			description: [""]
+			hide_until_deps_complete: true
+			id: "22F6869970216C4A"
+			rewards: [{
+				id: "4512F3E563421D04"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "&k황색의 제왕이 강림하였다"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "eldritch_end:textures/mob_effect/hastur_presence.png"
+					}
+				}
+				id: "0C361982C9B8C730"
+				title: "&6Meet the King in Yellow"
+				type: "custom"
+			}]
+			title: "&8그의 존재"
+			x: 6.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22F6869970216C4A"]
+			description: ["&7플레임본 스톤이 하스투르에게 탈취당하는 동안, 왕국은 그 추종자들의 공격을 받았습니다."]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "vinery:textures/mob_effect/lava_walker.png"
+				}
+			}
+			id: "7BFDABFDF6FB2206"
+			rewards: [
+				{
+					id: "498A365500114F38"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "114EB48A8FDBB817"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "vinery:textures/mob_effect/lava_walker.png"
+					}
+				}
+				id: "5689CF4DF840682A"
+				title: "그를 만난 후 왕국에 가세요"
+				type: "custom"
+			}]
+			title: "&e공격받는 왕국"
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5F57F194C4A133B9"]
+			description: [
+				"&e요구 레벨 60"
+				""
+				"&7아마굴은 환영 마법을 극한으로 연마한, 이 시대 최강의 광신도 중 하나입니다."
+				""
+				"&7주변의 모든 플레임본에게 서서히 피해를 입히며, 그 자신도 피해를 주는 수정을 생성합니다. 충분한 수의 수정을 파괴하면 촉수가 솟아나는데, 이 촉수를 잘라내면 아마굴을 무방비 상태로 만들 수 있습니다."
+				""
+				"&7공허 수정은 공허 구름을 방출합니다."
+				"&7이 구름을 조준하여 약해진 아마굴에게 날려 보내면 추가 피해를 입힐 수 있습니다."
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			id: "1B7B89009822EDC3"
+			rewards: [
+				{
+					count: 3
+					id: "0911FD16C2508F3C"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "508BF13B1B352336"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				entity: "prominent:amagul"
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "eldritch_end:item/hastur_crown"
+					}
+				}
+				id: "6E64F74233060F9F"
+				title: "&e아마굴 쓰러트리기"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&fLv.60 &2아마굴, 불경한 마법사"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B7B89009822EDC3"]
+			description: [
+				"&7공격은 멈췄지만, 왕국은 재건되어야 합니다."
+				""
+				"&7스켈락은 미래의 군대를 강화할 수 있도록, 당신이 이곳에 남아 왕국을 예전 모습으로 재건하는 것을 도와달라고 요청했습니다."
+			]
+			icon: "minecraft:clock"
+			id: "687B5493A610056A"
+			rewards: [{
+				id: "760D9926EE8F2A66"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "diamond"
+			tasks: [{
+				icon: "minecraft:clock"
+				id: "69336936883FDFF2"
+				title: "천 년에 걸쳐 왕국을 재건하는 것을 도와주세요."
+				type: "custom"
+			}]
+			title: "&e1000년 후의 너에게..."
+			x: 14.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7BFDABFDF6FB2206"]
+			description: [
+				"&7광신도들이 정체불명의 위협과 함께 왕국을 침공했습니다."
+				"&7이제 그들을 원래 있던 곳으로 돌려보내고, 이 침공을 완전히 물리쳐야 할 때입니다."
+			]
+			icon: "prominent:broken_cultist_mark"
+			id: "5F57F194C4A133B9"
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "simplyswords:toxic_longsword"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "4900A93BC695E0E8"
+				title: "모든 광신도를 쓰러트리기"
+				type: "custom"
+			}]
+			title: "&e공격받는 왕국: 광신도"
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["687B5493A610056A"]
+			description: [
+				"&7&o대장간 작업이 막바지에 이르렀으니, 왕국은 하스투르의 군대에 맞서 반격을 준비해야 합니다."
+				""
+				"&7&o스켈락은 왕국의 가장 강력한 전력인 '플레임본'에게 자신의 힘 일부가 담긴 아티팩트 무기를 쥐어주어 능력을 강화하는 승부수를 띄웠습니다."
+				""
+				"&7&o다음 계획은 '원초의 대장간'을 활용해 그들을 한층 더 강화하는 것입니다. 왕국과 원초의 힘을 결합하여 '불경한 자들'의 원초의 힘에 대항해 플레임본을 보호하고 그 능력을 증폭시킬 방어구를 제작하려는 것입니다."
+			]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "ftbquests:book"
+			id: "6E9C9D719B4FF675"
+			shape: "diamond"
+			size: 1.25d
+			tasks: [{
+				id: "3A58BDC6C3B591EF"
+				title: "계속하기"
+				type: "checkmark"
+			}]
+			title: "&6&l제2장: &e&l원초의 대장간"
+			x: 15.625d
+			y: 3.125d
+		}
+		{
+			dependencies: ["6E9C9D719B4FF675"]
+			description: [
+				"&71071년이 지난 지금, 플레임본의 힘을 강화할 스켈락의 새로운 무기가 완성 단계에 이르렀습니다."
+				""
+				"&7스켈락을 찾아가 원초의 대장간의 장인, 미르가프를 만나십시오."
+			]
+			hide_until_deps_complete: true
+			id: "7A5CB6E08A7DD96C"
+			tasks: [{
+				icon: "modern_industrialization:forge_hammer"
+				id: "0DB987671F5C16AD"
+				title: "왕좌의 방에서 스켈락을 만나십시오."
+				type: "custom"
+			}]
+			title: "&e우리의 무기"
+			x: 13.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7A5CB6E08A7DD96C"]
+			description: [
+				"&7원초의 대장간이 마지막 단계를 완료할 준비가 되었습니다."
+				"&7대장간의 장인인 미르가프를 찾아가 무엇을 더 해야 하는지 알아보십시오."
+			]
+			hide_until_deps_complete: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/dialogue/heads/mirgaff.png"
+				}
+			}
+			id: "136FB0F96260D6A5"
+			tasks: [{
+				icon: "prominent:dwarf_spawn_egg"
+				id: "3AD76C9C3E9EE452"
+				title: "대장간에서 미르가프를 만나십시오."
+				type: "custom"
+			}]
+			title: "&e대장간의 마스터"
+			x: 12.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"136FB0F96260D6A5"
+				"06A13B152F9C731F"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&7괴물의 은신처를 찾아 알의 위치를 ​​파악한 뒤, 알을 깨뜨리고 괴수를 처치하여 잃어버린 물건을 되찾으십시오."]
+			hide_until_deps_complete: true
+			hide_until_deps_visible: true
+			icon: "derelict:arachnite"
+			id: "6BFBEE564664116B"
+			rewards: [{
+				id: "633FD33B07DE721C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				icon: "derelict:spider_silk_bola"
+				id: "537CEB0461C93BA0"
+				structure: "#derelict:spider_caves/boss_arena"
+				title: "아라크네의 은신처를 찾으세요."
+				type: "structure"
+			}]
+			title: "&e괴물의 은신처"
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6BFBEE564664116B"]
+			description: [
+				"&e요구 레벨: 60"
+				""
+				"&7아라크네는 드워프들에게 매우 소중한 물건이자 수백 년간 자취를 감췄던 물건을 지키고 있는 무시무시한 괴물입니다."
+				""
+				"&c거미 공포증 모드 곧 출시 예정."
+			]
+			hide_until_deps_complete: true
+			icon: "derelict:fancy_cobweb_with_spider_nest"
+			id: "07F912CCB09E8B1C"
+			rewards: [
+				{
+					count: 3
+					id: "1BC40519BD79E40B"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "29B3ED9EA6C6A9DD"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "7289EA530E1A46DC"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					id: "5ED35B238B4FB265"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				entity: "derelict:arachne"
+				icon: "derelict:fancy_cobweb_with_spider_nest"
+				id: "305378DBE83568EC"
+				title: "아라크네 쓰러트리기"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&fLv.60 &e야수 아라크네"
+			x: 7.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["07F912CCB09E8B1C"]
+			description: [
+				"&7비장의 재료는 당신이 생각했던 것보다 훨씬 평범한 것이었나 봅니다."
+				"&7역시 드워프답달까요... "
+				"&7다시 미르가프에게 돌아가 그 통을 그녀에게 가져다주세요."
+			]
+			hide_until_deps_complete: true
+			id: "1927685D184EE33C"
+			tasks: [{
+				icon: "prominent:barrel_of_beer"
+				id: "006A23DD214AF9AE"
+				title: "대장간에서 미르가프를 만나십시오."
+				type: "custom"
+			}]
+			title: "&e비장의 재료"
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1927685D184EE33C"]
+			hide_dependency_lines: true
+			icon: "create:clipboard"
+			id: "42D4036B51BBB3F1"
+			rewards: [{
+				id: "321F47AB499E52EC"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			size: 0.75d
+			tasks: [
+				{
+					count: 16L
+					id: "44EBD78A5AC75BEF"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "28C97C9C9B032223"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "c:silver_ingots"
+						}
+					}
+					title: "아무 #c:silver_ingots 얻기"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "50237B562C9213A8"
+					item: "minecraft:iron_bars"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4C267969DA77280C"
+					item: { Count: 16, id: "chipped:massive_deepslate_bricks" }
+					type: "item"
+				}
+				{
+					id: "0E01E9BF1DBB8906"
+					item: "soulsweapons:lord_soul_red"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "669D4F70C9BA306D"
+					item: { Count: 10, id: "soulsweapons:moonstone" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "2CE92468F10F8754"
+					item: { Count: 6, id: "soulsweapons:soul_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7E6C158DF023D5EB"
+					item: { Count: 2, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "1DC4343534CD24E6"
+					item: { Count: 32, id: "enchanted:quicklime" }
+					type: "item"
+				}
+			]
+			title: "&e단계 I: 자재 목록"
+			x: -0.75d
+			y: 5.25d
+		}
+		{
+			dependencies: ["4A6D6413952D62ED"]
+			icon: "create:clipboard"
+			id: "4F5307B3779A6AB9"
+			rewards: [{
+				id: "6297DBFED72E5CD5"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			size: 0.75d
+			tasks: [
+				{
+					count: 32L
+					id: "5A1888933CFFA1CC"
+					item: { Count: 32, id: "chipped:massive_deepslate_bricks" }
+					type: "item"
+				}
+				{
+					count: 22L
+					id: "58A48EDBD4CE1692"
+					item: { Count: 22, id: "eldritch_end:etyr_ingot" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "05CCB3F981A10766"
+					item: { Count: 22, id: "minecells:cell_infused_steel" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6E6DB7634DA6D0D3"
+					item: { Count: 16, id: "betterend:thallasium_forged_plate" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "30024DFA87F5CCBB"
+					item: { Count: 8, id: "simplyswords:runic_tablet" }
+					type: "item"
+				}
+				{
+					id: "1F3A0D65333A8E1B"
+					item: "bosses_of_mass_destruction:obsidian_heart"
+					type: "item"
+				}
+				{
+					id: "4FC812B3D3135B18"
+					item: "adventurez:blackstone_golem_heart"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "1096F714D33D3136"
+					item: { Count: 9, id: "minecraft:lava_bucket" }
+					type: "item"
+				}
+				{
+					id: "1954E60F66228FB6"
+					item: "prominent:primordial_essence_of_corruption"
+					type: "item"
+				}
+				{
+					id: "24EBCC25526EEE44"
+					item: "prominent:primordial_essence_of_the_holy"
+					type: "item"
+				}
+				{
+					id: "38A5CF3D3293EFC7"
+					item: "prominent:primordial_essence_of_the_unholy"
+					type: "item"
+				}
+				{
+					id: "2B4852040AF56159"
+					item: "prominent:primordial_essence_of_the_soul"
+					type: "item"
+				}
+			]
+			title: "&e단계 III: 자재 목록"
+			x: -0.75d
+			y: 6.75d
+		}
+		{
+			dependencies: ["42D4036B51BBB3F1"]
+			icon: "create:clipboard"
+			id: "4A6D6413952D62ED"
+			rewards: [{
+				id: "11A2D92053F1C357"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "square"
+			size: 0.75d
+			tasks: [
+				{
+					count: 4L
+					id: "4C978B4F12872BF2"
+					item: { Count: 7, id: "betterend:aeternium_forged_plate" }
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "59215C24042F7AEA"
+					item: { Count: 7, id: "archon:fire_essence" }
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "1C5ECD1B729DDA2D"
+					item: { Count: 7, id: "archon:water_essence" }
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "65E40804B16B8A76"
+					item: { Count: 7, id: "archon:earth_essence" }
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "0986655C4508B29B"
+					item: { Count: 7, id: "archon:sky_essence" }
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "21B6136503A98A32"
+					item: { Count: 7, id: "archon:end_essence" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "7F044E478751DC93"
+					item: { Count: 32, id: "chipped:massive_deepslate_bricks" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1C32504E95312D0A"
+					item: { Count: 4, id: "archon:glisteel_block" }
+					type: "item"
+				}
+			]
+			title: "&e단계 II: 자재 목록"
+			x: -0.75d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"69D19F5D76C81CB8"
+				"3030011D88FE9091"
+			]
+			description: ["&7반격을 향한 첫걸음으로, 최초의 '원초의 갑옷'을 제작하십시오."]
+			id: "6968FB1EFC901F50"
+			rewards: [
+				{
+					id: "20A6C3917AE5C893"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5BA8EF13B7B66AD5"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "04FB6FCF53EEFC53"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Resource Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:resource_1_lottery"
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1045C63E23AF1B15"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5F95AD0723924DB3"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "prominent:primordial_items"
+					}
+				}
+				title: "&d아무 원초 방어구 획득하기"
+				type: "item"
+			}]
+			title: "&e원초의 힘"
+			x: -0.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4F5307B3779A6AB9"]
+			description: ["&7모든 단계에 필요한 자원을 지원하여 원초의 대장간 완성을 도우십시오."]
+			id: "69D19F5D76C81CB8"
+			rewards: [
+				{
+					id: "3C98A6AA9D54C7C2"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "5C29C722F3115DDC"
+					item: "prominent:cinderstone_trophy"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2E3EA776AEB6A1F6"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "prominent:primordial_forge"
+				id: "337FA77CBDDFD9F3"
+				title: "Finish the Primordial Forge's construction"
+				type: "custom"
+			}]
+			title: "&e원초의 대장간"
+			x: -0.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1927685D184EE33C"]
+			description: [
+				"&7천문대 옆에 있는 어둠의 마법 건물에서 알름을 만나보세요."
+				"&7하스투르의 영향으로 나타난 새로운 현상인 '불경한 모래시계'를 연구해야 합니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/dialogue/heads/alm.png"
+				}
+			}
+			id: "2070C70B2AB53F23"
+			rewards: [{
+				id: "1DC89250486278AB"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				icon: "prominent:serkonid_spawn_egg"
+				id: "7D4590C7C1FBB0D2"
+				title: "왕국에 있는 암흑 마법 상인 알름을 방문하세요."
+				type: "custom"
+			}]
+			title: "&e불경한 환영"
+			x: 4.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["136FB0F96260D6A5"]
+			description: ["&7도서관에서 그 생명체에 관한 정보를 조사한 결과, 녀석이 지상에 '전초기지'를 만드는 것을 좋아한다는 사실을 알게 되었습니다. 이 전초기지들에는 녀석의 위치를 ​​파악하는 데 도움이 될 만한 단서가 더 있을지도 모릅니다."]
+			hide_dependency_lines: true
+			id: "06A13B152F9C731F"
+			optional: true
+			rewards: [
+				{
+					id: "1FEF6B5605516A9A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3C28721D9D8A4A95"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: "derelict:spider_egg"
+				id: "6FA4E2569AB5E4AB"
+				structure: "derelict:spider_caves/overworld_hint"
+				title: "오버월드 힌트를 찾으세요"
+				type: "structure"
+			}]
+			x: 10.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2070C70B2AB53F23"]
+			description: [
+				"&e신화 도전은 특정 시간 내에 보스를 물리쳐야 하는 레벨별 최종 게임 보스 만남입니다."
+				"&7신화 챌린지의 작동 방식에 대한 구체적인 내용을 알아보려면 다음 페이지를 읽어보세요."
+				""
+				"{@pagebreak}"
+				"&l모래시계 업그레이드"
+				"&7각 보스는 물리칠 수 있는 특정 시간 제한이 있으며, 시간별 처치 보상은 다음과 같습니다."
+				""
+				"&7총 시간의 17% 이내에 보스 쓰러트림 - &e3레벨&7 업그레이드"
+				"&7총 시간의 18%~66%에 보스 쓰러트림 - &e2레벨&7 업그레이드"
+				"&7총 시간의 66% 이후에 보스 쓰러트림 - &e1레벨&7 업그레이드"
+				"&7시간 오버 - &c패배 처리 및 1레벨 다운"
+				"{@pagebreak}"
+				"&l접두사"
+				"&7보스에는 최대 3개의 임의의 접두사가 붙습니다. 접두사는 추가 적을 소환하거나 특정 패턴이 바뀌는 등 종류가 다양합니다."
+				""
+				"&7첫 번째 접두사는 모든 챌린지에서 잠금 해제되며 티어 I 접두사가 포함되어 있습니다."
+				"&7두 번째 접사는 티어 II이며 +10레벨 이후에 잠금 해제됩니다."
+				"&7세 번째 접사는 티어 III이며 +16레벨 이후에 잠금 해제됩니다."
+				"{@pagebreak}"
+				"&l초기화"
+				"&7모든 모래시계는 금요일에 재설정됩니다. 예를 들어 +15레벨 모래시계는 매주 금요일에 +1레벨로 다시 돌아갑니다. &7각 모래시계가 끝나면 현재 주간 기록이 표시됩니다."
+			]
+			id: "3030011D88FE9091"
+			rewards: [
+				{
+					id: "16288B501F79A4DB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "7212DA9F299707B5"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				icon: "prominent:hourglass"
+				id: "4733FE845F5C7377"
+				title: "불경한 모래시계를 사용하여 아무 도전이나 물리치세요."
+				type: "custom"
+			}]
+			title: "&e신화 도전"
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["3030011D88FE9091"]
+			description: [
+				"&7신더는 왕국 지역에서만 사용할 수 있는 &e화폐입니다."
+				"&7이 화폐는 귀속되어 있어 별도의 아이템 형태로 존재하지 않습니다."
+				""
+				"&7왕국 내의 NPC와 거래를 시도하면 현재 보유한 신더의 양을 확인할 수 있습니다."
+				""
+				"&7신더는 신화 도전을 통해 획득할 수 있으며, 더 높은 단계에 도달할수록 더 많은 신더를 얻게 됩니다."
+				""
+				"&7신더는 원초 등급 방어구 제작에 필요할 뿐만 아니라, 물품을 사고팔거나 거래할 때 화폐로도 사용됩니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/gui/cinders.png"
+				}
+			}
+			id: "3A58908B3E140775"
+			rewards: [{
+				id: "027153A709819879"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			tasks: [{
+				id: "47600C5755CAECC3"
+				title: "Continue"
+				type: "checkmark"
+			}]
+			title: "&e신더"
+			x: 5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["6968FB1EFC901F50"]
+			description: [
+				"&7&o우주 어딘가에서,"
+				"&7&o오래된 제국이 공격을 감행했으나,"
+				"&7&o실패하고 말았다."
+			]
+			hide_until_deps_complete: true
+			id: "3B5135BC27DA28AF"
+			tasks: [{
+				icon: "prominent:skellak_spawn_egg"
+				id: "06DB11311DC75C4A"
+				title: "v5.0에서 새로운 콘텐츠가 추가될 예정입니다."
+				type: "custom"
+			}]
+			title: "&6향후 출시 예정"
+			x: -0.5d
+			y: 13.0d
+		}
+	]
+	title: "&f하스투르의 시대"
+}

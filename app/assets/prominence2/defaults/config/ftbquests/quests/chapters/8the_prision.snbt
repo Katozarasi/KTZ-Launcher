@@ -1,0 +1,650 @@
+{
+	autofocus_id: "6D2F2513F741BEBA"
+	default_hide_dependency_lines: false
+	default_min_width: 320
+	default_quest_shape: ""
+	filename: "8the_prision"
+	group: "3E586F2160161EEA"
+	icon: "graveyard:dark_iron_bars"
+	id: "419EFD597601A50B"
+	images: [
+		{
+			height: 3.0d
+			image: "minecells:item/blood_sword"
+			rotation: 0.0d
+			width: 3.0d
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependency: "7FA12D0EE258394E"
+			height: 2.5d
+			image: "minecells:item/boss_stem_cell"
+			rotation: 0.0d
+			width: 2.5d
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			dependency: "786169EB402AB151"
+			height: 1.5d
+			image: "minecells:item/conjunctivius_respawn_rune"
+			rotation: 0.0d
+			width: 1.5d
+			x: -6.5d
+			y: -7.0d
+		}
+		{
+			dependency: "392849A6BB50F469"
+			height: 2.5d
+			image: "minecells:item/concierge_respawn_rune"
+			rotation: 0.0d
+			width: 2.5d
+			x: 3.0d
+			y: -11.5d
+		}
+		{
+			height: 1.0d
+			image: "minecells:item/health_flask"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/assassins_dagger"
+			rotation: 0.0d
+			width: 3.0d
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/big_chain"
+			rotation: 0.0d
+			width: 3.0d
+			x: -7.5d
+			y: -0.5d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/big_chain"
+			rotation: 0.0d
+			width: 3.0d
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/big_chain"
+			rotation: 0.0d
+			width: 3.0d
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			height: 1.2d
+			image: "minecells:block/crate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			height: 1.2d
+			image: "minecells:block/crate_top"
+			rotation: 0.0d
+			width: 1.2d
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			height: 1.2d
+			image: "minecells:block/crate"
+			rotation: 0.0d
+			width: 1.2d
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			height: 1.2d
+			image: "minecells:block/chain_pile_block"
+			rotation: 0.0d
+			width: 1.2d
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			height: 3.0d
+			image: "minecells:item/broadsword"
+			rotation: 0.0d
+			width: 3.0d
+			x: 3.5d
+			y: -8.5d
+		}
+		{
+			height: 2.0d
+			image: "minecells:item/explosive_bolt"
+			rotation: 0.0d
+			width: 2.0d
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			height: 2.0d
+			image: "minecells:item/monster_cell"
+			rotation: 0.0d
+			width: 2.0d
+			x: 4.5d
+			y: -4.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6D2F2513F741BEBA"]
+			description: [
+				""
+				"{image:minecells:textures/gui/guidebook/images/prison.png width:100 height:100 align:center}"
+			]
+			id: "0D23A31DAF3866F4"
+			rewards: [{
+				count: 6
+				id: "4A4473CE89392149"
+				item: "minecells:health_flask"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "이 수감동은 마인셀을 구성하는 세 가지 주요 차원 중 첫 번째 차원입니다."
+			tasks: [{
+				dimension: "minecells:prison"
+				icon: "graveyard:dark_iron_bars"
+				id: "0E868C4F785876CA"
+				title: "수감동에 진입하기"
+				type: "dimension"
+			}]
+			title: "수감동에 진입하기"
+			x: 0.0d
+			y: 1.875d
+		}
+		{
+			dependencies: ["786169EB402AB151"]
+			id: "056835280827D016"
+			rewards: [
+				{
+					id: "2FCF73BFB5EB1746"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "2634DBDF6AD90B9B"
+					item: "minecells:sewer_calamari"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			subtitle: "\\n&c권장 레벨 30\\n&d「안식처」&r에서 스폰되며, 수감동 차원에서 덩굴 룬 싹을 발견할 수 있습니다.\\n&d컨저티비우스&r에게 피해를 입히려면 촉수를 먼저 제거해야합니다.\\n"
+			tasks: [{
+				entity: "minecells:conjunctivius"
+				icon: {
+					Count: 1
+					id: "minecells:tentacle"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "60BB85E2901C9AFB"
+				title: "컨저티비우스 쓰러트리기"
+				type: "kill"
+				value: 1L
+			}]
+			title: "&d보스전: 컨저티비우스"
+			x: -4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["0D23A31DAF3866F4"]
+			description: [
+				""
+				"{image:minecells:textures/gui/guidebook/images/promenade.png width:100 height:100 align:center}"
+			]
+			id: "3C8D91F2793CECAD"
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "감옥 마지막 층에 있는 리프트를 타고 가면 「죄수의 대로」로 갈 수 있습니다.\\n\\n&e집으로 돌아갈 때 차원석이나 포켓 웜홀을 가져가는 것이 좋습니다."
+			tasks: [{
+				dimension: "minecells:promenade"
+				icon: "minecells:promenade_torch"
+				id: "3D4982DEF40E26A6"
+				title: "죄수의 대로에 진입하기"
+				type: "dimension"
+			}]
+			title: "&7&c「죄수의 대로」에 진입하기"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F0FA8C53795453D"]
+			id: "58E9FDE95BB414C8"
+			subtitle: "몬스터 셀은 「수감동」의 몬스터에게서 드롭됩니다"
+			tasks: [{
+				id: "5A6C4572411834AA"
+				item: "minecells:monster_cell"
+				type: "item"
+			}]
+			title: "몬스터 셀 수집"
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["58E9FDE95BB414C8"]
+			id: "364E9528AE5F1047"
+			subtitle: "세포 제작대에서 만들 수 있는 일부 무기는 세포 주입된 강철이 필요합니다.\\n이 점을 기억하세요."
+			tasks: [{
+				id: "492AFFEA634E0376"
+				item: "minecells:cell_infused_steel"
+				type: "item"
+			}]
+			title: "&b세포 주입된 강철 제작하기"
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0D23A31DAF3866F4"]
+			description: ["&e내장과 몬스터 셀로 조합할 수 있습니다"]
+			id: "447E7AA3CB192FE4"
+			rewards: [{
+				count: 10
+				id: "0A6ADFFF5197516C"
+				item: "minecells:health_flask"
+				type: "item"
+			}]
+			subtitle: "체력 물약은 빨리 마실 수 있으며 최대 체력의 10%를 회복하고 몇 초동안 재생 효과를 부여하는 정말 유용한 아이템입니다.\\n\\n&e「수감동」의 몬스터를 쓰러트려 얻은 내장과 몬스터 셀로 말들 수 있습니다."
+			tasks: [{
+				icon: "minecells:health_flask"
+				id: "2D109EBD7B56015A"
+				item: "minecells:health_flask"
+				title: "빠른 회복!"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			description: [
+				"&7'오버월드 포탈'은 2명의 보스와 엄청난 전리품이 있는 3개의 차원 중 하나인 수감동으로 향하는 입구입니다!"
+				""
+				"&7상자가 아주 많아서 기본 자원이나 Simply Swords 무기류를 찾기에 아주 좋습니다!"
+			]
+			id: "69D69BD1D3500C6A"
+			rewards: [{
+				id: "2FE408F561BBBECB"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.2d
+			tasks: [{
+				icon: {
+					Count: 1
+					id: "minecells:prison_doorway"
+					tag: {
+						BlockEntityTag: { }
+					}
+				}
+				id: "196E583EF3C77C8B"
+				structure: "minecells:overworld_portal"
+				title: "오버월드 포탈을 찾으세요."
+				type: "structure"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["69D69BD1D3500C6A"]
+			description: [
+				"&7방금 발견한 포탈은 이동할 차원을 선택할 수 있는 통로이기도 합니다. 대부분의 포탈은 오버월드로 돌아갈 수 있는 텔레포트 지점이 마련되어 있습니다.&r"
+				""
+				"&7포탈을 모두에게 개방하거나 본인만 이용할 수 있도록 설정할 수 있습니다. &e공유&7를 선택하면 모든 플레이어가 같은 차원에 있게 됩니다. "
+				""
+				"&e전리품은 플레이어별로 개별 지급&7되며, 몬스터는 함께 입장한 플레이어 수에 맞춰 생성됩니다."
+			]
+			icon: {
+				Count: 1
+				id: "minecells:prison_doorway"
+				tag: {
+					BlockEntityTag: { }
+				}
+			}
+			id: "6D2F2513F741BEBA"
+			rewards: [{
+				id: "18F543067E94FFB0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "20CE52F5F638929B"
+				title: "포탈"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["52A09B92E3A16003"]
+			description: [
+				"&7「죄수의 대로」에서 특정 표지판을 따라가면 엘리트 적을 소환할 수 있는 비석이 나옵니다."
+				"&7덩굴 룬을 얻으려면, &e엘리트 적&7을 먼저 처치해야 합니다.&r"
+				"&7엘리트 적을 처치하고 룬을 얻으세요."
+			]
+			id: "32AD907B1C467139"
+			rewards: [
+				{
+					id: "7876D2FF42680DBE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					advancement: "minecells:vine_rune"
+					auto: "enabled"
+					criterion: ""
+					id: "3249D08403A56801"
+					type: "advancement"
+				}
+			]
+			tasks: [{
+				id: "0409EF76ACF617D8"
+				item: {
+					Count: 1
+					id: "minecells:vine_rune"
+					tag: {
+						Damage: 0
+					}
+				}
+				title: "덩굴 룬을 얻으세요"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3C8D91F2793CECAD"]
+			description: [
+				"&7덩굴 룬을 찾는 것은 간단합니다.. &e표지판을 찾으세요&r &7길 곳곳에 흩어져 있습니다. 이 표지판들이 덩굴 룬과 「성루」로 바로 안내해 줄 것입니다."
+				""
+				"&7&n계속 나아가려면 덩굴 룬이 필요할 것입니다.&r"
+			]
+			icon: "minecells:arrow_sign"
+			id: "52A09B92E3A16003"
+			rewards: [{
+				id: "47452E5B3A60781E"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "43B67FFBA352B18B"
+				title: "덩굴 룬을 찾으세요"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["52A09B92E3A16003"]
+			description: [
+				"&7덩굴 아이콘에 덩굴 룬을 사용하세요."
+				"&7덩굴 룬을 찾을 때와 같은 아이콘을 발견하실 수 있습니다."
+				""
+				"&7간단하게 덩굴 끝에다가 룬을 우클릭하면 됩니다."
+				""
+				""
+				"{image:minecells:textures/gui/guidebook/images/runic_vine_plant.png width:100 height:100 align:center}"
+			]
+			id: "19A13E818C2E97D7"
+			rewards: [{
+				id: "06321FC0D60A986A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				advancement: "minecells:vine_rune"
+				criterion: ""
+				id: "6ABACEEF3F0409D0"
+				type: "advancement"
+			}]
+			title: "잭과 콩나무"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["19A13E818C2E97D7"]
+			description: [
+				"&7세포 제작대에서 무기와 포션, 투척류, 심지어 꾸미기 아이템까지 만들 수 있습니다."
+				""
+				"&7적을 특정 횟수만큼 처치하거나 특정 차원을 방문하는 등, 특정 조건을 달성해야 잠금 해제되는 무기나 아이템이 많다는 점을 유의하세요."
+				""
+				"&7참고: &r&3이 퀘스트를 완료하려면 '부서지지 않는 세포 제작대'를 찾아 상호작용해야 합니다&r"
+			]
+			id: "3F0FA8C53795453D"
+			rewards: [{
+				id: "2C8A86386DF30D96"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "이것들도 직접 제작할 수 있어요!"
+			tasks: [{
+				icon: "minecells:cell_crafter"
+				id: "65448170569AF6B8"
+				observe_type: 0
+				timer: 0L
+				title: "「죄수의 대로」 끝에서 세포 제작대를 찾으세요."
+				to_observe: "minecells:unbreakable_cell_crafter"
+				type: "observation"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3F0FA8C53795453D"]
+			description: [
+				"&7「성루」는 '청지기'를 만나기 전 마지막 단계입니다. 성루는 높은 공중에 위치해 있으며, &e아래로 떨어져도 죽진 않지만 처음부터 시작하게 됩니다.&r&7 이곳에서 오버월드로 돌아가 여정을 계속할 수 있습니다."
+				""
+				"&e여분 블록과 글라이더를 챙겨가는 것이 좋습니다.&r"
+				""
+				""
+				"{image:minecells:textures/gui/guidebook/images/ramparts.png width:100 height:100 align:center}"
+			]
+			icon: {
+				Count: 1
+				id: "minecells:ramparts_doorway"
+				tag: {
+					BlockEntityTag: { }
+				}
+			}
+			id: "7FA12D0EE258394E"
+			rewards: [
+				{
+					id: "36A58D26A98BFA3D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 12
+					id: "55B57F3317E4C4F4"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+			]
+			tasks: [{
+				biome: "minecells:ramparts"
+				icon: {
+					Count: 1
+					id: "minecells:ramparts_doorway"
+					tag: {
+						BlockEntityTag: { }
+					}
+				}
+				id: "7545EF04441CAA9D"
+				title: "「성루」에 진입하세요"
+				type: "biome"
+			}]
+			title: "「성루」에 진입하세요"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["7FA12D0EE258394E"]
+			description: ["&7청지기에게 가려면 「검은 대교」로 향하는 포털을 찾아야 합니다."]
+			icon: "minecells:hardstone"
+			id: "5D643BB63647DB8A"
+			tasks: [{
+				id: "57CDDC8701890BD7"
+				type: "checkmark"
+			}]
+			title: "청지기에게 다가가기"
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5D643BB63647DB8A"]
+			description: ["&7이 차원에는 별다른 게 없습니다. 오직 다리 하나와 죽여야 할 대상뿐이죠. 문제는 그게 당신일지, 아니면 그자일지 하는 점입니다."]
+			icon: {
+				Count: 1
+				id: "minecells:black_bridge_doorway"
+				tag: {
+					BlockEntityTag: { }
+				}
+			}
+			id: "392849A6BB50F469"
+			rewards: [
+				{
+					count: 6
+					id: "2F8795B2E69CDA3E"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+				{
+					id: "704A8F3D54F2757A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				biome: "minecells:black_bridge"
+				icon: {
+					Count: 1
+					id: "minecells:black_bridge_doorway"
+					tag: {
+						BlockEntityTag: { }
+					}
+				}
+				id: "51DE4059A6FD8FC3"
+				title: "「검은 대교」에 진입하세요"
+				type: "biome"
+			}]
+			title: "「검은 대교」에 진입해 청지기를 만나세요"
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["392849A6BB50F469"]
+			id: "289AE54974A0835D"
+			rewards: [
+				{
+					advancement: "minecells:concierge"
+					auto: "enabled"
+					criterion: ""
+					id: "70D2D628909C7A56"
+					title: "압도적인 승리!"
+					type: "advancement"
+				}
+				{
+					id: "658AB9CBDC52C5BB"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 7
+					id: "09EA426333980BDB"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "minecells:concierge"
+				icon: "minecells:concierge_respawn_rune"
+				id: "02FB4335C4239BE5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "청지기 쓰러트리기"
+			x: 0.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["7FA12D0EE258394E"]
+			description: [
+				"&7「무저갱 지하 무덤」은 최악 중의 최악이 수용되는 곳입니다."
+				"{image:minecells:textures/gui/guidebook/images/insufferable_crypt.png width:100 height:100 align:center}"
+				""
+				"&7「무저갱 지하 무덤」을 찾으려면 오버월드 포탈과 다시 상호작용하세요."
+				""
+				"&7「수감동」 차원에서는 찾을 수 없습니다; 이 사항은 변경되었습니다."
+			]
+			icon: {
+				Count: 1
+				id: "minecells:insufferable_crypt_doorway"
+				tag: {
+					BlockEntityTag: { }
+				}
+			}
+			id: "786169EB402AB151"
+			rewards: [{
+				id: "52D48EFD2E3D89A8"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				biome: "minecells:insufferable_crypt"
+				icon: {
+					Count: 1
+					id: "minecells:insufferable_crypt_doorway"
+					tag: {
+						BlockEntityTag: { }
+					}
+				}
+				id: "4FA59940B75D3D3D"
+				title: "「무저갱 지하 무덤」에 진입하기"
+				type: "biome"
+			}]
+			title: "「무저갱 지하 무덤」에 진입하기"
+			x: -2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3C8D91F2793CECAD"]
+			description: ["&7마인셀의 엘리베이터 같은 것을 원하시나요? 직접 만드실 수 있습니다!"]
+			id: "033D13B0BF22DB3D"
+			rewards: [{
+				id: "0875AA681088B43A"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				count: 2L
+				id: "271203E170919B3C"
+				item: { Count: 2, id: "minecells:elevator_mechanism" }
+				title: "엘리베이터 메커니즘 2개를 제작하세요"
+				type: "item"
+			}]
+			title: "&7엘리베이터 만들기"
+			x: -2.0d
+			y: -1.0d
+		}
+	]
+	title: "&f마인셀"
+}

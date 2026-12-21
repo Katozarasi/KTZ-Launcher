@@ -1,0 +1,13 @@
+{
+	chapter_groups: [
+		{ id: "5EA21B61C2E147CB", title: "&6튜토리얼" }
+		{ id: "237DF655B3B3A01F", title: "&6이벤트" }
+		{ id: "3DBADFFDA1FDAD84", title: "&6메인 스토리" }
+		{ id: "3E586F2160161EEA", title: "&6탐험" }
+		{ id: "66C99928CC618078", title: "&6컬렉션" }
+		{ id: "555B69C1AF8C1C7F", title: "&6전투와 장비" }
+		{ id: "244F516C4853FD2F", title: "&6마법" }
+		{ id: "49D52BD6447C5CC0", title: "&6테크" }
+		{ id: "7367AB870F5BB5DC", title: "&dQuest To Eternal Knowledge" }
+	]
+}

@@ -1,0 +1,7659 @@
+{
+	autofocus_id: "61C05AE305488DF5"
+	default_hide_dependency_lines: false
+	default_min_width: 320
+	default_quest_shape: ""
+	filename: "einformation_7new_mechanics"
+	group: "5EA21B61C2E147CB"
+	hide_quest_details_until_startable: true
+	hide_quest_until_deps_complete: true
+	icon: {
+		Count: 1
+		id: "ftbquests:custom_icon"
+		tag: {
+			Icon: "tiered:textures/gui/anvil_tab_icon.png"
+		}
+	}
+	id: "701CA1F978CFB569"
+	images: [
+		{
+			height: 1.0d
+			image: "simplyswords:item/emberblade_layer"
+			rotation: 0.0d
+			width: 0.016666666666666666d
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			height: 1.0d
+			image: "ftblibrary:icons/blank"
+			rotation: 0.0d
+			width: 0.1d
+			x: -13.0d
+			y: 14.5d
+		}
+		{
+			dependency: "5728EF143DC9B7DB"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependency: "080F23071FA8CFC9"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependency: "01F49526727B35F1"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: 0.017857142857153008d
+			y: 6.142857142857153d
+		}
+		{
+			dependency: "0DFD6849156C0709"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			dependency: "1079F098AE98FCF6"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: -4.982142857142854d
+			y: 0.10714285714286831d
+		}
+		{
+			dependency: "1F1202929D2C5195"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: -4.1678571428571445d
+			y: -2.892857142857146d
+		}
+		{
+			dependency: "53391B7A86496FCB"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: -5.017857142857132d
+			y: 1.8571428571428683d
+		}
+		{
+			dependency: "6A594976300D5DCC"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: -4.982142857142847d
+			y: -1.6428571428571317d
+		}
+		{
+			dependency: "74BA5C6954FEFCE8"
+			height: 1.0d
+			image: "minecraft:block/campfire_fire"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependency: "59C45FA337989B0C"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependency: "059B370119A41869"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependency: "42068E429EB7B74F"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 4.98d
+			y: -1.32d
+		}
+		{
+			dependency: "4898E3ED8141DAFC"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -5.0d
+			y: 3.75d
+		}
+		{
+			dependency: "40C4C4072277E160"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -4.98d
+			y: 2.17d
+		}
+		{
+			dependency: "22E0D946A9D81F02"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			dependency: "34D8C4E35FD1D7A4"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -4.98d
+			y: -1.32d
+		}
+		{
+			dependency: "3B1F2D1CFA02F922"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -4.12d
+			y: -2.53d
+		}
+		{
+			dependency: "0F83B1AC3CB766C9"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependency: "43C641771CB69C88"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			dependency: "4898E3ED8141DAFC"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -4.98d
+			y: 2.17d
+		}
+		{
+			dependency: "75E616FE0AAF9EF5"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: -4.12d
+			y: -2.53d
+		}
+		{
+			dependency: "4CF644BC0920C177"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 4.98d
+			y: -1.32d
+		}
+		{
+			dependency: "2A4B84F063C78B09"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependency: "6399A78B0AF2BCAE"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependency: "71EDD24DAB210B44"
+			height: 1.1d
+			image: "prominent_talents:textures/frames/fate_selected.png"
+			rotation: 0.0d
+			width: 1.1d
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependency: "51595E88AF1F475E"
+			height: 1.2d
+			image: "prominent_talents:textures/frames/circle_selected.png"
+			rotation: 0.0d
+			width: 1.2d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependency: "5728EF143DC9B7DB"
+			height: 0.84d
+			image: "decorative_blocks:block/bonfire_x"
+			rotation: 0.0d
+			width: 0.84d
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/game-mechanics/classes"
+			height: 1.0d
+			hover: ["Wanna know all the classes? Click here!"]
+			image: "simplyskills:icons/alternate_reduced/berserker_sword_mastery_proficient"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			click: "https://wiki.cinderstonestudios.com/prominence-hasturian-era/player-builds/builds"
+			height: 1.0d
+			hover: ["Need help with your build? Click this to check out the Wiki!"]
+			image: "simplyskills:icons/prom_compat/warrior_swordfall"
+			rotation: 0.0d
+			width: 1.0d
+			x: -0.5d
+			y: -0.5d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6930C77988A640AF"]
+			description: [
+				"방패는 &eShield Overhaul&7 &r모드로 바뀝니다."
+				""
+				"&6&l밀치기&r"
+				"막는 상태로 공격하면 방패 밀치기를 합니다."
+				"보스가 아니면 대상을 1초 기절시킵니다."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "51595E88AF1F475E"
+			rewards: [{
+				id: "73FEF9863E4C5F38"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "7AAEF7553C3616AE"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e새 방어 시스템"
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6930C77988A640AF"]
+			description: [
+				"전투는 &eBetter Combat&f 모드로 바뀝니다."
+				""
+				"&6&l무기"
+				"각 무기마다 공격 모션과 공속이 차이납니다."
+				""
+				"&6&l콤보"
+				"연속 공격으로 콤보가 나갑니다."
+				""
+				"&6&l홀드"
+				"공격 키를 눌러 계속 공격합니다."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:netherite_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6B8B4323E13AB3E9"
+			rewards: [{
+				id: "475CDA6694C41230"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "3589A9BB969BA94E"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e새 전투 시스템"
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			description: [
+				"이 튜토리얼은 전투시스템에 대해 설명합니다."
+				""
+				"&e초반 튜토리얼이지만 엔드 컨텐츠 빌드까지 이어지며,"
+				"&e진행하면서 퀘스트가 계속 열립니다. &r대부분이 찾는 내용이니 &c반드시 읽어 보세요."
+				"전투를 제대로 이해하려면 중요한 정보입니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "6930C77988A640AF"
+			shape: "hexagon"
+			tasks: [{
+				id: "4B87D5A81113B3B8"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e전투 \\& 장비는 어떻게 할까?"
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"51595E88AF1F475E"
+				"6B8B4323E13AB3E9"
+			]
+			description: [
+				"이제부터 유형별로 뭘 노려야 할지 알려드립니다."
+				"완성된 종결 빌드는 아니고, 플레이 스타일에 맞는 장비 선택 가이드입니다."
+				""
+				"표시된 난이도는 플레이 난이도와 빌드 제작 난이도 둘 다 해당합니다."
+				"&7(플레이 쪽 비중이 더 큼)"
+				"{@pagebreak}"
+				"&6등급은 아래와 같습니다."
+				""
+				"&71단계&f   시작 장비 &8(오버월드)"
+				"&e2단계&f   초반 &8(네더 이후)"
+				"&63단계&f   중반 &8(엔드 이후)"
+				"&c4단계&f   후반/엔드 컨텐츠 &8(아티팩트 제작 이후)"
+				"&d5단계&f   엔드 컨텐츠 &8('원초' 장비)"
+				""
+				"이 파트는 꽤 복잡할 수 있습니다!"
+				"스킬 북은 '주문 시전하기' 챕터를 참고하세요."
+				""
+				"&6특정 빌드 전체 공략은 공식 위키 및 디스코드를 확인하세요!"
+				""
+				"{ \"text\": \"꿀팁 확인하기→\", \"underlined\": \"false\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"2B96D4BA73511402\" } }"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "tiered:textures/gui/anvil_tab_icon.png"
+				}
+			}
+			id: "61C05AE305488DF5"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "317E2316EEFC9AAE"
+					table_id: 3737891217858354553L
+					type: "choice"
+				}
+				{
+					id: "3B5501E046C999AE"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			tasks: [{
+				id: "22AD24EC0678727A"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e장비를 어떻게 맞출까?"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6930C77988A640AF"]
+			description: [
+				"스탯(속성)은 캐릭터에 붙는 수치로,"
+				"다른 효과들이 이 수치에 비례해 강해집니다."
+				""
+				"&7예시) 신속 -> 공격 속도, 체력 -> 최대 생명력 등"
+				""
+				"다음 퀘스트에서 주요 스탯과 용도를 설명합니다."
+				"    "
+				"&e스탯은 장비를 구성하는 데 중요합니다."
+				"&e어떤 스탯이 당신에게 필요한지 아는 게 중요합니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "fwaystones:item/empty_waystone_scroll"
+				}
+			}
+			id: "44D9519561FE2D1B"
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "30BD1DF965773137"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e스탯은 어떻게 적용될까?"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["44D9519561FE2D1B"]
+			description: [
+				"&e핵심 스탯은 어느 정도는 모두가 아는 스탯입니다."
+				""
+				"기본 값이 있는 경우도 있고(체력 등), 방어구 하나만으로도 붙는 경우(신속/방어력)도 있습니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "minecraft:textures/gui/sprites/hud/heart/frozen_hardcore_full.png"
+				}
+			}
+			id: "3F794C7D175F14C0"
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				id: "6F23FA02C5CA4AD2"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e핵심 스탯"
+			x: -1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["44D9519561FE2D1B"]
+			description: [
+				"&e원거리 빌드를 위한 스탯입니다."
+				""
+				"물리 빌드는 누구나 사용하지만, 원거리 빌드는 어떤 길을 택하냐에 따라"
+				"선호도가 달라집니다."
+				"&e궁술 (물리)&r / &e주문시전 (마법)"
+				""
+				"마법은 주문 검 빌드처럼 근접과 같이 사용할 수 있습니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ranged_weapon:textures/mob_effect/damage.png"
+				}
+			}
+			id: "479F0EDD5681A06D"
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				id: "5C9AFBF0E99AE7AC"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e원거리 공격 \\& 마법력"
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3F794C7D175F14C0"]
+			description: [
+				"&e신속은 물리 공격 속도를 올립니다."
+				""
+				"공격과 무기 교체가 빨라지고, 특정 무기 및 아이템과도 연동됩니다."
+				"\"도적\" 빌드나 빠른 공격 빌드에 중요합니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/attack_speed.png"
+				}
+			}
+			id: "3EFD57AABC3D44EF"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "696BC3B958325A55"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e신속"
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3F794C7D175F14C0"]
+			description: [
+				"&e휘두르기 및 펀치 피해량을 늘립니다."
+				""
+				"근접 빌드의 주 스탯으로, 물리 피해를 주는 근접 무기 및 스킬과 함께합니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/attack.png"
+				}
+			}
+			id: "401B24F826A490C3"
+			shape: "circle"
+			size: 0.754d
+			tasks: [{
+				id: "019217B93D9FE657"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&6물리 피해"
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3F794C7D175F14C0"]
+			description: [
+				"&e방어도"
+				"받는 &6물리 피해량&f을 줄입니다."
+				"방어구에서 얻는 수치이지만, 적과 보스도 기본 방어도가 있습니다."
+				""
+				"&e방어 강도"
+				"&6큰 물리 피해량&f을 더 넓은 구간으로 경감합니다."
+				"한 방 피해에 유리해 \"원킬 방지\" 스탯으로도 불립니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/defense.png"
+				}
+			}
+			id: "2B31C767E6C37F28"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "4B50250B4FEBFB6B"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e방어도 및 방어 강도"
+			x: -2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3F794C7D175F14C0"]
+			description: [
+				"&e체력"
+				"받는 피해량 최대 한도를 늘립니다."
+				""
+				"&e스태미나"
+				"배고픔이 줄어드는 속도를 낮춥니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/health.png"
+				}
+			}
+			id: "07C8B808DB85CC35"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "716906C7C1D596AA"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&c체력과 스태미나"
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["479F0EDD5681A06D"]
+			description: [
+				"&e원소력은 전체 힘 관련 스탯 중 세 번째로 강력합니다."
+				""
+				"다른 비슷한 힘들과 달리, 원소는 창조 신성 영혼에서 옵니다."
+				""
+				"&e비전, 서리, 불&f은 여러 마법책에서 단독으로 또는 함께 쓰이며,"
+				"&d성운&f 마법력의 일부입니다."
+				""
+				"&e번개&f는 &e썬더래스&f와 같은 아티팩트에 쓰이며 발키리에게 중요한 힘입니다."
+			]
+			id: "5CF52770623E5963"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "prominent:textures/icon/talent_tree/magic_type/arcane.png"
+						}
+					}
+					id: "27531CFF0334076B"
+					item: "runes:arcane_stone"
+					title: "비전의 룬 얻기"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "prominent:textures/icon/talent_tree/magic_type/fire.png"
+						}
+					}
+					id: "6346BAE143CD3A00"
+					item: "runes:fire_stone"
+					title: "불의 룬 얻기"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "prominent:textures/icon/talent_tree/magic_type/frost.png"
+						}
+					}
+					id: "1D167D542A786C4A"
+					item: "runes:frost_stone"
+					title: "서리의 룬 얻기"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "prominent:textures/icon/talent_tree/magic_type/lightning.png"
+						}
+					}
+					id: "43DBCF7B9A526165"
+					item: "runes:lightning_stone"
+					optional_task: true
+					title: "번개의 룬 얻기"
+					type: "item"
+				}
+			]
+			title: "&b네 개의 원소 마법력"
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["479F0EDD5681A06D"]
+			description: [
+				"&e태초의 힘은 전체 힘 중에서 두 번째로 강합니다."
+				""
+				"&e신성&r은 사제와 팔라딘이 아군을 돕는 데 사용합니다."
+				""
+				"&e영혼&r은 원소 마법력(불, 서리, 비전, 번개)와 섞여"
+				"영혼불, 영혼서리 같은 혼합 힘이 되며,"
+				"주로 일부 아티팩트에서 쓰입니다."
+			]
+			id: "59E36C0233C961CA"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "prominent:textures/icon/talent_tree/magic_type/holy.png"
+						}
+					}
+					id: "177735B2E5DEF39C"
+					item: "runes:healing_stone"
+					title: "치유의 룬 얻기"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "prominent:textures/icon/talent_tree/magic_type/soul.png"
+						}
+					}
+					id: "34B70513418F7A19"
+					item: "runes:soul_stone"
+					optional_task: true
+					title: "영혼의 룬 얻기"
+					type: "item"
+				}
+			]
+			title: "&6태초의 힘"
+			x: 2.510714285714286d
+			y: -4.482142857142854d
+		}
+		{
+			dependencies: ["479F0EDD5681A06D"]
+			description: [
+				"&e부패의 힘은 죽음으로부터 비롯됩니다."
+				""
+				"&e피(Blood)&r는 혈기 죽음의 기사가 자가회복에 사용합니다."
+				""
+				"&e부정(Unholy)&r 부정 죽음의 기사가 질병으로 적을 쓰러트리는데 사용합니다."
+			]
+			id: "7613069D73E7B2A3"
+			size: 0.75d
+			tasks: [
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "prominent:textures/icon/talent_tree/magic_type/unholy.png"
+						}
+					}
+					id: "58AADDF3A7EE5E43"
+					item: "death_knights:unholy_stone"
+					title: "부정 룬 얻기"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "prominent:textures/icon/talent_tree/magic_type/blood.png"
+						}
+					}
+					id: "1D53ECD1AE853804"
+					item: "death_knights:blood_stone"
+					title: "혈기 룬 얻기"
+					type: "item"
+				}
+			]
+			title: "&c부패의 힘"
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"401B24F826A490C3"
+				"5CF52770623E5963"
+				"3F794C7D175F14C0"
+				"479F0EDD5681A06D"
+			]
+			description: [
+				"&e혼합 스탯은 둘 이상을 섞은 값이거나,"
+				"&e근접 혹은 원거리 모두에 적용되는 전역 스탯입니다."
+			]
+			hide_until_deps_complete: false
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "simplyskills:textures/mob_effect/magic_circle.png"
+				}
+			}
+			id: "085E3F53A333AA9F"
+			shape: "hexagon"
+			size: 1.1d
+			tasks: [{
+				id: "6C6C8542F3C9ED71"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e혼합 스탯"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"085E3F53A333AA9F"
+				"401B24F826A490C3"
+			]
+			description: [
+				"&c물리 관통&f과 &b마법 관통&f은 사실상 같은 스탯입니다."
+				"대상의 방어도나 마법 보호를 일정 비율 무시합니다."
+				""
+				"&7예시) 16% 물리 관통에 적 방어도가 100이면, 적 방어 84와 같습니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/lethality.png"
+				}
+			}
+			id: "597F9C69DBB37F71"
+			size: 0.75d
+			tasks: [{
+				id: "0CDC6263F513E17C"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&c물리 관통 &7\\& &b마법 관통"
+			x: -1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"085E3F53A333AA9F"
+				"5CF52770623E5963"
+			]
+			description: [
+				"&e성운 마법력은 세 원소를 합한 힘입니다."
+				"(&d비전&f + &c불&f + &b서리&f)"
+				""
+				"이 마법은 성운 마법사가 쓰거나 성운 주문검으로 사용할 수 있으며,"
+				"&d특이점&r(에카바르)&f 및 &d슈퍼노바&f 아티팩트가 이 스탯에 영향 받습니다."
+				""
+				"성운 마법력을 쓰는 마법책으로 &d룬 소환&f도 있습니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "simplyskills:icons/prom_compat/rune_of_stars"
+				}
+			}
+			id: "13907450E40B1069"
+			size: 0.75d
+			tasks: [{
+				id: "593697F7F7CB984A"
+				item: {
+					Count: 1
+					id: "wizards:staff_wizard"
+					tag: {
+						Damage: 0
+					}
+				}
+				title: "마법사 스태프 얻기"
+				type: "item"
+			}]
+			title: "&d성운 마법력"
+			x: 1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["085E3F53A333AA9F"]
+			description: [
+				"&e물리 피해에서 주문력으로"
+				"물리 피해의 일정 비율만큼 해당 주문력이 오릅니다."
+				""
+				"&e주문력에서 물리 피해로"
+				"해당 주문력의 일정 비율만큼 물리 피해가 오릅니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/supernova/speed.png"
+				}
+			}
+			id: "2078987E5DF94CE7"
+			size: 0.75d
+			tasks: [{
+				id: "5848C781F4984B12"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e물리-마법 전환"
+			x: 0.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["479F0EDD5681A06D"]
+			description: [
+				"&e원거리 공격"
+				""
+				"투사체 무기 (활, 쇠뇌, 총 등)의 피해에 비례합니다."
+				"특성, 장신구, 무기에서 얻을 수 있습니다."
+				""
+				"&e당기기 속도"
+				""
+				"활, 쇠뇌의 당기기 속도나 총, 대포의 연사 속도를 올립니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/archery.png"
+				}
+			}
+			id: "332E1D21030C2367"
+			size: 0.75d
+			tasks: [{
+				id: "537674E6436DC13B"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "archers:auto_fire_hook_attachables"
+					}
+				}
+				title: "Obtain any Ranged Weapon"
+				type: "item"
+			}]
+			title: "&a원거리 공격 \\& 당기기 속도"
+			x: 2.546428571428571d
+			y: -5.517857142857139d
+		}
+		{
+			dependencies: ["479F0EDD5681A06D"]
+			description: [
+				"&e이 스탯은 주문 시전 능력을 강화합니다."
+				""
+				"&e주문 가속&f은 주문 시전을 빠르게 해 공격 시간을 줄입니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/spell_critical.png"
+				}
+			}
+			id: "7F974354502FF51C"
+			size: 0.75d
+			tasks: [{
+				id: "630C257E4DE95118"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&b주문 치명타 \\& 주문 가속"
+			x: 2.4750000000000014d
+			y: -6.517857142857146d
+		}
+		{
+			dependencies: ["3F794C7D175F14C0"]
+			description: [
+				"&e이동 속도를 올립니다."
+				""
+				"구르기 등 다른 요소와도 연동됩니다."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "prominent:textures/icon/talent_tree/boot.png"
+				}
+			}
+			id: "513B18C3E0E74C91"
+			shape: "circle"
+			size: 0.75d
+			tasks: [{
+				id: "79F2CDF32DF422CE"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&e이동 속도"
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"6930C77988A640AF"
+				"61C05AE305488DF5"
+			]
+			description: [
+				"&e마법 부여는 장비의 핵심이며 효율을 크게 올립니다."
+				""
+				"{\"text\":\"전체 가이드는 위키를 보세요.\"}"
+				"{\"text\":\"위키 → \",\"bold\": \"true\", \"color\":\"#ffaa00\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://wiki.cinderstonestudios.com/prominence-hasturian-era\"}}"
+				""
+				"마법 부여 튜토리얼은 해당 챕터를 확인하시기 바랍니다 :)"
+			]
+			hide_until_deps_visible: true
+			icon: "minecraft:enchanting_table"
+			id: "7CFDF35E5158679E"
+			rewards: [{
+				id: "0B449E6D557CA067"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "261E71FE0BF26DD9"
+				item: "minecraft:enchanting_table"
+				title: "마법 부여대 제작하기"
+				type: "item"
+			}]
+			title: "&e마법 부여하기"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"085E3F53A333AA9F"
+				"59E36C0233C961CA"
+				"13907450E40B1069"
+				"332E1D21030C2367"
+				"401B24F826A490C3"
+				"3EFD57AABC3D44EF"
+				"44D9519561FE2D1B"
+				"7613069D73E7B2A3"
+				"513B18C3E0E74C91"
+				"479F0EDD5681A06D"
+				"7F974354502FF51C"
+				"07C8B808DB85CC35"
+				"597F9C69DBB37F71"
+				"5CF52770623E5963"
+				"2078987E5DF94CE7"
+				"3F794C7D175F14C0"
+				"2B31C767E6C37F28"
+				"7CFDF35E5158679E"
+				"073F2420FA2EF9B1"
+				"0A1F7985832C6DB2"
+				"71EDD24DAB210B44"
+				"6399A78B0AF2BCAE"
+				"43C641771CB69C88"
+				"1079F098AE98FCF6"
+				"76196F8D435E0E5A"
+				"0F83B1AC3CB766C9"
+				"0DFD6849156C0709"
+				"57B71888F2B87995"
+				"0002A96D1F886FB3"
+				"09CE7EB3045D5136"
+				"32AF5CAD14B2C8A7"
+				"01F49526727B35F1"
+				"2D18A81E45594603"
+				"4DEDEC176C36CFD0"
+				"61C05AE305488DF5"
+				"74B7050CA824F281"
+				"36B7ACAA73589366"
+				"4B450D0E26363D54"
+				"080F23071FA8CFC9"
+				"5728EF143DC9B7DB"
+				"4250485195720E02"
+				"18899F26D6DB2F47"
+				"59C45FA337989B0C"
+				"2A4B84F063C78B09"
+				"3D78B8D241B53C2A"
+				"22E0D946A9D81F02"
+				"42068E429EB7B74F"
+				"5814C5C80022A343"
+				"51595E88AF1F475E"
+				"4CF644BC0920C177"
+				"0A4309730B50D9FF"
+				"3B1F2D1CFA02F922"
+				"1F1202929D2C5195"
+				"6930C77988A640AF"
+				"53391B7A86496FCB"
+				"75E616FE0AAF9EF5"
+				"4898E3ED8141DAFC"
+				"34D8C4E35FD1D7A4"
+				"40C4C4072277E160"
+				"5F05B907376828B4"
+				"3A72E538D2A5B20C"
+				"6A594976300D5DCC"
+				"6B8B4323E13AB3E9"
+			]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "the_bumblezone:item/essence/knowing"
+				}
+			}
+			id: "5F2C69EC6928676F"
+			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "the_bumblezone:item/essence/knowing"
+					}
+				}
+				id: "71028E3F756D85C9"
+				title: "&dPiece of Eternal Knowledge"
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "&8Secret Knowledge"
+			tasks: [{
+				id: "7E66AB385C03B775"
+				title: "I've Learnt the Knowledge."
+				type: "checkmark"
+			}]
+			title: "&dEternal Knowledge: &eOf Combat \\& Gear"
+			x: 9.0d
+			y: -21.75d
+		}
+		{
+			dependencies: ["61C05AE305488DF5"]
+			description: [
+				"&6&l난이도&f"
+				"쉬움  ·  보통&8  ·  어려움"
+				""
+				"수호자(탱커)는 적의 피해를 대신 받으며 동료를 지키는 서포터입니다.   "
+				"먼저 던전에 진입하여 &e'뼈 갑옷'&r 같은 액티브 스킬로 적을 도발합니다."
+				""
+				"&6&l수호자는 어떻게 빌드 해야 할까?"
+				"최우선은 &e최대 체력&r과 &e방어도&r입니다."
+				"가장 좋은 방어구는 &e다이아몬드&r와 그 상위 방어구입니다."
+				"방어력 및 방어강도를 올려주며, 나중에는 최대 체력까지 잘 올려 줍니다."
+				""
+				"&c탱커의 데미지는 다른 빌드보다 안좋습니다."
+				"&c탱이 본래 목적인 것을 기억하세요."
+			]
+			icon: "paladins:paladin_spell_book"
+			id: "57B71888F2B87995"
+			rewards: [
+				{
+					count: 8
+					id: "05B3B066FCB41150"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "57134CB7E8FDF0E0"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&71&r&8 - 2 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "0FD8935EA9C1F668"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "171B6CE657EE7A18"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "267A79D48739B564"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2B0E79F0989DD746"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "373563C79A1DDD0E"
+					item: {
+						Count: 1
+						id: "paladins:diamond_kite_shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3CCC18493C98B5E5"
+					item: "rogues:warrior_spell_book"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "310BF2BA24D12FC1"
+					item: "paladins:paladin_spell_book"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&e수호자의 길"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["61C05AE305488DF5"]
+			description: [
+				"&l&6난이도"
+				"쉬움  ·  &r보통  ·  어려움"
+				""
+				"전사는 느리지만 강하게 휘두르는 근접형 빌드입니다."
+				"느려도 \"폭딜\"에 가까울 정도로 순간 화력이 높지만 DPS는 일정하지 않습니다."
+			]
+			icon: "rogues:warrior_spell_book"
+			id: "36B7ACAA73589366"
+			rewards: [
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "46C8B41599DEEF3A"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+				{
+					count: 16
+					id: "69AB60577E3BE252"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			subtitle: "&71&r&8 - 2 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "0312CC52D893C4BE"
+					item: {
+						Count: 1
+						id: "rogues:warrior_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7D24437AC6703538"
+					item: {
+						Count: 1
+						id: "rogues:warrior_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "768A5105FC2B8FD8"
+					item: {
+						Count: 1
+						id: "rogues:warrior_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0471DE5E9038FA84"
+					item: {
+						Count: 1
+						id: "rogues:warrior_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72B8245645ACDA0E"
+					item: "rogues:warrior_spell_book"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1E21A277D16B449A"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&e전사의 길"
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["61C05AE305488DF5"]
+			description: [
+				"&l&6난이도"
+				"쉬움  ·  &r보통  ·  어려움"
+				""
+				"마법사는 비전, 불, 서리 마법을 쓰는 원거리 빌드입니다.   "
+				"마법책으로 원거리 딜을 넣습니다."
+				""
+				"&6&l마법사는 어떻게 빌드 해야 할까?"
+				"마법 속성에 따라 달라집니다."
+				"시작은 &e마법사 스태프와 로브&r를 고르세요."
+			]
+			icon: {
+				Count: 1
+				id: "wizards:wizard_robe_head"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "32AF5CAD14B2C8A7"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E55BD0560991CA3"
+					table_id: 3850066978152658360L
+					title: "보상으로 받을 룬을 선택하세요"
+					type: "choice"
+				}
+				{
+					auto: "enabled"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "6758587085DB0764"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+				{
+					auto: "enabled"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "399A90F153F28F25"
+					title: "&e주문검 가이드 열기 &c(도적 1단계 선행 필요)"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&71&r&8 - 2 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "0A2AEE5ACC8E1059"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "465444467D38732D"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4FB4C1BD0A49F9E2"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2BCD2493ECE81DD2"
+					item: {
+						Count: 1
+						id: "wizards:wizard_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3178F744F0C11E2F"
+					item: {
+						Count: 1
+						id: "wizards:wand_novice"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e마법사의 길"
+			x: 0.0d
+			y: 1.875d
+		}
+		{
+			dependencies: ["61C05AE305488DF5"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  어려움&7"
+				""
+				"도적은 빠르게 공격해 꾸준한 딜을 넣는 근접 빌드입니다."
+				"한 방보다 지속적인 딜을 넣는 DPS형 클래스입니다."
+				""
+				"&l&6도적은 어떻게 빌드 해야 할까?"
+				"우선 &e신속&r, 그 다음에는 &e물리 피해&r를 올립니다."
+				"한손 빠른 무기 두 개를 양손에 들고 공격합니다."
+			]
+			icon: "rogues:rogue_spell_book"
+			id: "4250485195720E02"
+			rewards: [
+				{
+					auto: "enabled"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "2ADE97391AC00735"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+				{
+					auto: "enabled"
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "36E9C272253470BC"
+					title: "&e주문검 가이드 열기 &c(마법사 1단계 선행 필요)"
+					type: "custom"
+				}
+				{
+					count: 16
+					id: "2F110B9AD6FAAC11"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			subtitle: "&71&r&8 - 2 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "7FD3F530C813C541"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "39B521BBBA93DDE6"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3CC809698CC254EE"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2EFB811C612051F1"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "399C7A3B5D5526B7"
+					item: {
+						Count: 1
+						id: "rogues:rogue_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0C1F0A6134AE788F"
+					item: "rogues:rogue_spell_book"
+					type: "item"
+				}
+			]
+			title: "&e도적의 길"
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["61C05AE305488DF5"]
+			description: [
+				"&6&l난이도&f"
+				"쉬움  ·  보통&8  ·  어려움"
+				""
+				"궁수는 활, 쇠뇌, 총으로 투사체 딜을 넣습니다."
+				"DPS형 / 폭딜형 모두 가능합니다."
+				""
+				"&6&l궁수는 어떻게 빌드 해야 할까?"
+				"가장 우선: 원거리 피해"
+				"속사: 당기기 속도"
+				""
+				"&c궁수는 맷집이 약하다는 걸 꼭 기억하세요."
+			]
+			icon: "archers:archer_spell_book"
+			id: "76196F8D435E0E5A"
+			rewards: [
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "7562B7F450DBA5BA"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+				{
+					count: 16
+					id: "477222A9321415FE"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			subtitle: "&71&r&8 - 2 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "16DE019B98CAF8D3"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "793BB7A4760C94DD"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6C63C0147F3D6706"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3F824AD15BE13D42"
+					item: {
+						Count: 1
+						id: "archers:archer_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7E94B5EC060B408A"
+					item: "archers:archer_spell_book"
+					type: "item"
+				}
+				{
+					id: "5157A50DDC652D9F"
+					item: {
+						Count: 1
+						id: "archers:mechanic_shortbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e궁수의 길"
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"4250485195720E02"
+				"32AF5CAD14B2C8A7"
+			]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  어려움"
+				""
+				"도적과 마법사의 길을 섞은 또 다른 길입니다."
+				"주문검으로 근접 치명타 마법사처럼 운용할 수 있습니다."
+				"원하는 원소 주문검과 기술 마법책으로 시작하세요."
+				""
+				"&6&l특성 선택"
+				"물리 피해와 원소 주문력을 우선합니다."
+				"Fate는 &e마법 관련 네 가지 중 하나&r를 선택하거나"
+				"평타 위주로 간다면 &e'그림자 기술'&r을 선택합니다."
+			]
+			hide_until_deps_visible: true
+			id: "09CE7EB3045D5136"
+			rewards: [
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "120E0D545968C087"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+				{
+					id: "2A8DE7EF0E237285"
+					item: "spellbladenext:runeblaze_ingot"
+					type: "item"
+				}
+				{
+					id: "602F56C398CA3F9D"
+					item: "spellbladenext:runegleam_ingot"
+					type: "item"
+				}
+				{
+					id: "0B8E50A473351F5D"
+					item: "spellbladenext:runefrost_ingot"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "2A530311ACA52655"
+					item: "spellbladenext:frost_battlemage_spell_book"
+					type: "item"
+				}
+				{
+					id: "523F4479E33CBEAC"
+					item: "spellbladenext:fire_battlemage_spell_book"
+					type: "item"
+				}
+				{
+					id: "1E28B8ADF2732666"
+					item: "spellbladenext:arcane_battlemage_spell_book"
+					type: "item"
+				}
+				{
+					id: "6B00CF76A118782A"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7F63DDEA6A420F6E"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7907391AD4491937"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7A98B39FF71CA47C"
+					item: {
+						Count: 1
+						id: "spellbladenext:fire_blade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "77C1C17602E87F0A"
+					item: {
+						Count: 1
+						id: "spellbladenext:arcane_blade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3197451530F7213B"
+					item: {
+						Count: 1
+						id: "spellbladenext:frost_blade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&e주문검"
+			x: -2.625d
+			y: 2.625d
+		}
+		{
+			dependencies: ["0A4309730B50D9FF"]
+			description: [
+				"&6&l난이도"
+				"&8쉬움  ·  보통  ·  &r어려움"
+				""
+				"룬 소환은 기본 세 마법을 합한 성운 마법을 사용합니다. (&d비전&f + &c불&f + &b서리&f)"
+				"숙련하면 최강급이지만 가장 다루기 어렵습니다."
+				""
+				"&6&l특성 선택"
+				"Fate는 성운 마법력을 올려주는 &d'룬과 별의 지식'&r을 선택합니다."
+			]
+			hide_until_deps_visible: true
+			id: "2A4B84F063C78B09"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "7F4526EB70A3DCBF"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [{
+				id: "4292524ED18FE585"
+				item: "invoke:invoker_spell_book"
+				type: "item"
+			}]
+			title: "&e성운의 지식"
+			x: -1.125d
+			y: 4.5d
+		}
+		{
+			dependencies: ["61C05AE305488DF5"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  &7어려움(음유시인)"
+				""
+				"성직자는 치유와 보호막으로 아군을 지킵니다."
+				""
+				"&l&6성직자는 어떻게 빌드 해야 할까?"
+				"특성과 장비를 통해 &e신성력&r을 올리는 게 중요합니다."
+				"&e성경&r으로 치유 주문을 사용할 수 있습니다."
+				"생존용 체력과 소량의 이동속도도 필요합니다."
+				""
+				"&c성직자의 데미지는 다른 빌드보다 안좋습니다. 치유가 본래 목적인 것을 기억하세요."
+			]
+			icon: "paladins:priest_spell_book"
+			id: "073F2420FA2EF9B1"
+			rewards: [
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "34F17089080BE301"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+				{
+					count: 16
+					id: "3A88662548C17265"
+					item: "runes:healing_stone"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			subtitle: "&71&r&8 - 2 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "73D7F38F58340891"
+					item: {
+						Count: 1
+						id: "paladins:diamond_holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6DE76C4201E0ABCB"
+					item: "paladins:priest_spell_book"
+					type: "item"
+				}
+				{
+					id: "650032F5E71EC47A"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7081002E04CCE384"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19808ADC01DD9E2D"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "191102B94E38E735"
+					item: {
+						Count: 1
+						id: "paladins:priest_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e성직자의 길"
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["61C05AE305488DF5"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  어려움"
+				""
+				"&e음유시인은 공격력, 가속, 치유 및 기타 효과를 부여하여 아군을 지원하는 클래스입니다."
+				"&c아군에게 버프를 주려면 반드시 파티를 맺어야 합니다!"
+				"&8(/openpac-parties 명령어)"
+				""
+				"&7음유시인은 특정 장비나 능력치에 얽매이지 않는 특별한 클래스입니다. 효과와 버프, 그리고 공격력을 제대로 활용하려면 주로 '신성' 능력치나 '주문력'이 필요합니다!"
+				""
+				"&l&6음유시인은 어떻게 빌드 해야 할까?"
+				"&7간단히 말해 '하이브리드' 방식입니다. 다른 빌드와 혼합하거나 원하는 대로 자유롭게 구성할 수 있습니다. 예를 들어, 궁술 장비를 갖춰 공격력을 겸비한 지원가가 될 수도 있고, 비전 마법사나 힐러로 육성할 수도 있습니다! 선택은 여러분의 몫입니다."
+			]
+			icon: {
+				Count: 1
+				id: "bards_rpg:diamond_lute"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0A1F7985832C6DB2"
+			rewards: [
+				{
+					id: "58D18BB26C19FBAF"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "035B72E43504597B"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&71&r&8 - 2 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "513B39F22228979D"
+					item: {
+						Count: 1
+						id: "bards_rpg:diamond_lyre"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "336F68CCBA3BDB20"
+					item: {
+						Count: 1
+						id: "bards_rpg:diamond_lute"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6601346B70B9BEFC"
+					item: {
+						Count: 1
+						id: "bards_rpg:diamond_harp_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1BD0254CD73D98BF"
+					item: {
+						Count: 1
+						id: "bards_rpg:diamond_rapier"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "073097E0520423D6"
+					item: "bards_rpg:bard_spell_book"
+					type: "item"
+				}
+				{
+					id: "4CD9BBBE298E81C9"
+					item: "bards_rpg:bard2_spell_book"
+					type: "item"
+				}
+				{
+					id: "5EE9D3305B73A251"
+					item: {
+						Count: 1
+						id: "bards_rpg:troubadour_garb_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "695573F13871F7C7"
+					item: {
+						Count: 1
+						id: "bards_rpg:troubadour_garb_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "36595DD417614416"
+					item: {
+						Count: 1
+						id: "bards_rpg:troubadour_garb_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66CFF6BD953FE7FB"
+					item: {
+						Count: 1
+						id: "bards_rpg:troubadour_garb_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e음유시인의 길"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["32AF5CAD14B2C8A7"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6&l난이도&f"
+				"쉬움  ·  &7보통(음유시인)  ·  &8어려움"
+				""
+				"서리 마법은 준수한 데미지와 속도감소 효과에 초점을 맞췄습니다."
+				"서리 주문력과 &e주문 가속&r이 중요하며, 최우선은 아니지만 &e치명타 확률과 피해&r 또한 좋은 선택입니다."
+			]
+			hide_until_deps_visible: true
+			icon: "wizards:frost_spell_book"
+			id: "5814C5C80022A343"
+			min_required_dependencies: 1
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "7B8A00D9A6E321DC"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "758C69335DA5851B"
+					item: "wizards:frost_spell_book"
+					type: "item"
+				}
+				{
+					id: "4C2AD845F237C2B6"
+					item: {
+						Count: 1
+						id: "wizards:staff_netherite_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "61E8F8B8CD2AF605"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "763CB6FE9DE2F74D"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "334E3B659B2CD4EE"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "663E2B44F64512D4"
+					item: {
+						Count: 1
+						id: "wizards:frost_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e서리 속으로"
+			x: -0.375d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"32AF5CAD14B2C8A7"
+				"0A1F7985832C6DB2"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6&l난이도"
+				"쉬움&8  ·  보통  ·  어려움"
+				""
+				"비전은 느리지만 묵직한 폭딜형 마법입니다. 세 원소 중 가장 폭딜에 가깝습니다."
+				"&e치명타 확률과 치명타 피해&r를 올리는 것도 좋은 아이디어입니다."
+			]
+			hide_until_deps_visible: true
+			icon: "wizards:arcane_spell_book"
+			id: "74B7050CA824F281"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "009652D33213EA69"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "2E1A77BDFBBFA6D4"
+					item: "wizards:arcane_spell_book"
+					type: "item"
+				}
+				{
+					id: "132ACD232230B79B"
+					item: {
+						Count: 1
+						id: "wizards:staff_netherite_arcane"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "35767BCFF531FD94"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "36E36DE73E38C02A"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "61AB07E54E960DB0"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "77C619D2734ED9C5"
+					item: {
+						Count: 1
+						id: "wizards:arcane_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e비전 속으로"
+			x: 1.125d
+			y: 3.375d
+		}
+		{
+			dependencies: ["4250485195720E02"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통&8  ·  어려움"
+				""
+				"다음 업그레이드는 속공 도적입니다. 암살자 세트는 +5% 공격 속도를 올려줍니다."
+				""
+				"&6&l특성 선택"
+				"물리 피해와 신속을 우선으로 찍으세요."
+				"Fate는 &e'그림자 기술'&r을 선택해 속도를 대폭 올립니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "rogues:assassin_armor_head"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0002A96D1F886FB3"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "1F2BC88A66254928"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "6CBFCA994BCDE8F3"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "60B452A91AB80D2A"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1B3122964C40D5C0"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6554A462C34F2D01"
+					item: {
+						Count: 1
+						id: "rogues:assassin_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e은밀한 암살자"
+			x: -2.625d
+			y: 1.875d
+		}
+		{
+			dependencies: ["76196F8D435E0E5A"]
+			description: [
+				"&l&6난이도"
+				"쉬움&8  ·  보통  ·  어려움"
+				""
+				"다음 업그레이드는 레인저 방어구입니다."
+				"원거리 공격이 가능해서 빌드에 도움이 될 것입니다."
+				"단궁이나 빠른 쇠뇌는 당기는 속도가 짧아 DPS에 유리합니다."
+				""
+				"&6&l특성 선택"
+				"특성 Fate는 &e신도레이의 유산&f을 선택해 모든 원거리 공격을 강화합니다.\\n"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "archers:netherite_shortbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "18899F26D6DB2F47"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "0A18E91ECC49CC06"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "2313360072A422CA"
+					item: {
+						Count: 1
+						id: "archers:netherite_shortbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0E8281191A6CF13A"
+					item: {
+						Count: 1
+						id: "archers:netherite_rapid_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "00711CCC7DD7B0B7"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2CC053A70ECDE946"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "501ADF7426D3B28B"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3E42C1DF6ABAF7D4"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e빠른 업그레이드"
+			x: -3.0d
+			y: 1.125d
+		}
+		{
+			dependencies: ["76196F8D435E0E5A"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통&8  ·  &8어려움"
+				""
+				"다음 업그레이드는 레인저 방어구입니다. 원거리 공격이 가능해서 빌드에 도움이 될 것입니다. 장궁이나 무거운 쇠뇌는 폭딜에 좋은 옵션입니다. 반면 장막 쇠뇌는 그 보다는 약간 더 빠른 공격에 치중되어 있습니다."
+				""
+				"&6&l특성 선택"
+				"특성 Fate는 &e신도레이의 유산&f을 선택해 모든 원거리 공격을 강화합니다.\\n"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "archers:ranger_armor_head"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2D18A81E45594603"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "41D13D855A8D00B9"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "19346C903BB29B45"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4B5696718E0BA10E"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "29BC538B6D6436F3"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "644442AE295ED11E"
+					item: {
+						Count: 1
+						id: "archers:ranger_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1F45D33474D2FC08"
+					item: {
+						Count: 1
+						id: "archers:netherite_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "11CA4D0FDFF886C8"
+					item: {
+						Count: 1
+						id: "archers:netherite_heavy_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "459D7828B7778F5A"
+					item: {
+						Count: 1
+						id: "mcdw:crossbow_veiled_crossbow"
+						tag: {
+							Damage: 0
+							Enchantments: [
+								{
+									id: "mcdw:shadow_shot"
+									lvl: 1s
+								}
+								{
+									id: "mcdw:shadow_barb"
+									lvl: 1s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e느린 업그레이드"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18899F26D6DB2F47"]
+			description: [
+				"&e돌연변이 스켈레톤을 처치해 흉갑을 얻으세요."
+				""
+				"단궁/빠른 쇠뇌로 강화해야 하며,"
+				"목걸이와 반지도 얻어야 합니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "archers:crystal_shortbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "22E0D946A9D81F02"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "3361E447E08820C7"
+				title: "&eUnlock Tier IV Guide"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "0A97E4FEECF57F0E"
+					item: {
+						Count: 1
+						id: "mutantmonsters:mutant_skeleton_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "32939CDB080A22B8"
+					item: {
+						Count: 1
+						id: "archers:crystal_shortbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "585D70DC4C15A36C"
+					item: {
+						Count: 1
+						id: "archers:ruby_rapid_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "28008F9D8EA90506"
+					item: "jewelry:unique_archer_ring"
+					type: "item"
+				}
+				{
+					id: "3CCB709F3C6092A6"
+					item: "jewelry:unique_archer_necklace"
+					type: "item"
+				}
+			]
+			title: "&e돌연변이 업그레이드 (DPS형)"
+			x: -4.125d
+			y: 1.125d
+		}
+		{
+			dependencies: ["2D18A81E45594603"]
+			description: [
+				"&e폭딜에 초첨을 맞춘 업그레이드 입니다."
+				""
+				"수정 장궁/루비 무거운 쇠뇌로 업그레이드 해야하며,"
+				"목걸이와 반지도 얻어야 합니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "archers:crystal_longbow"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "43C641771CB69C88"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "36C8B0067D57D0B4"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "3D597CEF74187A82"
+					item: {
+						Count: 1
+						id: "archers:crystal_longbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "26453CB050FF0316"
+					item: {
+						Count: 1
+						id: "archers:ruby_heavy_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "726A625237182553"
+					item: "jewelry:unique_archer_necklace"
+					type: "item"
+				}
+				{
+					id: "4108AA9D320D75B1"
+					item: "jewelry:unique_archer_ring"
+					type: "item"
+				}
+			]
+			title: "&e무거운 쇠뇌 업그레이드 (폭딜형)"
+			x: -4.125d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"073F2420FA2EF9B1"
+				"0A1F7985832C6DB2"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  &7어려움(음유시인)"
+				""
+				"수도사 세트는 신성 위력을 올려 스태프와의 시너지가 큽니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "paladins:netherite_holy_staff"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3D78B8D241B53C2A"
+			min_required_dependencies: 1
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "4A533E3437729B92"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "65FCDBF3D31E3A54"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3578246741F3AF01"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6B9D0760A4DE911C"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "359D43F1FDCB0A65"
+					item: {
+						Count: 1
+						id: "paladins:prior_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "10C3DF770B3C85BE"
+					item: {
+						Count: 1
+						id: "paladins:netherite_holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e수도사"
+			x: 3.0d
+			y: 1.12d
+		}
+		{
+			dependencies: [
+				"22E0D946A9D81F02"
+				"43C641771CB69C88"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&d『사냥꾼이여, 별이 그대에게 인도의 길을 비추길.』"
+				""
+				"4단계에서는 활 전용 아티팩트인 &6오리온&f을 노리세요."
+				""
+				"&e마법책 설정"
+				"업그레이드 트리에 따라 오리온과 직결됩니다"
+				"민타카의 공포  /  알닐람의 시야  /  알니탁의 기세"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "prominent:orion"
+				tag: {
+					nebula: { }
+				}
+			}
+			id: "1079F098AE98FCF6"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "23D1791923D2A96C"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "1B154C7824A4877A"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "543E865FF18CF317"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0F344081EA393881"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6605EB1DB10EE660"
+					item: {
+						Count: 1
+						id: "archers:netherite_ranger_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "12E8E2647965891C"
+					item: "prominent:orion"
+					title: "&6아티팩트 선택&f | &e오리온, 별의 사냥꾼"
+					type: "item"
+				}
+				{
+					id: "67E86244246E6A0C"
+					item: "archers_expansion:tundra_hunter_spell_book"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3E9F222F8A68F062"
+					item: "archers_expansion:deadeye_spell_book"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "702A8F0BFE4AF1E2"
+					item: "archers_expansion:war_archer_spell_book"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&6사냥꾼의 유산"
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["32AF5CAD14B2C8A7"]
+			description: [
+				"&6&l난이도"
+				"쉬움&8  ·  보통  ·  어려움"
+				""
+				"불 마법은 순수 화력과 높은 치명타 확률에 초점이 맞춰져 있습니다."
+				"지속적인 딜은 높지만 순간 DPS는 낮습니다. &e치명타 피해&r를 보완할 수도 있지만 최우선으로 &e치명타 확률&r을 올리세요."
+			]
+			hide_until_deps_visible: true
+			icon: "wizards:fire_spell_book"
+			id: "4DEDEC176C36CFD0"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "05CA9018461B5A4B"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "56952CF559FE81DF"
+					item: "wizards:fire_spell_book"
+					type: "item"
+				}
+				{
+					id: "7C69DACDA816EE79"
+					item: {
+						Count: 1
+						id: "wizards:staff_netherite_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "459BBBAB550600AC"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0D33E13D41AA3314"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3BEED45BC95596FB"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "38ACB00D4A357F20"
+					item: {
+						Count: 1
+						id: "wizards:fire_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e화염 속으로"
+			x: 0.375d
+			y: 3.75d
+		}
+		{
+			dependencies: ["57B71888F2B87995"]
+			description: [
+				"&6&l난이도&f"
+				"쉬움  ·  보통&8  ·  어려움"
+				""
+				"탱커의 다음 업그레이드는 네더라이트 방어구입니다."
+				""
+				"&l&6특성 선택"
+				"딜에 더 치중하려면 &e'성기사의 망치'&r,"
+				"순수 저항과 도발을 원하면 &e'뼈 갑옷'&r을 고르세요."
+				"Fate는 항상 &e스켈락의 축복&r을 최우선으로 두세요."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "paladins:netherite_kite_shield"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4B450D0E26363D54"
+			rewards: [
+				{
+					count: 16
+					id: "7C2026ED6CAC4D58"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "1664C3677A95C8A1"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "0610720EC628217C"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "29535C21FB9F6FC4"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6DCC25069B4DF0C6"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B1F49743156A5F4"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2837E131ADC9C3C7"
+					item: {
+						Count: 1
+						id: "paladins:netherite_kite_shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e인내의 덕목"
+			x: 2.62d
+			y: -0.75d
+		}
+		{
+			dependencies: ["4B450D0E26363D54"]
+			description: [
+				"&6&l난이도&f"
+				"쉬움&8  ·  보통  ·  어려움"
+				""
+				"네더라이트 다음에는 철 네더라이트 세트가 있습니다."
+				"이후 계속해서 다이아몬드 네더라이트 세트까지 업그레이드 하세요."
+				"마지막으로 사파이어 방어구로 올리기 좋습니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "advancednetherite:netherite_diamond_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "42068E429EB7B74F"
+			rewards: [
+				{
+					count: 16
+					id: "04DF88CA29FA1498"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "309783E783EB0E8B"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "02099611A2B1A294"
+					item: {
+						Count: 1
+						id: "advancednetherite:netherite_diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7D09F2F7F67BB211"
+					item: {
+						Count: 1
+						id: "advancednetherite:netherite_diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1BD3CCF50342D71B"
+					item: {
+						Count: 1
+						id: "advancednetherite:netherite_diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "03FC14F28F5D6914"
+					item: {
+						Count: 1
+						id: "advancednetherite:netherite_diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0E0DEDC13254DF93"
+					item: "jewelry:unique_tank_ring"
+					type: "item"
+				}
+				{
+					id: "5D9069FA94D2EEE4"
+					item: "jewelry:unique_tank_necklace"
+					type: "item"
+				}
+			]
+			title: "&e더 단단하게"
+			x: 4.12d
+			y: -0.75d
+		}
+		{
+			dependencies: [
+				"42068E429EB7B74F"
+				"4CF644BC0920C177"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&e사파이어 방어구&r는 네더라이트 다이아몬드 세트의 상위 세트입니다."
+				"총 방어력을 조금 떨어지지만"
+				"부위당 &e최대 체력 +20&r과 &e피해 반사&r 패시브가 있습니다."
+				"다른 어떤 방어구보다 처음부터 약 30% 덜 맞는 셈입니다."
+				""
+				"탱커에게 다른 아티팩트와도 잘 어울리지만,"
+				"이 방어구 세트가 탱킹의 핵심입니다."
+			]
+			hide_until_deps_visible: true
+			icon: "prominent:vaazkar"
+			id: "080F23071FA8CFC9"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "6F7AA60792E047F5"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "3B9A27A979E70E11"
+					item: {
+						Count: 1
+						id: "mythicupgrades:sapphire_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "65443C59FC715DF0"
+					item: {
+						Count: 1
+						id: "mythicupgrades:sapphire_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "31ED630D7CF605E0"
+					item: {
+						Count: 1
+						id: "mythicupgrades:sapphire_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72187D782F7CAD6C"
+					item: {
+						Count: 1
+						id: "mythicupgrades:sapphire_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1BDBEBA46642A85A"
+					item: {
+						Count: 1
+						id: "prominent:fyralath"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "&eArtifact Option: &6Fyr'alath &e(Bruiser)"
+					type: "item"
+				}
+				{
+					id: "1519A8729A6F8854"
+					item: {
+						Count: 1
+						id: "prominent:frostmourne"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "&eArtifact Option: &6Frostmourne &e(Sustain - Death Knight)"
+					type: "item"
+				}
+				{
+					id: "60B3A4B08E3A36A6"
+					item: "prominent:vaazkar"
+					optional_task: true
+					title: "&eArtifact Option: &6Vaazkar &e(Tank)"
+					type: "item"
+				}
+			]
+			title: "&6조금 더 단단하게"
+			x: 4.98d
+			y: -1.32d
+		}
+		{
+			dependencies: [
+				"3D78B8D241B53C2A"
+				"172EE533B61F2259"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  &7어려움(음유시인)"
+				""
+				"아티팩트로 전환하기 전 우선 신성한 스태프를 업그레이드 하세요"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "paladins:ruby_holy_staff"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "59C45FA337989B0C"
+			min_required_dependencies: 1
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "7553FEA7E0612654"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "0C642D20C079F5C7"
+					item: {
+						Count: 1
+						id: "paladins:ruby_holy_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "11DC29E0CB3D1AA7"
+					item: "jewelry:unique_healing_ring"
+					type: "item"
+				}
+				{
+					id: "405FE4976810273E"
+					item: "jewelry:unique_healing_necklace"
+					type: "item"
+				}
+			]
+			title: "&e신성한 루비"
+			x: 4.125d
+			y: 1.12d
+		}
+		{
+			dependencies: ["59C45FA337989B0C"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&e에카바르, 위대한 잿불석 지팡이&r를 얻어서 특성 강화를 해"
+				"&e아다넬, 아인의 비밀&r로 업그레이드 하세요."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "prominent:ekavar_staff"
+				tag: {
+					Damage: 0
+					Phase: 4
+				}
+			}
+			id: "5728EF143DC9B7DB"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "1A808A37E17EACEF"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "3D7208463E97F22F"
+					item: {
+						Count: 1
+						id: "prominent:ekavar_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2A22AC684642D5D3"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7AACD44289F7CC03"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5CE5FAEC767F8D97"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6BD15B397B162AE0"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6아인의 비밀"
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5814C5C80022A343"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6&l난이도&f"
+				"쉬움  ·  &7보통(음유시인)  ·  &8어려움"
+				""
+				"&l&6특성 선택"
+				"Fate는 서리 마법력을 올려주는 &d'얼음 마법사'&r를 선택합니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "wizards:staff_smaragdant_frost"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "71EDD24DAB210B44"
+			min_required_dependencies: 1
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "5567D2897EB9E780"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "3ED62E8F96814510"
+					item: {
+						Count: 1
+						id: "wizards:staff_smaragdant_frost"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0175551E00536B1A"
+					item: "jewelry:unique_frost_ring"
+					type: "item"
+				}
+				{
+					id: "00B0D161FFBB6BB0"
+					item: "jewelry:unique_frost_necklace"
+					type: "item"
+				}
+			]
+			title: "&e에메랄드빛 서리"
+			x: -0.375d
+			y: 4.875d
+		}
+		{
+			dependencies: ["4DEDEC176C36CFD0"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6&l난이도"
+				"쉬움&8  ·  보통  ·  어려움"
+				""
+				"&6&l특성 선택"
+				"Fate는 불 마법력을 올려주는 &d'불 마법사'&r를 선택합니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "wizards:staff_ruby_fire"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0F83B1AC3CB766C9"
+			min_required_dependencies: 1
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "627F3071A8CB5709"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "7BF684560B170F7C"
+					item: {
+						Count: 1
+						id: "wizards:staff_ruby_fire"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "73AEA1630F2A905F"
+					item: "jewelry:unique_fire_ring"
+					type: "item"
+				}
+				{
+					id: "04E4F646F30E2E8A"
+					item: "jewelry:unique_fire_necklace"
+					type: "item"
+				}
+			]
+			title: "&e타오르는 루비"
+			x: 0.375d
+			y: 4.875d
+		}
+		{
+			dependencies: ["74B7050CA824F281"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6&l난이도"
+				"쉬움&8  ·  보통  ·  어려움"
+				""
+				"&l&6특성 선택"
+				"Fate는 비전 마법력을 올려주는 &d'수수께끼의 마법사'&r를 선택합니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "wizards:staff_crystal_arcane"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6399A78B0AF2BCAE"
+			min_required_dependencies: 1
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "0F50E6150CD7445F"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			shape: "circle"
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "2ADC7596FC7E13CC"
+					item: {
+						Count: 1
+						id: "wizards:staff_crystal_arcane"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "50E0848B1DD65A59"
+					item: "jewelry:unique_arcane_ring"
+					type: "item"
+				}
+				{
+					id: "741600F9A41BCE51"
+					item: "jewelry:unique_arcane_necklace"
+					type: "item"
+				}
+			]
+			title: "&e수수께끼의 크리스탈"
+			x: 1.125d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4898E3ED8141DAFC"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  어려움"
+				""
+				"다음 방어구 업그레이드로 마기스 세트가 있습니다."
+				"마기스(공허의 침략 2장 보스)를 쓰러트리고 얻습니다."
+				"치명타 피해를 우선하려면 마법추적자 모자를 쓸 수 있습니다."
+				""
+				"{ \"text\": \"마기스 퀘스트 보기→\", \"underlined\": \"false\", \"color\": \"#4d96ee\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"3A8C4B633BAF1EFF\" } }"
+				""
+				"&6&l아티팩트 선택"
+				"주문검에는 다양한 아티팩트가 어울리며 대부분 주문력을 올려줍니다."
+				"영혼불은 &e아자르, 저주받은 자의 낫"
+				"서리에는 &e서리한, 타락한 왕의 검"
+				"불과 비전에는 &e애쉬에다르, 우주의 쌍동이의 정수"
+				"성운에는 &e슈퍼노바, 별의 죽음&r을 선택합니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "spellbladenext:magus_head"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0DFD6849156C0709"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "780BEB98A98EEC11"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "2BD7D9868A4DE3C5"
+					item: {
+						Count: 1
+						id: "spellbladenext:magus_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4868CA287BD86545"
+					item: {
+						Count: 1
+						id: "spellbladenext:magus_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A636C23E9F492B1"
+					item: {
+						Count: 1
+						id: "spellbladenext:magus_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C35C7599985640B"
+					item: {
+						Count: 1
+						id: "spellbladenext:magus_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "40508F32A11A73AD"
+					item: {
+						Count: 1
+						id: "prominent:supernova"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "&e아티팩트 선택&f | &6슈퍼노바, 별의 죽음 &e(성운)"
+					type: "item"
+				}
+				{
+					id: "390C7D7FD95CDD00"
+					item: "prominent:ashedar_essence"
+					match_nbt: false
+					optional_task: true
+					title: "&e아티팩트 선택&f | &6애쉬에다르, 우주의 쌍둥이의 정수 &e(불, 비전)"
+					type: "item"
+				}
+				{
+					id: "658142AF4622B6D9"
+					item: {
+						Count: 1
+						id: "prominent:azhar"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "&e아티팩트 선택&f | &6아자르, 저주받은 자의 낫 &e(영혼불)"
+					type: "item"
+				}
+				{
+					id: "68FEBA665489253A"
+					item: {
+						Count: 1
+						id: "prominent:frostmourne"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "&e아티팩트 선택&f | &6서리한, 타락한 왕의 검 &e(서리)"
+					type: "item"
+				}
+				{
+					id: "28C2343C4343EC34"
+					item: {
+						Count: 1
+						id: "spellbladenext:frozen_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "&e대안&f | &7마법추적자 모자 &e(마법 치명타)"
+					type: "item"
+				}
+			]
+			title: "&6별의 힘으로 강화한 무기들"
+			x: -5.0d
+			y: 3.75d
+		}
+		{
+			dependencies: [
+				"0F83B1AC3CB766C9"
+				"71EDD24DAB210B44"
+				"2A4B84F063C78B09"
+				"6399A78B0AF2BCAE"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&e모든 마법사의 최종 선택은 거대한 잿불석 스태프인 &6에카바르&r입니다."
+				"난이도는 이전 &6&l3단계&r에서 고른 마법책에 따라 달라집니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "prominent:ekavar_staff"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "01F49526727B35F1"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "0F7C0A36A72724D5"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "5E7CDB8B53AE46A6"
+					item: {
+						Count: 1
+						id: "prominent:ekavar_staff"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "02932AA3D096AABA"
+					item: {
+						Count: 1
+						id: "wizards:netherite_arcane_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "79D1A56FFB55E37F"
+					item: {
+						Count: 1
+						id: "wizards:netherite_fire_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5A5B42DEFF31212E"
+					item: {
+						Count: 1
+						id: "wizards:netherite_frost_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&6위대한 지팡이"
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["09CE7EB3045D5136"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  어려움"
+				""
+				"주문검을 업그레이드 하려면 룬 방어구 세트를 맞춰야 합니다."
+			]
+			hide_until_deps_visible: true
+			id: "4898E3ED8141DAFC"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "2CA26DA2B863BBDB"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "39938277BAE69746"
+					item: {
+						Count: 1
+						id: "spellbladenext:runegleaming_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "388A94E4FC7172E6"
+					item: {
+						Count: 1
+						id: "spellbladenext:runefrosted_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "63CB1C58C68ED7B6"
+					item: {
+						Count: 1
+						id: "spellbladenext:runeblazing_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "277C70D4B38B811F"
+					item: "spellbladenext:phoenix_spell_book"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2AFF23EEB391A75B"
+					item: "spellbladenext:runic_echoes_spell_book"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "28D8605EB4070B4D"
+					item: "spellbladenext:deathchill_spell_book"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&e반짝이지만 차가운 불꽃"
+			x: -4.125d
+			y: 2.625d
+		}
+		{
+			dependencies: ["32AF5CAD14B2C8A7"]
+			description: [
+				"&6&l난이도"
+				"&8쉬움  ·  보통  ·  &r어려움"
+				""
+				"원소 마법사는 불, 서리, 비전 세 속성에 모두 능통합니다."
+				"단일 원소를 사용하는 마법사만큼 피해는 높지 않지만 다재다능하며, 나중에는 여러 속성을 한꺼번에 쓰는 &d성운 마법&r까지 얻습니다."
+			]
+			hide_until_deps_visible: true
+			id: "0A4309730B50D9FF"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "593E54EFAB17BCD2"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [{
+				id: "7A736CD3205D2748"
+				item: {
+					Count: 1
+					id: "wizards:staff_wizard"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "&e원소 마법사"
+			x: -1.125d
+			y: 3.375d
+		}
+		{
+			dependencies: ["36B7ACAA73589366"]
+			description: [
+				"&l&6난이도"
+				"쉬움 &8 ·  보통  ·  어려움"
+				""
+				"전사는 느리지만 강하게 휘두르는 근접형 빌드입니다."
+				"느려도 \"폭딜\"에 가까울 정도로 순간 화력이 높지만 DPS는 일정하지 않습니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "rogues:berserker_armor_head"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5F05B907376828B4"
+			rewards: [
+				{
+					id: "238E240A6DF2EAA5"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_strength"
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "244D909F51F1F588"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&71&r&8 - 2 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "10858C192A21EF7E"
+					item: {
+						Count: 1
+						id: "rogues:berserker_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "01B796C89163927E"
+					item: {
+						Count: 1
+						id: "rogues:berserker_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "427A6F6C8E418C1C"
+					item: {
+						Count: 1
+						id: "rogues:berserker_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6AC0768320EC60FE"
+					item: {
+						Count: 1
+						id: "rogues:berserker_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e광전사의 길"
+			x: -2.625d
+			y: -0.75d
+		}
+		{
+			dependencies: ["5F05B907376828B4"]
+			description: [
+				"&l&6난이도"
+				"쉬움&8  ·  보통  ·  어려움"
+				""
+				"전사는 느리지만 강하게 휘두르는 근접형 빌드입니다."
+				"느려도 \"폭딜\"에 가까울 정도로 순간 화력이 높지만 DPS는 일정하지 않습니다."
+			]
+			hide_until_deps_visible: true
+			icon: "jewelry:unique_attack_necklace"
+			id: "34D8C4E35FD1D7A4"
+			rewards: [
+				{
+					id: "387374FEB26537C7"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_strength"
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "6AE781C23ABEE36A"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "13FB88C958CFAD8B"
+					item: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4587A1C14998CCBA"
+					item: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A03A0F74DFE9B50"
+					item: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "03A675FA7C32C98F"
+					item: {
+						Count: 1
+						id: "rogues:netherite_berserker_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "43994E81B4A1DCAB"
+					item: "jewelry:unique_attack_ring"
+					type: "item"
+				}
+				{
+					id: "4438AE699E6E8E72"
+					item: "jewelry:unique_attack_necklace"
+					type: "item"
+				}
+			]
+			title: "&e어둠의 군주"
+			x: -4.125d
+			y: -0.75d
+		}
+		{
+			dependencies: ["0002A96D1F886FB3"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통&8  ·  &8어려움"
+				""
+				"암살자의 다음 업그레이드는 &e소울댄서 세트&r입니다."
+				"동일 등급의 방어구 중 &e신속&r이 가장 높습니다."
+				""
+				"&6&l대안"
+				"도적의 다른 길은 주먹 무기를 쓰는 수도사입니다."
+				"그 빌드의 &e천 개의 주먹의 분노&r 아티팩트를 노리세요."
+			]
+			hide_until_deps_visible: true
+			icon: "jewelry:unique_dex_necklace"
+			id: "40C4C4072277E160"
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "331708492CC28876"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					consume_items: false
+					id: "19EF118E1C05D21C"
+					item: {
+						Count: 1
+						id: "archon:fist_of_fury"
+						tag: {
+							Damage: 0
+							archon: { }
+						}
+					}
+					optional_task: true
+					title: "&eMonk's Way: &7Fist of Fury"
+					type: "item"
+				}
+				{
+					id: "14BCCCCFF5596C12"
+					item: "jewelry:unique_dex_ring"
+					type: "item"
+				}
+				{
+					id: "428E616B56EB901E"
+					item: "jewelry:unique_dex_necklace"
+					type: "item"
+				}
+			]
+			title: "&e신속의 춤"
+			x: -4.125d
+			y: 1.875d
+		}
+		{
+			dependencies: ["36B7ACAA73589366"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  · &r 보통  ·  어려움"
+				""
+				"죽음의 부름에 응한 전사입니다."
+				""
+				"공속에 치중한 서리(Frozen)형이거나 폭딜 및 광역에 치중한 부정(Unholy)형이 될 수 있습니다. 주 무기는 세 가지 죽음의 기사 힘을 모두 주는 룬의 검입니다."
+				""
+				"&6&l세 번째는 누구일까?"
+				"세 번째 유형은 혈기(Blood)형입니다. 탱커라 이 길에는 넣지 않았어요."
+				"관심이 있다면 수호자의 길을 확인해보세요."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "death_knights:diamond_runeblade"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3A72E538D2A5B20C"
+			rewards: [
+				{
+					id: "0C6B22AE469862B0"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_strength"
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "7589CF9AA012B9BC"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "301E199F256584F4"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F19462FB1D6A522"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "33FEFD41EF618745"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6C498B05ED087681"
+					item: {
+						Count: 1
+						id: "death_knights:initiate_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4759AEDE88114156"
+					item: {
+						Count: 1
+						id: "death_knights:diamond_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "33381AFD51B1899E"
+					item: {
+						Count: 1
+						id: "death_knights:great_diamond_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&e죽음의 기사"
+			x: -2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3A72E538D2A5B20C"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  어려움(기사)"
+				""
+				"부정형은 폭딜 및 광역 공격에 치중한 클래스입니다. 양손 대형 룬의 검을 선호합니다. 방어구는 역병 전파자 세트로, 상위 등급까지 유지합니다."
+			]
+			hide_until_deps_visible: true
+			icon: "death_knights:unholy_spell_book"
+			id: "75E616FE0AAF9EF5"
+			rewards: [
+				{
+					id: "03DE2BE0C439DE80"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_strength"
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "73A40314C407F28B"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "11E55B3701983086"
+					item: "death_knights:unholy_spell_book"
+					type: "item"
+				}
+				{
+					id: "1323F85F0824F095"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "169E5257AA5DF53C"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3DE453EC1DDD06D4"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4A6E81A0A9254B68"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "79D75260EA6D5804"
+					item: "death_knights:unholy_dk_ring"
+					type: "item"
+				}
+				{
+					id: "4619573E4498BEF1"
+					item: "death_knights:unholy_dk_necklace"
+					type: "item"
+				}
+			]
+			title: "&e부정형 (Unholy)"
+			x: -3.0d
+			y: -2.625d
+		}
+		{
+			dependencies: ["3A72E538D2A5B20C"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움   &r보통   어려움(숨결)"
+				""
+				"서리형은 물리 및 서리 피해를 섞는 DPS 빌드입니다."
+				"한손 룬의 검과 &e얼어붙은 챔피언&f 방어구 세트를 선호하며"
+				"상위 등급까지 유지합니다."
+			]
+			hide_until_deps_visible: true
+			icon: "death_knights:frost_spell_book"
+			id: "3B1F2D1CFA02F922"
+			rewards: [
+				{
+					id: "693641A763B1318C"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_strength"
+						}
+					}
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "0B62C850AEED495B"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "16242E0DE37D3E2A"
+					item: "death_knights:frost_spell_book"
+					type: "item"
+				}
+				{
+					id: "413979489FB1F99F"
+					item: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "438DC5CBDE64E489"
+					item: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "39356F2DBCA12691"
+					item: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1EE0821B7E16CC9C"
+					item: {
+						Count: 1
+						id: "death_knights:frozen_champion_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "05519A6AEB9F52B6"
+					item: {
+						Count: 1
+						id: "death_knights:aeternium_runeblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "77A66DAA796DBF82"
+					item: "death_knights:frost_dk_ring"
+					type: "item"
+				}
+				{
+					id: "6D4A98968A46AC3D"
+					item: "death_knights:frost_dk_necklace"
+					type: "item"
+				}
+			]
+			title: "&e서리형 (Frozen)"
+			x: -3.375d
+			y: -1.875d
+		}
+		{
+			dependencies: [
+				"75E616FE0AAF9EF5"
+				"3B1F2D1CFA02F922"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"방어구는 네더라이트 등급까지 올려 딜과 방어를 모두 챙기세요."
+				""
+				"&l&6아티팩트 선택"
+				"&e서리한&r은 죽음의 기사용이라 어떤 DK 빌드에도 최고입니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "prominent:frostmourne"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1F1202929D2C5195"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "5C9320E15A5F1B66"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "7B49C7D7CEA608F9"
+					item: {
+						Count: 1
+						id: "prominent:frostmourne"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3F860E7A21105E90"
+					item: {
+						Count: 1
+						id: "death_knights:icebound_knight_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7E0BB9D906AA006A"
+					item: {
+						Count: 1
+						id: "death_knights:plaguebringer_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&6울부짖는 칼날"
+			x: -4.124999999999993d
+			y: -2.5357142857142705d
+		}
+		{
+			dependencies: ["06DFB0682D1B98E9"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&6&l난이도&f"
+				"&8쉬움  · &r 보통&8  ·  어려움"
+				""
+				"혈기 죽음의 기사는 방어력은 낮지만 체력과 자가회복이 높습니다."
+				"완전 방어 탱킹 대신 &e흡혈귀의 고서&r로 버티는 다른 빌드입니다."
+			]
+			hide_until_deps_visible: true
+			icon: "death_knights:blood_dk_ring"
+			id: "4CF644BC0920C177"
+			min_required_dependencies: 1
+			rewards: [
+				{
+					count: 16
+					id: "75214764AF713411"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "2E6A420A1EE4E09D"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+				{
+					count: 16
+					id: "7AFA2A2C3FEBDB01"
+					item: "death_knights:blood_stone"
+					type: "item"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "3817D7122445295D"
+					item: {
+						Count: 1
+						id: "death_knights:great_ruby_runeaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "448F68013E78AF6F"
+					item: "death_knights:blood_dk_ring"
+					type: "item"
+				}
+				{
+					id: "165411CEF4A0190C"
+					item: "death_knights:blood_dk_necklace"
+					type: "item"
+				}
+				{
+					id: "7F877107BCC2176A"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "094B106B9F770F30"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1B86CE99AD823295"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "525C7DEFBB9650A6"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_knight_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e피의 헌신"
+			x: 4.125d
+			y: -1.875d
+		}
+		{
+			dependencies: [
+				"40C4C4072277E160"
+				"4898E3ED8141DAFC"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통&8  ·  &8어려움"
+				""
+				"&6&l아티팩트 선택"
+				"수도사 빌드로 &e천 개의 주먹의 분노"
+				"검사형 도적으로 &e애쉬에다르"
+				"대거형으로는 &e그하이지, 살아있는 칼날&r을 선택합니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "mcda:souldancer_robe_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "53391B7A86496FCB"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "34AFE2440701E126"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "6D9D9481130AA919"
+					item: {
+						Count: 1
+						id: "prominent:fury_of_a_thousand_fists"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "&e아티팩트 선택&f | &6천 개의 주먹의 분노 &e(수도사의 길)"
+					type: "item"
+				}
+				{
+					id: "07CAC3E8AAA5C765"
+					item: "prominent:ashedar_essence"
+					optional_task: true
+					title: "&e아티팩트 선택&f | &6애쉬에다르, 우주의 쌍둥이의 정수 &e(도적의 길)"
+					type: "item"
+				}
+				{
+					id: "1095B6816693242F"
+					item: {
+						Count: 1
+						id: "mcda:souldancer_robe_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "25A44A4646F5754A"
+					item: {
+						Count: 1
+						id: "mcda:souldancer_robe_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7E986DBE97C6A526"
+					item: {
+						Count: 1
+						id: "mcda:souldancer_robe_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "12F59EBA7E872C0C"
+					item: {
+						Count: 1
+						id: "mcda:souldancer_robe_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "71B2A84EC7CC961B"
+					item: {
+						Count: 1
+						id: "prominent:ghaj"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					title: "&e아티팩트 선택&f | &6그하이지, 살아있는 칼날"
+					type: "item"
+				}
+			]
+			title: "&6무법자"
+			x: -4.982142857142854d
+			y: 2.1785714285714377d
+		}
+		{
+			dependencies: ["34D8C4E35FD1D7A4"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&e타이탄의 장막&f은 물리 피해 추가 스탯이 가장 높아 최우선 방어구입니다."
+				"아티팩트는 전사의 헌신 운명과 직접 맞물리는 썬더래스가 최고입니다."
+				""
+				"&6&l대안"
+				"영웅의 방어구 세트도 좋은 선택지입니다."
+				"번개 주문력을 추가로 부여하며"
+				"썬더래스 업그레이드에 따라 유용할 수 있습니다."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "prominent:thunderwrath"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6A594976300D5DCC"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "3C6BCB52D195EE75"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "diamond"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "0ADE139E6E4D04D6"
+					item: {
+						Count: 1
+						id: "prominent:thunderwrath"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5057F08B49B2BCD2"
+					item: {
+						Count: 1
+						id: "mcda:titans_shroud_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "20F8871AA234CF03"
+					item: {
+						Count: 1
+						id: "mcda:titans_shroud_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F50DDDE1D6F5E08"
+					item: {
+						Count: 1
+						id: "mcda:titans_shroud_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "149F950ED33D3C10"
+					item: {
+						Count: 1
+						id: "mcda:titans_shroud_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6타이탄"
+			x: -4.982142857142854d
+			y: -1.3214285714285552d
+		}
+		{
+			dependencies: [
+				"53391B7A86496FCB"
+				"0DFD6849156C0709"
+				"01F49526727B35F1"
+				"1F1202929D2C5195"
+				"080F23071FA8CFC9"
+				"6A594976300D5DCC"
+				"5728EF143DC9B7DB"
+				"1079F098AE98FCF6"
+			]
+			description: ["&e모든 4단계 빌드를 이해하셨군요. 수고하셨습니다."]
+			hide_dependency_lines: true
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "emi_loot:textures/gui/sword_diamond.png"
+				}
+			}
+			id: "74BA5C6954FEFCE8"
+			invisible: true
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ftblibrary:icons/info"
+					}
+				}
+				id: "56AA5E5504D0E336"
+				title: "&e힌트&f | &7아티팩트도 마스터 하셨나요? 신화 도전을 전부 해보세요."
+				type: "custom"
+			}]
+			shape: "hexagon"
+			size: 1.35d
+			subtitle: "&6Eternal Challenge"
+			tasks: [{
+				id: "1D0941FC33737AEB"
+				title: "여기를 눌러 계속 진행하세요"
+				type: "checkmark"
+			}]
+			title: "&d모든 빌드의 마스터"
+			x: 4.05d
+			y: 4.7250000000000005d
+		}
+		{
+			dependencies: ["57B71888F2B87995"]
+			description: [
+				"&6&l난이도&f"
+				"쉬움  ·  보통&8  ·  어려움"
+				""
+				"오프탱의 다음 업그레이드는 진홍빛 가드 세트입니다."
+				""
+				"&l&6특성 선택"
+				"순수 저항과 도발은 &e'뼈 갑옷'&r을 선택합니다."
+			]
+			icon: "death_knights:blood_spell_book"
+			id: "06DFB0682D1B98E9"
+			rewards: [
+				{
+					count: 16
+					id: "2140EBAD5929B496"
+					item: "minecells:health_flask"
+					type: "item"
+				}
+				{
+					icon: "ironchests:lock"
+					id: "016312526BD448A4"
+					title: "&e다음 단계 가이드 열기"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "49E7A57B77B185B6"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0DD2959FC883993B"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4B49D14C702B088C"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6383255663BF0F3B"
+					item: {
+						Count: 1
+						id: "death_knights:crimson_guard_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "04287363FA4D6838"
+					item: {
+						Count: 1
+						id: "death_knights:great_diamond_runeaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "384805A50AF85B1F"
+					item: "death_knights:blood_spell_book"
+					type: "item"
+				}
+			]
+			title: "&e혈기의 덕목"
+			x: 2.625d
+			y: -1.875d
+		}
+		{
+			dependencies: ["059B370119A41869"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&e아포피스, 신의 손&r을 얻고 업그레이드 트리에서"
+				"방어막 + 방어스탯으로 가거나, 힐 + 공격력 스탯으로 가세요."
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "prominent:apophis"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "184216BC651DD776"
+			min_required_dependencies: 1
+			rewards: [{
+				id: "2AC17FEC5841708A"
+				item: "prominent:infused_molten_remnant"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.0d
+			subtitle: "&81 - 2 - 3 - &c&l4&r&8 - 5"
+			tasks: [
+				{
+					id: "383F53B47A78DF4C"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "42B669ADB0E7015A"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E93A17FDFB6FC65"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3927CECE44F35C79"
+					item: {
+						Count: 1
+						id: "paladins:netherite_prior_robe_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "24D7C6E87A43679F"
+					item: {
+						Count: 1
+						id: "prominent:apophis"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6신성한 손길"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F92D56DE42A2FA5"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통&8  ·  어려움"
+				""
+				"신성 무기를 업그레이드 하면 전반적인 데미지가 오르며,"
+				"Simply Swords 무기들을 포함해 선택할 수있는 무기의 폭이 늘어납니다."
+				""
+				"2개의 책 모두 방어에 초점을 맞췄지만, 하나는 약간 더 공격에 치중되어 있습니다."
+			]
+			hide_until_deps_visible: true
+			icon: "spellbladenext:defiance_spell_book"
+			id: "059B370119A41869"
+			min_required_dependencies: 1
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "0DC4C5038A0F23FA"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - 2 - &6&l3&r&8 - 4 - 5"
+			tasks: [
+				{
+					id: "0948F01AB38DBC5A"
+					item: {
+						Count: 1
+						id: "paladins:ruby_great_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "323AB15B1CCE6F37"
+					item: {
+						Count: 1
+						id: "paladins:ruby_claymore"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "77849519557423FE"
+					item: {
+						Count: 1
+						id: "paladins:ruby_mace"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1F5AE48ED23DD5D0"
+					item: "spellbladenext:defiance_spell_book"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0E855830CCDD98EB"
+					item: "spellbladenext:vengeance_spell_book"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&e신성한 성기사"
+			x: 4.125d
+			y: 0.0d
+		}
+		{
+			dependencies: ["073F2420FA2EF9B1"]
+			dependency_requirement: "one_completed"
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통&8  ·  어려움"
+				""
+				"수도사 세트와 비슷한 옆그레이드급으로, 조금 더 방어적이면서"
+				"딜 손실이 크지 않습니다. 수도사 방어구 부위와 섞어 쓰는 걸 권장합니다."
+			]
+			hide_until_deps_visible: true
+			icon: "paladins:paladin_spell_book"
+			id: "4F92D56DE42A2FA5"
+			min_required_dependencies: 1
+			rewards: [{
+				icon: {
+					Count: 1
+					id: "ftbquests:custom_icon"
+					tag: {
+						Icon: "ironchests:item/lock"
+					}
+				}
+				id: "47563093D39D5F31"
+				title: "&e다음 단계 가이드 열기"
+				type: "custom"
+			}]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "1C99146A1626A363"
+					item: {
+						Count: 1
+						id: "paladins:netherite_great_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3053898D6DFE8CC0"
+					item: {
+						Count: 1
+						id: "paladins:crusader_armor_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "115372EFAEC1965E"
+					item: {
+						Count: 1
+						id: "paladins:crusader_armor_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "54091523B8C1FC01"
+					item: {
+						Count: 1
+						id: "paladins:crusader_armor_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4B0E0656078C84AD"
+					item: {
+						Count: 1
+						id: "paladins:crusader_armor_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "53BD83ECEAE2725C"
+					item: "paladins:paladin_spell_book"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&e성기사"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2D18A81E45594603"
+				"18899F26D6DB2F47"
+			]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  어려움"
+				""
+				"재밌는 옆그레이드 Mariums 총 세트입니다!"
+				""
+				"&6&l개틀링 기관총"
+				"거의 무한한 공격 시전을 하며 DPS도 준수하지만 이동속도가 느리며 조준이 다소 불안정함"
+				""
+				"&6&l사냥꾼의 대포"
+				"큰 한방으로 단일 대상 피해는 최상. 그러나 재사용 대기시간이 긺"
+				""
+				"&6&l사냥꾼의 블런더버스"
+				"올라운더. 탄환 3발로 각각 준수한 피해와 최고 탄속. 정확도도 준수함"
+				""
+				"&6&l사냥꾼의 권총"
+				"블런더버스의 작은 버전. 빠른 연사를 좋아하고 재장전 속도가 잛은 걸 좋아하면 추천"
+			]
+			icon: {
+				Count: 1
+				id: "soulsweapons:blunderbuss"
+				tag: {
+					Damage: 0
+				}
+			}
+			icon_scale: 1.3d
+			id: "6C01A4BB169520D8"
+			rewards: [{
+				count: 44
+				id: "6746F744F7640193"
+				item: "soulsweapons:silver_bullet"
+				type: "item"
+			}]
+			size: 0.5d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "6444EA3BD07D133D"
+					item: {
+						Count: 1
+						id: "soulsweapons:gatling_gun"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "067536C866F28003"
+					item: {
+						Count: 1
+						id: "soulsweapons:blunderbuss"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2C0E4C3F75661E25"
+					item: {
+						Count: 1
+						id: "soulsweapons:hunter_cannon"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1B60E694546E4F44"
+					item: {
+						Count: 1
+						id: "soulsweapons:hunter_pistol"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C4E66C81B58133B"
+					item: {
+						Count: 1
+						id: "ae2:matter_cannon"
+						tag: { }
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1F529BCDC1C8632D"
+					item: {
+						Count: 1
+						id: "create:potato_cannon"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "&e장전은 했지만 애매한 옆그레이드"
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["080F23071FA8CFC9"]
+			description: ["&7이것이야말로 진정한 '탱커용 방어구'입니다. 그렇다면 현존하는 최고의 방어구일까요? 탱커에게는 그렇습니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/juggernaut_helmet"
+				tag: {
+					az_id: [I;
+						957029404
+						219365727
+						-1415847529
+						1186493917
+					]
+				}
+			}
+			id: "57FF6066830B528E"
+			rewards: [
+				{
+					id: "56887A6E1F6C0781"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "0B73C21335FEC80F"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "6F97494A42BC6270"
+					item: {
+						Count: 1
+						id: "prominent:armor/juggernaut_helmet"
+						tag: {
+							az_id: [I;
+								957029404
+								219365727
+								-1415847529
+								1186493917
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "03A7CBE4229A1FFD"
+					item: {
+						Count: 1
+						id: "prominent:armor/juggernaut_chestplate"
+						tag: {
+							az_id: [I;
+								83547109
+								119032126
+								-1937693662
+								162020323
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1558E999C5B3F250"
+					item: {
+						Count: 1
+						id: "prominent:armor/juggernaut_leggings"
+						tag: {
+							az_id: [I;
+								-241215830
+								-548452601
+								-2064058855
+								1797283682
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "435B90E30A3FB3FB"
+					item: {
+						Count: 1
+						id: "prominent:armor/juggernaut_boots"
+						tag: {
+							az_id: [I;
+								11818835
+								622807525
+								-1990232226
+								-323898006
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6저거넛 세트"
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["184216BC651DD776"]
+			description: ["&7수호자와 탱커의 경우, 이 방어구는 함께하는 동료가 많을수록 성능이 향상됩니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/paladin_helmet"
+				tag: {
+					az_id: [I;
+						1941589784
+						-1027518556
+						-1371108816
+						1643907614
+					]
+				}
+			}
+			id: "7E984103553E300F"
+			rewards: [
+				{
+					id: "6715E67B510060D5"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "7BAA28B07A931D9B"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "216E71CA94B1AB14"
+					item: {
+						Count: 1
+						id: "prominent:armor/paladin_helmet"
+						tag: {
+							az_id: [I;
+								1941589784
+								-1027518556
+								-1371108816
+								1643907614
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "186EBF60B426A2E8"
+					item: {
+						Count: 1
+						id: "prominent:armor/paladin_chestplate"
+						tag: {
+							az_id: [I;
+								2092245360
+								-1627307547
+								-1852718717
+								1116493384
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2440BE9156129AD5"
+					item: {
+						Count: 1
+						id: "prominent:armor/paladin_leggings"
+						tag: {
+							az_id: [I;
+								-1853085070
+								-385266978
+								-1923711061
+								815625829
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "78B7E9E58B40C492"
+					item: {
+						Count: 1
+						id: "prominent:armor/paladin_boots"
+						tag: {
+							az_id: [I;
+								-575678940
+								1832929152
+								-1973276010
+								370567066
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6성기사 세트"
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5728EF143DC9B7DB"]
+			description: ["&7사제용 갑옷. 황금빛 로브로 장식되어 있습니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/priest_helmet"
+				tag: {
+					az_id: [I;
+						-638618890
+						622412820
+						-1780340246
+						-255483453
+					]
+				}
+			}
+			id: "40C12FFBA6C82B06"
+			rewards: [
+				{
+					id: "1DC575F6973D6DFE"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "61C3480104CAF983"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "4485ECCA4157EE25"
+					item: {
+						Count: 1
+						id: "prominent:armor/priest_helmet"
+						tag: {
+							az_id: [I;
+								-638618890
+								622412820
+								-1780340246
+								-255483453
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "27F9FFF55298EFF0"
+					item: {
+						Count: 1
+						id: "prominent:armor/priest_chestplate"
+						tag: {
+							az_id: [I;
+								693990008
+								-583709439
+								-1132587750
+								692923110
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5DC2E406B7DFEEB7"
+					item: {
+						Count: 1
+						id: "prominent:armor/priest_leggings"
+						tag: {
+							az_id: [I;
+								1776949546
+								1801012014
+								-1981529536
+								-700051776
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "227C147729A0BCE0"
+					item: {
+						Count: 1
+						id: "prominent:armor/priest_boots"
+						tag: {
+							az_id: [I;
+								-1890385606
+								-1905832738
+								-2066107266
+								-583347594
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6사제 세트"
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0DFD6849156C0709"]
+			description: ["&7모든 성운 마법사를 위한 갑옷입니다. 착용한 아티팩트에 따라 서로 다른 강화 효과가 적용되며, 다른 로브와도 훌륭하게 조합할 수 있습니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/astral_mage_helmet"
+				tag: {
+					az_id: [I;
+						59979185
+						1668762528
+						-1826236308
+						-430747682
+					]
+				}
+			}
+			id: "648ADF316C7E5D77"
+			rewards: [
+				{
+					id: "63D64409E7F7CB15"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "5A3338AAB7A2A483"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "33C4DECEBB9D0B10"
+					item: {
+						Count: 1
+						id: "prominent:armor/astral_mage_helmet"
+						tag: {
+							az_id: [I;
+								59979185
+								1668762528
+								-1826236308
+								-430747682
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "157AA730AF4A2F33"
+					item: {
+						Count: 1
+						id: "prominent:armor/astral_mage_chestplate"
+						tag: {
+							az_id: [I;
+								1170287792
+								-261078408
+								-1680727518
+								1651542330
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7927EAAF294A7DB8"
+					item: {
+						Count: 1
+						id: "prominent:armor/astral_mage_leggings"
+						tag: {
+							az_id: [I;
+								1155055343
+								1553025211
+								-1202373664
+								524968949
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3911FAB8A083D69D"
+					item: {
+						Count: 1
+						id: "prominent:armor/astral_mage_boots"
+						tag: {
+							az_id: [I;
+								377531716
+								-1369552713
+								-1719114349
+								2123224033
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6성운 마법사 세트"
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["53391B7A86496FCB"]
+			description: ["&7로그 세트는 피해를 입히는 동시에 회피하는 데 최적화되어 있습니다. 4세트 효과를 구르기 동작과 조합하면 장어처럼 날렵하게 움직일 수 있습니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/rogue_helmet"
+				tag: {
+					az_id: [I;
+						590679807
+						-436777468
+						-1598904165
+						-799415153
+					]
+				}
+			}
+			id: "61743F64B66B9168"
+			rewards: [
+				{
+					id: "05986FEB59994ED7"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "5396E9352DB7D19E"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "3241F1225EC3DA55"
+					item: {
+						Count: 1
+						id: "prominent:armor/rogue_helmet"
+						tag: {
+							az_id: [I;
+								590679807
+								-436777468
+								-1598904165
+								-799415153
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2D91F57AB52B16A8"
+					item: {
+						Count: 1
+						id: "prominent:armor/rogue_chestplate"
+						tag: {
+							az_id: [I;
+								-277048198
+								648824495
+								-1709702935
+								-1574420446
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5F41597589C8E111"
+					item: {
+						Count: 1
+						id: "prominent:armor/rogue_leggings"
+						tag: {
+							az_id: [I;
+								-1832031236
+								104941884
+								-1467435671
+								-2009836538
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5560795B1FC61A30"
+					item: {
+						Count: 1
+						id: "prominent:armor/rogue_boots"
+						tag: {
+							az_id: [I;
+								-58563580
+								-247575162
+								-1741810488
+								-936154169
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6도적 세트"
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1079F098AE98FCF6"]
+			description: ["&7궁수 세트는 적을 확실히 묶어두고 화살을 빗맞히는 일을 줄이는 데 최적입니다. 게다가 뛰어난 지원 능력까지 갖추고 있습니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/archer_helmet"
+				tag: {
+					az_id: [I;
+						1912633952
+						-1406251717
+						-1121783070
+						-202087583
+					]
+				}
+			}
+			id: "6F2FAAFB0700D498"
+			rewards: [
+				{
+					id: "5F1B4DB372D7169D"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "219153FEBB7C4F78"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "11D6C7048FBE39DA"
+					item: {
+						Count: 1
+						id: "prominent:armor/archer_helmet"
+						tag: {
+							az_id: [I;
+								1912633952
+								-1406251717
+								-1121783070
+								-202087583
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4A251CCD333D02AC"
+					item: {
+						Count: 1
+						id: "prominent:armor/archer_chestplate"
+						tag: {
+							az_id: [I;
+								1310466327
+								-1480766204
+								-1635302733
+								-525912095
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "36BC0814CD0A0CC6"
+					item: {
+						Count: 1
+						id: "prominent:armor/archer_leggings"
+						tag: {
+							az_id: [I;
+								257038207
+								2045003313
+								-2059605989
+								1615395318
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3FF6FCF0CCBBA832"
+					item: {
+						Count: 1
+						id: "prominent:armor/archer_boots"
+						tag: {
+							az_id: [I;
+								-530390888
+								-1579463365
+								-1474696213
+								-2130376242
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6궁수 세트"
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6A594976300D5DCC"]
+			description: ["&7무식한 힘은 언제나 전사의 전매특허였습니다. 이제 그 파괴력이 한층 더 강력해졌습니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/warrior_helmet"
+				tag: {
+					az_id: [I;
+						2030139493
+						-525579970
+						-2134533568
+						-1570536419
+					]
+				}
+			}
+			id: "7E40D81E226A2F83"
+			rewards: [
+				{
+					id: "1BCDC93EF056C31C"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "5B325C51E857B95D"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "1B6C1798467C4278"
+					item: {
+						Count: 1
+						id: "prominent:armor/warrior_helmet"
+						tag: {
+							az_id: [I;
+								2030139493
+								-525579970
+								-2134533568
+								-1570536419
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0806A378785ED718"
+					item: {
+						Count: 1
+						id: "prominent:armor/warrior_chestplate"
+						tag: {
+							az_id: [I;
+								-1574816739
+								-1972288059
+								-1725332964
+								-1942978697
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0CAC1B67CF9E7476"
+					item: {
+						Count: 1
+						id: "prominent:armor/warrior_leggings"
+						tag: {
+							az_id: [I;
+								-1862078427
+								2103659413
+								-1420404683
+								1475660706
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2930A21B6E599A6E"
+					item: {
+						Count: 1
+						id: "prominent:armor/warrior_boots"
+						tag: {
+							az_id: [I;
+								596429791
+								1825522884
+								-1615010317
+								-47463304
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6전사 세트"
+			x: -6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6A594976300D5DCC"]
+			description: ["&7천둥 소리가 들리나요? 이 세트는 더 많은 번개를 불러일으킵니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/valkyrie_helmet"
+				tag: {
+					az_id: [I;
+						-193634522
+						1278363934
+						-1509542567
+						-1218754889
+					]
+				}
+			}
+			id: "6F52076FEF87BD49"
+			rewards: [
+				{
+					id: "5800DDEC69C5E578"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "150794FCA33CBA91"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "11E00970C8A68E75"
+					item: {
+						Count: 1
+						id: "prominent:armor/valkyrie_helmet"
+						tag: {
+							az_id: [I;
+								-193634522
+								1278363934
+								-1509542567
+								-1218754889
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6D7CF3278E8E6A8C"
+					item: {
+						Count: 1
+						id: "prominent:armor/valkyrie_chestplate"
+						tag: {
+							az_id: [I;
+								2014416229
+								-2098377828
+								-1430775593
+								718103004
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3B163006C0CB5D8F"
+					item: {
+						Count: 1
+						id: "prominent:armor/valkyrie_leggings"
+						tag: {
+							az_id: [I;
+								-1020016228
+								1967539190
+								-1158970216
+								114184945
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5BDE19C6A29A3F7B"
+					item: {
+						Count: 1
+						id: "prominent:armor/valkyrie_boots"
+						tag: {
+							az_id: [I;
+								189063609
+								-2123019101
+								-1490712030
+								894923181
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6발키리 세트"
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1F1202929D2C5195"]
+			description: ["&7상대를 '취약' 상태로 만들 수 있는 서리 죽음의 기사는 서리 마법사 급의 공격력까지 엄청나게 증폭시킬 수 있습니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/frost_dk_helmet"
+				tag: {
+					az_id: [I;
+						-1259185551
+						-1401339063
+						-1106878828
+						-803608573
+					]
+				}
+			}
+			id: "0C8A71D1C9C61798"
+			rewards: [
+				{
+					id: "49C0A865278DA7A8"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "71EA98EC592DD112"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "4F77291B63B82566"
+					item: {
+						Count: 1
+						id: "prominent:armor/frost_dk_helmet"
+						tag: {
+							az_id: [I;
+								-1259185551
+								-1401339063
+								-1106878828
+								-803608573
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4C55F208BE5B5670"
+					item: {
+						Count: 1
+						id: "prominent:armor/frost_dk_chestplate"
+						tag: {
+							az_id: [I;
+								-1791145069
+								-298497145
+								-1434894463
+								-888911370
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7E63108190FB4DFB"
+					item: {
+						Count: 1
+						id: "prominent:armor/frost_dk_leggings"
+						tag: {
+							az_id: [I;
+								97819307
+								-1816968384
+								-1363893686
+								-1761744338
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0FB324A2EB483DE7"
+					item: {
+						Count: 1
+						id: "prominent:armor/frost_dk_boots"
+						tag: {
+							az_id: [I;
+								-2119477890
+								907037951
+								-1986510990
+								-875175278
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1F1202929D2C5195"]
+			description: [
+				"&7부정 전문화 사용자에게 있어 큰 문제 중 하나는 광역 공격(AOE) 수단이 부족하다는 점이었습니다. 이제 별다른 행동을 하지 않아도 질병을 퍼뜨릴 수 있게 되었으니,"
+				"&7이제는 좀 씻으셔야겠네요."
+			]
+			icon: {
+				Count: 1
+				id: "prominent:armor/unholy_dk_helmet"
+				tag: {
+					az_id: [I;
+						525401604
+						-587182135
+						-1967318247
+						-668522667
+					]
+				}
+			}
+			id: "0F50BB07AEBA88FD"
+			rewards: [
+				{
+					id: "36246D34683323C5"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "56F8157200EC4E63"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "7169F297283637D1"
+					item: {
+						Count: 1
+						id: "prominent:armor/unholy_dk_helmet"
+						tag: {
+							az_id: [I;
+								525401604
+								-587182135
+								-1967318247
+								-668522667
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0F4C49C5B77E39A2"
+					item: {
+						Count: 1
+						id: "prominent:armor/unholy_dk_chestplate"
+						tag: {
+							az_id: [I;
+								1341957803
+								1670663804
+								-1645014376
+								467071202
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "39E22089D00C5EA1"
+					item: {
+						Count: 1
+						id: "prominent:armor/unholy_dk_leggings"
+						tag: {
+							az_id: [I;
+								912612860
+								-792378500
+								-1440596845
+								1269444320
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "23601C5DF6BAD702"
+					item: {
+						Count: 1
+						id: "prominent:armor/unholy_dk_boots"
+						tag: {
+							az_id: [I;
+								-358869799
+								-2045359004
+								-2040771592
+								107304974
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["53391B7A86496FCB"]
+			description: ["&7포스마스터용. 물리 피해와 영혼 주문력을 결합하여 영혼을 꿰뚫는 궁극의 타격을 선사합니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/monk_helmet"
+				tag: {
+					az_id: [I;
+						12600436
+						-1976286893
+						-1652467071
+						-1325829843
+					]
+				}
+			}
+			id: "4308167F7ED4F435"
+			rewards: [
+				{
+					id: "22B607BBA57C1FC6"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "454B430C18BF1EA6"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "1CC8BF5682A194AE"
+					item: {
+						Count: 1
+						id: "prominent:armor/monk_helmet"
+						tag: {
+							az_id: [I;
+								12600436
+								-1976286893
+								-1652467071
+								-1325829843
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4B4E8515A321D1E1"
+					item: {
+						Count: 1
+						id: "prominent:armor/monk_chestplate"
+						tag: {
+							az_id: [I;
+								533791164
+								942034773
+								-2004043712
+								-316585456
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1A4DE7C99F1DD67A"
+					item: {
+						Count: 1
+						id: "prominent:armor/monk_leggings"
+						tag: {
+							az_id: [I;
+								-592373319
+								-889175475
+								-1362092487
+								2133683536
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "39C87278E28358C2"
+					item: {
+						Count: 1
+						id: "prominent:armor/monk_boots"
+						tag: {
+							az_id: [I;
+								-237310206
+								-42581487
+								-1426172013
+								-694210115
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6수도사 세트"
+			x: -6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["01F49526727B35F1"]
+			description: [
+				"&7모든 화염 마법사를 위한 갑옷입니다."
+				"&7이 갑옷은 착용한 유물에 따라 서로 다른 강화 효과를 제공합니다."
+			]
+			icon: {
+				Count: 1
+				id: "prominent:armor/fire_mage_helmet"
+				tag: {
+					az_id: [I;
+						1991913308
+						109267133
+						-1890114041
+						1626607399
+					]
+				}
+			}
+			id: "7E72C981503990D6"
+			rewards: [
+				{
+					id: "5131D3566FA4B24E"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "0FBFC1ECB0E7A3C6"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "569C3FD31857FC24"
+					item: {
+						Count: 1
+						id: "prominent:armor/fire_mage_helmet"
+						tag: {
+							az_id: [I;
+								1991913308
+								109267133
+								-1890114041
+								1626607399
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0F55173F067AA9C6"
+					item: {
+						Count: 1
+						id: "prominent:armor/fire_mage_chestplate"
+						tag: {
+							az_id: [I;
+								1456702859
+								-1077657290
+								-1565208496
+								132135206
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6A62EDFD74E071DD"
+					item: {
+						Count: 1
+						id: "prominent:armor/fire_mage_leggings"
+						tag: {
+							az_id: [I;
+								1905744313
+								-2123936104
+								-2079198141
+								-644419822
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "184B728159EF02C9"
+					item: {
+						Count: 1
+						id: "prominent:armor/fire_mage_boots"
+						tag: {
+							az_id: [I;
+								-254135894
+								-322354730
+								-1560216077
+								-1816834493
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6화염 마법사 세트"
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["01F49526727B35F1"]
+			description: [
+				"&7모든 서리 마법사를 위한 방어구입니다."
+				"&7이 방어구는 착용한 유물에 따라 서로 다른 강화 효과를 제공합니다."
+			]
+			icon: {
+				Count: 1
+				id: "prominent:armor/frost_mage_helmet"
+				tag: {
+					az_id: [I;
+						1648993325
+						673006824
+						-1962288947
+						907866858
+					]
+				}
+			}
+			id: "2345918BC8A43294"
+			rewards: [
+				{
+					id: "7AD5D26D2F719BEB"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "2D1E04214E6F316D"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "66207833B10F0164"
+					item: {
+						Count: 1
+						id: "prominent:armor/frost_mage_helmet"
+						tag: {
+							az_id: [I;
+								1648993325
+								673006824
+								-1962288947
+								907866858
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2741EFDB0B768EC1"
+					item: {
+						Count: 1
+						id: "prominent:armor/frost_mage_chestplate"
+						tag: {
+							az_id: [I;
+								-470869066
+								1132807472
+								-1213843713
+								1929350914
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "388A35D032051C25"
+					item: {
+						Count: 1
+						id: "prominent:armor/frost_mage_leggings"
+						tag: {
+							az_id: [I;
+								-551793451
+								-794147318
+								-1101969467
+								709618460
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4EA88F7D82CD77C2"
+					item: {
+						Count: 1
+						id: "prominent:armor/frost_mage_boots"
+						tag: {
+							az_id: [I;
+								1813415503
+								1523074136
+								-1406690773
+								574578800
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6서리 마법사 세트"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["01F49526727B35F1"]
+			description: [
+				"&7모든 비전 마법사를 위한 방어구입니다."
+				"&7이 방어구는 착용한 유물에 따라 서로 다른 강화 효과를 제공합니다."
+			]
+			icon: {
+				Count: 1
+				id: "prominent:armor/arcane_mage_helmet"
+				tag: {
+					az_id: [I;
+						1069673176
+						1769491742
+						-2066969426
+						-81976219
+					]
+				}
+			}
+			id: "1A6D26F67E598204"
+			rewards: [
+				{
+					id: "6D40F5BE7303E16A"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "5AB344D67214765E"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "347C46473C042A3A"
+					item: {
+						Count: 1
+						id: "prominent:armor/arcane_mage_helmet"
+						tag: {
+							az_id: [I;
+								1069673176
+								1769491742
+								-2066969426
+								-81976219
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "369625CBBFD98FFE"
+					item: {
+						Count: 1
+						id: "prominent:armor/arcane_mage_chestplate"
+						tag: {
+							az_id: [I;
+								-1712138466
+								-1468575870
+								-1137404903
+								1544871027
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4A39BDD76BC74422"
+					item: {
+						Count: 1
+						id: "prominent:armor/arcane_mage_leggings"
+						tag: {
+							az_id: [I;
+								1100936273
+								-1705882701
+								-1683969437
+								-1140411692
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "538B0554F1BD3AC3"
+					item: {
+						Count: 1
+						id: "prominent:armor/arcane_mage_boots"
+						tag: {
+							az_id: [I;
+								-1066895754
+								-1103540262
+								-1921850716
+								967321396
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6비전 마법사 세트"
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["080F23071FA8CFC9"]
+			description: ["&7크림슨 로드 세트는 모든 혈기 죽음의 기사에게 있어 궁극의 방어구입니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/blood_dk_helmet"
+				tag: {
+					az_id: [I;
+						-1751777160
+						-1798551383
+						-2046591018
+						1051805215
+					]
+				}
+			}
+			id: "7E0669FD7A2FB007"
+			rewards: [
+				{
+					id: "1B8D8208EA07A3D4"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "286213A931A4A08A"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "1DF545E1079D9CB9"
+					item: {
+						Count: 1
+						id: "prominent:armor/blood_dk_helmet"
+						tag: {
+							az_id: [I;
+								-1751777160
+								-1798551383
+								-2046591018
+								1051805215
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "627F7A3E076CDE8C"
+					item: {
+						Count: 1
+						id: "prominent:armor/blood_dk_chestplate"
+						tag: {
+							az_id: [I;
+								847242509
+								-209432847
+								-1197701735
+								-1364984608
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6F86C37622065442"
+					item: {
+						Count: 1
+						id: "prominent:armor/blood_dk_leggings"
+						tag: {
+							az_id: [I;
+								64753237
+								-1289925742
+								-1429024914
+								-2007974065
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6EA60BAECBB70A65"
+					item: {
+						Count: 1
+						id: "prominent:armor/blood_dk_boots"
+						tag: {
+							az_id: [I;
+								263254913
+								-969062398
+								-1579293526
+								140049976
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6크림슨 로드 세트"
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["080F23071FA8CFC9"]
+			description: ["&7화염 속성의 오프탱커 겸 브루저로서, 준수한 공격력을 유지하면서도 충분한 저항력을 갖추고 있습니다. 어떤 빌드를 선택할지 고민하는 분들이나 과거의 향수를 느끼고 싶은 분들에게 아주 적합합니다."]
+			icon: {
+				Count: 1
+				id: "prominent:armor/forge_guard_helmet"
+				tag: {
+					az_id: [I;
+						-406927768
+						765349079
+						-1744380753
+						1372098742
+					]
+				}
+			}
+			id: "6334E69E6C23F030"
+			rewards: [
+				{
+					id: "28FB87820C6E4F42"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "11CD6C28100C9965"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "4EDFC9B600E0BB43"
+					item: {
+						Count: 1
+						id: "prominent:armor/forge_guard_helmet"
+						tag: {
+							az_id: [I;
+								-406927768
+								765349079
+								-1744380753
+								1372098742
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1E38C1446CAE9674"
+					item: {
+						Count: 1
+						id: "prominent:armor/forge_guard_chestplate"
+						tag: {
+							az_id: [I;
+								546918648
+								-464238872
+								-1531798916
+								-1654728634
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "336E0FB4F43D4480"
+					item: {
+						Count: 1
+						id: "prominent:armor/forge_guard_leggings"
+						tag: {
+							az_id: [I;
+								-95942237
+								915230242
+								-1412439488
+								-1664700021
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3006A6E33A80246A"
+					item: {
+						Count: 1
+						id: "prominent:armor/forge_guard_boots"
+						tag: {
+							az_id: [I;
+								1321253641
+								443500095
+								-1557513676
+								-1018170418
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6포지 가드 세트"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["0A1F7985832C6DB2"]
+			description: [
+				"&l&6난이도"
+				"&8쉬움  ·  &r보통  ·  어려움"
+				""
+				"&e음유시인은 공격력, 가속, 치유 및 기타 효과를 부여하여 아군을 지원하는 클래스입니다."
+				""
+				"&c아군에게 버프를 주려면 반드시 파티를 맺어야 합니다!"
+				"&8(/openpac-parties 명령어)"
+				""
+				"&7음유시인은 특정 장비나 능력치에 얽매이지 않는 특별한 클래스입니다. 효과와 버프, 그리고 공격력을 제대로 활용하려면 주로 '신성' 능력치나 '주문력'이 필요합니다!"
+				""
+				"&l&6음유시인은 어떻게 빌드 해야 할까?"
+				"&7간단히 말해 '하이브리드' 방식입니다. 다른 빌드와 혼합하거나 원하는 대로 자유롭게 구성할 수 있습니다. 예를 들어, 궁술 장비를 갖춰 공격력을 겸비한 지원가가 될 수도 있고, 비전 마법사나 힐러로 육성할 수도 있습니다! 선택은 여러분의 몫입니다."
+			]
+			icon: {
+				Count: 1
+				id: "bards_rpg:diamond_lyre"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "172EE533B61F2259"
+			rewards: [
+				{
+					id: "7520781FC3DA5894"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					icon: {
+						Count: 1
+						id: "ftbquests:custom_icon"
+						tag: {
+							Icon: "ironchests:item/lock"
+						}
+					}
+					id: "27502BEA130EF1EA"
+					title: "&eUnlock Tier III Bard Guide"
+					type: "custom"
+				}
+			]
+			size: 0.75d
+			subtitle: "&81 - &e&l2&r&8 - 3 - 4 - 5"
+			tasks: [
+				{
+					id: "1A511BEE868E52FD"
+					item: {
+						Count: 1
+						id: "bards_rpg:aeternium_lyre"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4A1AB72BABDF18F0"
+					item: {
+						Count: 1
+						id: "bards_rpg:ruby_lute"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "128B23FFD264F2CB"
+					item: {
+						Count: 1
+						id: "bards_rpg:ruby_harp_crossbow"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "41D01E693B5867FA"
+					item: {
+						Count: 1
+						id: "bards_rpg:netherite_troubadour_garb_head"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "57ACB9C2B1FE4B6E"
+					item: {
+						Count: 1
+						id: "bards_rpg:netherite_troubadour_garb_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1862FFBF2BF3574A"
+					item: {
+						Count: 1
+						id: "bards_rpg:netherite_troubadour_garb_legs"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "37C4C32C7EC10F2A"
+					item: {
+						Count: 1
+						id: "bards_rpg:netherite_troubadour_garb_feet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6AD73ABC2A8EF7C4"
+					item: {
+						Count: 1
+						id: "bards_rpg:aeternium_rapier"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5CA95C1B2C7351B4"
+					item: {
+						Count: 1
+						id: "bards_rpg:ruby_rapier"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&e음유시인의 길"
+			x: 2.625d
+			y: 1.875d
+		}
+		{
+			dependencies: ["172EE533B61F2259"]
+			description: [
+				"&7결정을 내리지 못하는 사람들을 위해 만들어졌습니다."
+				"&7음유시인은 이것저것 다 할 줄은 알지만, 어느 하나 제대로 해내는 것은 없는 '팔방미인' 격입니다."
+			]
+			icon: {
+				Count: 1
+				id: "prominent:armor/bard_helmet"
+				tag: {
+					az_id: [I;
+						-1275800313
+						412699754
+						-1218585554
+						886679583
+					]
+				}
+			}
+			id: "410B5200BC70C5FF"
+			rewards: [
+				{
+					id: "03E7D2362693DF76"
+					item: "prominent:infused_molten_remnant"
+					type: "item"
+				}
+				{
+					id: "081D227B194BE7FA"
+					item: {
+						Count: 1
+						id: "prominent:loot_box"
+						tag: {
+							display: {
+								Name: "{\"text\":\"Healing Chest\",\"italic\":false,\"color\":\"gold\"}"
+							}
+							lottery_id: "prominent:healing_lottery"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "&81 - 2 - 3 - 4 - &d&l5"
+			tasks: [
+				{
+					id: "3EF5464E95D1A9D0"
+					item: {
+						Count: 1
+						id: "prominent:armor/bard_helmet"
+						tag: {
+							az_id: [I;
+								-1275800313
+								412699754
+								-1218585554
+								886679583
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7DBADF0A3B054630"
+					item: {
+						Count: 1
+						id: "prominent:armor/bard_chestplate"
+						tag: {
+							az_id: [I;
+								748117130
+								-916307169
+								-1565593783
+								-569168539
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2B788386B0873C63"
+					item: {
+						Count: 1
+						id: "prominent:armor/bard_leggings"
+						tag: {
+							az_id: [I;
+								2009458286
+								894651827
+								-1571928289
+								-678138321
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7F0758574C52E627"
+					item: {
+						Count: 1
+						id: "prominent:armor/bard_boots"
+						tag: {
+							az_id: [I;
+								-1424104246
+								2067352086
+								-1247638373
+								-1871297189
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "&6음유시인 세트"
+			x: 5.0d
+			y: 3.0d
+		}
+	]
+	title: "&f전투와 장비"
+}

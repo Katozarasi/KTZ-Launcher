@@ -12,14 +12,7 @@ const ktzServerPreviewDesc = document.getElementById('ktzServerPreviewDesc')
 const ktzServerPreviewVersion = document.getElementById('ktzServerPreviewVersion')
 const ktzServerPreviewAddress = document.getElementById('ktzServerPreviewAddress')
 const ktzServerSelectConfirm = document.getElementById('ktzServerSelectConfirm')
-const KTZ_SERVER_SELECT_LEGACY_IDS = new Set(['astervale'])
-
-function ktzIsServerSelectable(server){
-    const raw = server?.rawServer
-    if(raw == null) return false
-    if(raw.ktz?.serverSelectVisible != null) return raw.ktz.serverSelectVisible === true
-    return KTZ_SERVER_SELECT_LEGACY_IDS.has(raw.id)
-}
+const { isServerSelectable: ktzIsServerSelectable } = require('./assets/js/distromanager')
 
 let ktzSelectedServerId = null
 let ktzServerSelectShownThisSession = false

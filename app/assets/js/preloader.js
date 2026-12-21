@@ -4,7 +4,7 @@ const os             = require('os')
 const path           = require('path')
 
 const ConfigManager  = require('./configmanager')
-const { DistroAPI }  = require('./distromanager')
+const { DistroAPI, isServerSelectable } = require('./distromanager')
 const LangLoader     = require('./langloader')
 const { LoggerUtil } = require('helios-core')
 // eslint-disable-next-line no-unused-vars
@@ -25,14 +25,16 @@ LangLoader.setupLanguage()
  * @param {HeliosDistribution} data 
  */
 function onDistroLoad(data){
-    if(data != null){
-        
-        // Resolve the selected server if its value has yet to be set.
-        if(ConfigManager.getSelectedServer() == null || data.getServerById(ConfigManager.getSelectedServer()) == null){
-            logger.info('Determining default selected server..')
-            ConfigManager.setSelectedServer(data.getMainServer().rawServer.id)
-            ConfigManager.save()
+    // A removed selection must be resolved before the Java settings are loaded.
+    if(data != null && !isServerSelectable(data.getServerById(ConfigManager.getSelectedServer()))){
+        const fallback = data.servers.find(isServerSelectable)
+        if(!fallback){
+            logger.error('No selectable server in distribution.')
+            ipcRenderer.send('distributionIndexDone', false)
+            return
         }
+        ConfigManager.setSelectedServer(fallback.rawServer.id)
+        ConfigManager.save()
     }
     ipcRenderer.send('distributionIndexDone', data != null)
 }

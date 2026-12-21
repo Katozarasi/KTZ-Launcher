@@ -433,10 +433,7 @@ async function dlAsync(login = true) {
     })
     care.server()
     care.stage('pack')
-    if(raw.id === 'prominence2'){
-        await require('./assets/js/prominence2').prepare(ConfigManager, care.hooks)
-        care.server()
-    } else if(raw.ktz?.packManifest != null){
+    if(raw.ktz?.packManifest != null){
         await require('./assets/js/astervalepackmanager').prepare(raw.id, raw, care.hooks)
     }
     if(!login){

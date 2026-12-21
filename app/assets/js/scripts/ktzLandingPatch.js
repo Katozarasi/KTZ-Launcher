@@ -237,7 +237,6 @@ function ktzPatchManagedModCleanup(){
         }
 
         KtzProcessBuilder.prototype.ktzCleanupManagedMods = function(){
-            if(this.server.rawServer?.id === 'prominence2') return
             const keepSet = new Set()
             collectKtzManagedModPaths(this.server.modules, keepSet)
             cleanupRoot(path.join(this.commonDir, 'modstore', 'ktz'), keepSet)

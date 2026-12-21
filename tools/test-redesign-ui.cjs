@@ -8,6 +8,8 @@ const root = path.resolve(process.env.KTZ_UI_APP_ROOT || path.join(__dirname, '.
 const runRoot = path.join('C:/codex/Temp/ktz-redesign-ui', `run-${Date.now()}`)
 const out = path.resolve(process.env.KTZ_UI_OUTPUT || 'C:/codex/Builds/ktz-redesign-20260924/previews')
 const locale = process.env.KTZ_UI_LOCALE || 'ko_KR'
+const removedServer = process.env.KTZ_UI_REMOVED_SERVER
+const expectedServer = removedServer ? 'astervale' : 'tokemon'
 const profile = path.join(runRoot, 'roaming', 'KTZ Launcher')
 const gameRoot = path.join(runRoot, 'game-data')
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
@@ -28,7 +30,7 @@ app.setPath('temp', process.env.TEMP)
 app.disableHardwareAcceleration()
 fs.writeJsonSync(path.join(profile, 'config.json'), {
     settings: { game: { resWidth: 1280, resHeight: 720, fullscreen: false, autoConnect: true, launchDetached: true }, launcher: { allowPrerelease: false, dataDirectory: gameRoot, language: locale } },
-    ktz: { firstRunGuideHidden: true }, selectedServer: 'tokemon', selectedAccount: null,
+    ktz: { firstRunGuideHidden: true }, selectedServer: removedServer || 'tokemon', selectedAccount: null,
     authenticationDatabase: {}, modConfigurations: [], javaConfig: {},
     newsCache: { date: null, content: null, dismissed: false }
 })
@@ -126,7 +128,9 @@ async function test(){
     await waitFor("typeof ktzShell !== 'undefined' && getCurrentView() === VIEWS.loginOptions && getComputedStyle(document.getElementById('loadingContainer')).display === 'none'")
     check('Unauthenticated navigation is hidden', await execute("document.getElementById('ktzNavigation').hidden"))
     check('Microsoft login handler retained', await execute("typeof document.getElementById('loginOptionMicrosoft').onclick === 'function'"))
-    check('Startup preserves the saved Tokemon selection', await execute("ConfigManager.getSelectedServer() === 'tokemon'"))
+    check(removedServer ? 'Startup recovers a removed selection' : 'Startup preserves the saved Tokemon selection',
+        await execute('ConfigManager.getSelectedServer()') === expectedServer)
+    check('Saved selection matches the visible server', fs.readJsonSync(path.join(profile, 'config.json')).selectedServer === expectedServer)
     await capture('login')
     await execute(`(() => {
         const a = ConfigManager.addMicrosoftAuthAccount('00000000000000000000000000000000', 'TEST-NOT-A-TOKEN', 'KTZ_Traveler', 0, '', '', 0);
@@ -135,7 +139,7 @@ async function test(){
         switchView(getCurrentView(), VIEWS.landing, 0, 0);
     })()`)
     await waitFor("document.body.dataset.ktzAuthenticated === 'true'")
-    await checkHeroBackground('tokemon', 'Tokemon startup')
+    await checkHeroBackground(expectedServer, 'Startup')
     check('Original Play node retained once', await execute("document.querySelectorAll('#launch_button').length === 1 && document.getElementById('ktzLaunchSlot').contains(document.getElementById('launch_button'))"))
     check('Original launch guard is installed', await execute("document.getElementById('launch_button').hasAttribute('ktz-launch-guard')"))
     await execute("ktzShell.renderNews([{title: '새로운 KTZ Launcher를 만나보세요', date: '2026-09-24', content: '<p>화면 테스트용 예시 공지입니다.</p><p>홈, 라이브러리, 지원 도구를 더 편하게 이용해요.</p>', link: 'https://github.com/Katozarasi/KTZ-Launcher'}, {title: '내 설정은 그대로, 더 편리하게', date: '2026-09-24', content: '음성채팅과 외형 숨김 등 개인 설정을 유지하는 기존 업데이트 흐름을 사용해요.', link: 'https://github.com/Katozarasi/KTZ-Launcher'}])")
@@ -143,7 +147,7 @@ async function test(){
     check('Account label does not overlap the avatar', await execute("document.getElementById('user_text').getBoundingClientRect().left > document.getElementById('avatarContainer').getBoundingClientRect().right"))
     check('Home Play is within viewport', await execute("(() => {const r=document.getElementById('launch_button').getBoundingClientRect();return r.y>110 && r.bottom<innerHeight && r.width>0})()"))
     await execute('ktzShowServerSelect(VIEWS.landing)')
-    check('Server selector exposes Aster Vale, Tokemon and Prominence II', await execute("JSON.stringify(Array.from(document.querySelectorAll('.ktzServerCard')).map(el=>el.dataset.serverId)) === JSON.stringify(['astervale','tokemon','prominence2'])"))
+    check('Server selector exposes Aster Vale and Tokemon after KAO retirement', await execute("JSON.stringify(Array.from(document.querySelectorAll('.ktzServerCard')).map(el=>el.dataset.serverId)) === JSON.stringify(['astervale','tokemon'])"))
     await capture('server-selection')
     await execute("document.querySelector('[data-server-id=tokemon]').onclick()")
     await waitFor(`getComputedStyle(document.getElementById('ktzServerPreviewImage')).backgroundImage.includes(${JSON.stringify(tokemonMeta.serverSelectBackground)})`)
@@ -155,7 +159,7 @@ async function test(){
     await execute("(async () => { onDistroRefresh(await DistroAPI.getDistribution()) })()")
     check('Pre-launch distribution refresh preserves Tokemon', await execute("ConfigManager.getSelectedServer() === 'tokemon'"))
     await execute('populateServerListings()')
-    check('Settings lists all three packs and retains Tokemon selection', await execute("document.querySelector('.serverListing[servid=tokemon]').hasAttribute('selected') && JSON.stringify(Array.from(document.querySelectorAll('.serverListing')).map(el=>el.getAttribute('servid'))) === JSON.stringify(['astervale','tokemon','prominence2'])"))
+    check('Settings lists only Aster Vale and Tokemon and retains the selection', await execute("document.querySelector('.serverListing[servid=tokemon]').hasAttribute('selected') && JSON.stringify(Array.from(document.querySelectorAll('.serverListing')).map(el=>el.getAttribute('servid'))) === JSON.stringify(['astervale','tokemon'])"))
     await checkHeroBackground('tokemon', 'Tokemon after distribution refresh')
     await capture('tokemon-home')
     win.setSize(980, 640)

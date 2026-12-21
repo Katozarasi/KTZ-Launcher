@@ -11,8 +11,15 @@ const api = new ConfiguredDistributionAPI(
         instanceDir: ConfigManager.getInstanceDirectory()
     }),
     exports.REMOTE_DISTRO_URL,
-    false,
-    require('./prominence2').profile
+    false
 )
 
 exports.DistroAPI = api
+
+// Use the same visibility rules at startup and in both server pickers.
+exports.isServerSelectable = function(server){
+    const raw = server?.rawServer
+    if(raw == null) return false
+    if(raw.ktz?.serverSelectVisible != null) return raw.ktz.serverSelectVisible === true
+    return raw.id === 'astervale'
+}

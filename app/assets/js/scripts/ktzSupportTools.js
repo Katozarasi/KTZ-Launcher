@@ -134,11 +134,8 @@ async function ktzRepairSelectedServer(){
         path.join(instanceDir, 'liteloaderModList.json')
     ]
 
-    // Prominence keeps its Fabric mods inside its own instance.
-    if(selectedServer !== 'prominence2'){
-        fs.removeSync(ktzModstoreDir)
-        fs.removeSync(ktzFabricDir)
-    }
+    fs.removeSync(ktzModstoreDir)
+    fs.removeSync(ktzFabricDir)
     for(const file of generatedLists){
         fs.removeSync(file)
     }

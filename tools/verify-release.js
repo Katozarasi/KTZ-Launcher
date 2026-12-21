@@ -47,18 +47,6 @@ async function main(){
     assert.ok(fallback.modFiles.length > 0)
     assert.deepEqual(fallback.modFiles, inventory.files.filter(file => file.path.startsWith('mods/')))
     assert.equal(JSON.parse(asar.extractFile(archive, 'package.json')).version, version)
-    const packRoot = 'app/assets/prominence2/'
-    const pack = JSON.parse(asar.extractFile(archive, path.normalize(packRoot + 'manifest.json')))
-    assert.deepEqual(pack, require('../app/assets/prominence2/manifest.json'))
-    for(const required of ['app/assets/js/prominence2.js', 'app/assets/js/prominence-loader.json',
-        'node_modules/node-stream-zip/package.json', packRoot + 'NOTICES.txt']){
-        assert.ok(files.includes('/' + required), 'Missing Prominence II support: ' + required)
-    }
-    for(const entry of pack.files.filter(item => item.source === 'bundle')){
-        const data = asar.extractFile(archive, path.normalize(packRoot + 'defaults/' + entry.path))
-        assert.equal(data.length, entry.size, entry.path)
-        assert.equal(crypto.createHash('sha256').update(data).digest('hex'), entry.hash, entry.path)
-    }
     const update = yaml.load(fs.readFileSync(path.join(directory, 'win-unpacked/resources/app-update.yml'), 'utf8'))
     assert.equal(update.provider, 'github')
     assert.equal(update.owner, 'Katozarasi')

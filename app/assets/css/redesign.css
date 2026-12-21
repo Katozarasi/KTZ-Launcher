@@ -71,7 +71,7 @@ body.ktz-redesign { background: var(--ktz-bg) !important; color: var(--ktz-text)
 .ktzStatusPill { display: inline-flex; border: 1px solid #ffffff22; border-radius: 24px; background: #101522ad; padding: 8px 13px; width: max-content; color: #ccd3e7; font-size: 12px; }
 .ktzStatusPill::before { content: ''; align-self: center; height: 6px; width: 6px; background: #9ca7ba; border-radius: 50%; margin-right: 9px; }
 .ktzStatusPill[data-online="true"]::before { background: #86dab3; box-shadow: 0 0 9px #86dab366; }
-.ktz-redesign #server_status_wrapper { display: flex; gap: 10px; align-items: center; width: max-content; white-space: nowrap; }
+.ktz-redesign #server_status_wrapper { display: flex; gap: 10px; align-items: center; }
 .ktz-redesign #landingPlayerLabel, .ktz-redesign #player_count { font-size: 12px; margin: 0; color: inherit; font-family: inherit; }
 #ktzLaunchSlot { min-height: 52px; }
 .ktz-redesign #launch_content { display: inline-flex; align-items: center; gap: 13px; margin: 0; width: 100%; height: auto; }

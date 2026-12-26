@@ -9,7 +9,10 @@ async function prepareFiles(config, distro, raw, ui) {
     const roots = [common, path.join(config.getInstanceDirectory(), raw.id)].map(dir => path.resolve(dir) + path.sep)
     const mojang = new MojangIndexProcessor(common, raw.minecraftVersion)
     const distribution = new DistributionIndexProcessor(common, distro, raw.id)
-    const processors = [mojang, distribution]
+    // The official Forge installer generates the patched client locally.
+    // This profile has no Helios-hosted loader or distribution modules.
+    const forge = raw.id === 'sunlitvalley'
+    const processors = forge ? [mojang] : [mojang, distribution]
     for(const processor of processors) await processor.init()
     const count = processors.reduce((sum, p) => sum + p.totalStages(), 0)
     let done = 0
@@ -29,7 +32,7 @@ async function prepareFiles(config, distro, raw, ui) {
         for(const processor of processors) await processor.postDownload()
     }
     return {
-        modLoaderData: await distribution.loadModLoaderVersionJson(),
+        modLoaderData: forge ? await require('./sunlitforge').prepareInstaller(common, ui.hooks) : await distribution.loadModLoaderVersionJson(),
         versionData: mojang.versionJson || await mojang.getVersionJson()
     }
 }

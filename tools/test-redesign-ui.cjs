@@ -96,8 +96,7 @@ async function waitFor(code, timeout = 20000){
     const state = await execute("({shell:typeof window.ktzShell, view: typeof getCurrentView==='function' ? getCurrentView():null, loading: getComputedStyle(document.getElementById('loadingContainer')).display})").catch(err => err.message)
     throw new Error(`Timed out: ${code}; error=${lastError}; state=${JSON.stringify(state)}`)
 }
-async function checkHeroBackground(serverId, label){
-    const expected = distro.servers.find(server => server.id === serverId).ktz.landingBackground
+async function checkHeroBackground(serverId, label, expected = distro.servers.find(server => server.id === serverId).ktz.landingBackground){
     const selected = `ConfigManager.getSelectedServer() === ${JSON.stringify(serverId)}`
     const visibleBackground = `getComputedStyle(document.getElementById('ktzDashboard'), '::before').backgroundImage.includes(${JSON.stringify(expected)})`
     await waitFor(`${selected} && ${visibleBackground}`)
@@ -147,8 +146,34 @@ async function test(){
     check('Account label does not overlap the avatar', await execute("document.getElementById('user_text').getBoundingClientRect().left > document.getElementById('avatarContainer').getBoundingClientRect().right"))
     check('Home Play is within viewport', await execute("(() => {const r=document.getElementById('launch_button').getBoundingClientRect();return r.y>110 && r.bottom<innerHeight && r.width>0})()"))
     await execute('ktzShowServerSelect(VIEWS.landing)')
-    check('Server selector exposes Aster Vale and Tokemon after KAO retirement', await execute("JSON.stringify(Array.from(document.querySelectorAll('.ktzServerCard')).map(el=>el.dataset.serverId)) === JSON.stringify(['astervale','tokemon'])"))
+    check('Server selector exposes Aster Vale, Tokemon and Sunlit Valley', await execute("JSON.stringify(Array.from(document.querySelectorAll('.ktzServerCard')).map(el=>el.dataset.serverId)) === JSON.stringify(['astervale','tokemon','sunlitvalley'])"))
     await capture('server-selection')
+    const sunlit = await execute("require('./assets/js/sunlitvalley').profile.ktz")
+    check('Sunlit Valley art ships with the app', [sunlit.thumbnail, sunlit.serverSelectBackground, sunlit.landingBackground].every(url => url.startsWith('file:')))
+    await execute("document.querySelector('[data-server-id=sunlitvalley]').onclick()")
+    check('Sunlit Valley card selects Minecraft 1.20.1', await execute("ktzSelectedServerId === 'sunlitvalley' && document.getElementById('ktzServerPreviewVersion').textContent === '1.20.1'"))
+    check('Sunlit Valley selector shows the localized name', await execute("document.getElementById('ktzServerPreviewName').textContent") === sunlit.i18n[locale].name)
+    await waitFor(`getComputedStyle(document.getElementById('ktzServerPreviewImage')).backgroundImage.includes(${JSON.stringify(sunlit.serverSelectBackground)})`)
+    check('Sunlit Valley thumbnail is visible and decodes', await execute(`(async () => {
+        const image = new Image()
+        image.src = ${JSON.stringify(sunlit.thumbnail)}
+        await image.decode()
+        return getComputedStyle(document.querySelector('.ktzServerCard[selected] .ktzServerCardImage')).backgroundImage.includes(image.src)
+    })()`))
+    await capture('server-selection-sunlitvalley')
+    await execute("document.getElementById('ktzServerSelectConfirm').onclick()")
+    check('Sunlit Valley selection is saved and returns to home', await execute("ConfigManager.getSelectedServer() === 'sunlitvalley' && getCurrentView() === VIEWS.landing"))
+    await execute("(async () => { onDistroRefresh(await DistroAPI.refreshDistributionOrFallback()) })()")
+    await checkHeroBackground('sunlitvalley', 'Sunlit Valley after distribution refresh', sunlit.landingBackground)
+    check('Sunlit Valley survives a refresh without being written to the shared server list',
+        fs.readJsonSync(path.join(profile, 'config.json')).selectedServer === 'sunlitvalley' &&
+        !fs.readJsonSync(path.join(profile, 'distribution_dev.json')).servers.some(server => server.id === 'sunlitvalley'))
+    check('Standalone pack shows the loader version and hides direct join', await execute("document.getElementById('player_count').textContent === 'Forge 47.4.0' && document.getElementById('ktzAutoConnect').closest('label').hidden"))
+    await execute('populateServerListings()')
+    check('Settings retain the Sunlit Valley selection', await execute("document.querySelector('.serverListing[selected]').getAttribute('servid') === 'sunlitvalley'"))
+    await capture('sunlitvalley-home')
+    await execute('ktzShowServerSelect(VIEWS.landing)')
+    check('Reopening the selector retains Sunlit Valley', await execute("document.querySelector('.ktzServerCard[selected]').dataset.serverId === 'sunlitvalley'"))
     await execute("document.querySelector('[data-server-id=tokemon]').onclick()")
     await waitFor(`getComputedStyle(document.getElementById('ktzServerPreviewImage')).backgroundImage.includes(${JSON.stringify(tokemonMeta.serverSelectBackground)})`)
     check('Tokemon card updates the preview', await execute("ktzSelectedServerId === 'tokemon' && document.getElementById('ktzServerPreviewVersion').textContent === '1.21.1' && ['토켓몬','Tokemon','トケモン'].includes(document.getElementById('ktzServerPreviewName').textContent)"))
@@ -159,7 +184,8 @@ async function test(){
     await execute("(async () => { onDistroRefresh(await DistroAPI.getDistribution()) })()")
     check('Pre-launch distribution refresh preserves Tokemon', await execute("ConfigManager.getSelectedServer() === 'tokemon'"))
     await execute('populateServerListings()')
-    check('Settings lists only Aster Vale and Tokemon and retains the selection', await execute("document.querySelector('.serverListing[servid=tokemon]').hasAttribute('selected') && JSON.stringify(Array.from(document.querySelectorAll('.serverListing')).map(el=>el.getAttribute('servid'))) === JSON.stringify(['astervale','tokemon'])"))
+    check('Settings list all three packs and retain the Tokemon selection', await execute("document.querySelector('.serverListing[servid=tokemon]').hasAttribute('selected') && JSON.stringify(Array.from(document.querySelectorAll('.serverListing')).map(el=>el.getAttribute('servid'))) === JSON.stringify(['astervale','tokemon','sunlitvalley'])"))
+    check('Changing back to a server restores direct join', await execute("!document.getElementById('ktzAutoConnect').closest('label').hidden && ConfigManager.getAutoConnect()"))
     await checkHeroBackground('tokemon', 'Tokemon after distribution refresh')
     await capture('tokemon-home')
     win.setSize(980, 640)

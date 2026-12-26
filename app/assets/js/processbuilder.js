@@ -839,6 +839,9 @@ class ProcessBuilder {
      * @returns {{[id: string]: string}} An object containing the paths of each library this server requires.
      */
     _resolveServerLibraries(mods){
+        if(this.server.rawServer.id === 'sunlitvalley'){
+            return this.modManifest.ktzForgeLibraries
+        }
         const mdls = this.server.modules
         let libs = {}
 

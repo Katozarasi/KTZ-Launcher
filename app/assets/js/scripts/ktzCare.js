@@ -7,7 +7,7 @@
     const index = {ko_KR: 0, en_US: 1, ja_JP: 2}[locale] || 0
     const labels = {
         session: '인증|Sign in|認証', java: 'Java', files: '파일 검사|Files|ファイル', pack: '모드팩|Pack|パック',
-        loader: 'NeoForge', launch: '실행|Launch|起動', cancel: '취소|Cancel|中止',
+        loader: '모드 로더|Mod loader|モッドローダー', launch: '실행|Launch|起動', cancel: '취소|Cancel|中止',
         preload: '사전 업데이트|Pre-update|事前更新', preparing: '다운로드 준비 중|Preparing download|ダウンロード準備中',
         ready: '모드팩 준비 완료! 게임은 실행하지 않았어요.|Pack ready. Minecraft was not started.|パックを更新しました。ゲームは起動していません。',
         interrupted: '다운로드를 멈췄어요. 다음 시도에서 이어받아요.|Paused. Retry to resume.|中止しました。次回は続きからダウンロードします。',
@@ -29,7 +29,7 @@
         appRetry: '런처 업데이트 실패 · 재시도|Update failed · Retry|更新失敗・再試行',
         app: '런처 업데이트|Launcher update|ランチャー更新',
         'KTZ-1001': '메모리 부족;다른 앱을 닫고 설정에서 Java 메모리 할당량을 확인해 주세요.|Low memory;Close other apps and review the Java memory limit.|メモリ不足;他のアプリを閉じ、Javaのメモリ設定を確認してください。',
-        'KTZ-1002': 'Java 또는 NeoForge 준비 실패;설정에서 서버에 맞는 Java를 확인하고 다시 시도해 주세요.|Java or NeoForge failed;Check the Java version in Settings and retry.|Java・NeoForgeの準備失敗;設定でJavaのバージョンを確認してください。',
+        'KTZ-1002': 'Java 또는 모드 로더 준비 실패;설정에서 서버에 맞는 Java를 확인하고 다시 시도해 주세요.|Java or mod loader failed;Check the Java version in Settings and retry.|Java・モッドローダーの準備失敗;設定でJavaのバージョンを確認してください。',
         'KTZ-1003': '로그인 세션 확인 필요;네트워크를 확인하고 다시 시도하세요. 반복되면 Microsoft로 다시 로그인해 주세요.|Session needs attention;Check your connection, retry or sign in again with Microsoft.|認証エラー;通信を確認し、再試行または再ログインしてください。',
         'KTZ-1004': '모드 호환 문제 가능성;개인 추가 모드를 확인하고 라이브러리에서 팩 검사 / 복구를 진행해 주세요.|Possible mod conflict;Check custom mods and repair the pack in Library.|Mod競合の可能性;追加Modを確認し、ライブラリから修復してください。',
         'KTZ-1005': '저장 공간 부족;게임이 설치된 드라이브에 여유 공간을 확보한 뒤 다시 시도하세요.|Disk full;Free space on the game drive and retry.|容量不足;空き容量を確保してください。',

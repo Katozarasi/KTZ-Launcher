@@ -94,6 +94,9 @@ function ktzAsterValePackVersion(){
 
 function ktzGetSupportInfo(){
     const pkg = require('../package.json')
+    const selected = ConfigManager.getSelectedServer()
+    const packVersion = selected === 'sunlitvalley' ? require('./assets/js/sunlitvalley').profile.version
+        : selected === 'astervale' ? ktzAsterValePackVersion() : null
     return [
         'KTZ Launcher Support Info',
         `Time: ${new Date().toISOString()}`,
@@ -102,8 +105,8 @@ function ktzGetSupportInfo(){
         `Chrome: ${process.versions.chrome}`,
         `Node: ${process.versions.node}`,
         `Platform: ${process.platform} ${process.arch}`,
-        'Server: ' + (['astervale', 'tokemon'].includes(ConfigManager.getSelectedServer()) ? ConfigManager.getSelectedServer() : '-'),
-        'Pack: ' + (/^[\d.]+$/.test(ktzAsterValePackVersion()) ? ktzAsterValePackVersion() : '-'),
+        'Server: ' + (['astervale', 'tokemon', 'sunlitvalley'].includes(selected) ? selected : '-'),
+        'Pack: ' + (/^[\d.]+$/.test(packVersion) ? packVersion : '-'),
         'Diagnosis: ' + (window.ktzCare?.code() || '-')
     ].join('\n')
 }
@@ -134,8 +137,11 @@ async function ktzRepairSelectedServer(){
         path.join(instanceDir, 'liteloaderModList.json')
     ]
 
-    fs.removeSync(ktzModstoreDir)
-    fs.removeSync(ktzFabricDir)
+    // Sunlit Valley keeps its Forge mods in its own instance.
+    if(selectedServer !== 'sunlitvalley'){
+        fs.removeSync(ktzModstoreDir)
+        fs.removeSync(ktzFabricDir)
+    }
     for(const file of generatedLists){
         fs.removeSync(file)
     }

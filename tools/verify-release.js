@@ -41,6 +41,21 @@ async function main(){
         assert.deepEqual(asar.extractFile(archive, path.normalize(relative)), fs.readFileSync(path.join(__dirname, '..', relative)))
     }
     const fallback = JSON.parse(asar.extractFile(archive, path.normalize('app/assets/js/astervale-fallback.json')))
+    const sunlit = require('../app/assets/sunlitvalley/manifest.json')
+    const {profile} = require('../app/assets/js/sunlitvalley')
+    assert.equal(sunlit.version, profile.version)
+    assert.equal(sunlit.minecraftVersion, profile.minecraftVersion)
+    assert.equal(sunlit.loader, profile.ktz.loader + '-' + profile.ktz.loaderVersion)
+    assert.equal(sunlit.files.length, 364)
+    for(const name of ['js/sunlitvalley.js', 'js/sunlitpack.js', 'js/sunlitforge.js', 'sunlitvalley/manifest.json',
+        'sunlitvalley/korean.zip', 'images/servers/sunlitvalley_thumb.png', 'images/servers/sunlitvalley_bg.png']){
+        const relative = 'app/assets/' + name
+        const packaged = asar.extractFile(archive, path.normalize(relative))
+        assert.deepEqual(packaged, fs.readFileSync(path.join(__dirname, '..', relative)))
+        if(name === 'sunlitvalley/korean.zip'){
+            assert.equal(crypto.createHash('sha256').update(packaged).digest('hex'), sunlit.locale.hash)
+        }
+    }
     const inventory = require('../docs/packs/astervale-files.json')
     assert.deepEqual(fallback, require('../docs/packs/astervale.json'))
     assert.equal(inventory.version, fallback.version)

@@ -160,6 +160,8 @@ function updateSelectedServer(serv){
     }
     ConfigManager.setSelectedServer(serv != null ? serv.rawServer.id : null)
     ConfigManager.save()
+    const autoConnect = document.getElementById('ktzAutoConnect')?.closest('label')
+    if(autoConnect) autoConnect.hidden = !serv?.rawServer.autoconnect
     server_selection_button.textContent = '• ' + (serv != null ? serv.rawServer.name : Lang.queryJS('landing.noSelection'))
     if(getCurrentView() === VIEWS.settings){
         animateSettingsTabRefresh()
@@ -242,30 +244,38 @@ const refreshMojangStatuses = async function(){
 const refreshServerStatus = async (fade = false) => {
     loggerLanding.info('Refreshing Server Status')
     const serv = (await DistroAPI.getDistribution()).getServerById(ConfigManager.getSelectedServer())
+    if(!serv) return
 
     let pLabel = Lang.queryJS('landing.serverStatus.server')
     let pVal = Lang.queryJS('landing.serverStatus.offline')
 
-    try {
-
-        const servStat = await getServerStatus(47, serv.hostname, serv.port)
-        console.log(servStat)
-        pLabel = Lang.queryJS('landing.serverStatus.players')
-        pVal = servStat.players.online + '/' + servStat.players.max
-
-    } catch (err) {
-        loggerLanding.warn('Unable to refresh server status, assuming offline.')
-        loggerLanding.debug(err)
+    if(!serv.hostname){
+        pLabel = 'v' + serv.rawServer.version
+        pVal = serv.rawServer.ktz.loaderName + ' ' + serv.rawServer.ktz.loaderVersion
+    } else {
+        try {
+            const servStat = await getServerStatus(47, serv.hostname, serv.port)
+            pLabel = Lang.queryJS('landing.serverStatus.players')
+            pVal = servStat.players.online + '/' + servStat.players.max
+        } catch (err) {
+            loggerLanding.warn('Unable to refresh server status, assuming offline.')
+            loggerLanding.debug(err)
+        }
+    }
+    // A ping for the previous selection can complete after changing packs.
+    if(serv.rawServer.id !== ConfigManager.getSelectedServer()) return
+    const status = $('#server_status_wrapper').stop(true, true)
+    const render = () => {
+        document.getElementById('landingPlayerLabel').textContent = pLabel
+        document.getElementById('player_count').textContent = pVal
     }
     if(fade){
-        $('#server_status_wrapper').fadeOut(250, () => {
-            document.getElementById('landingPlayerLabel').innerHTML = pLabel
-            document.getElementById('player_count').innerHTML = pVal
-            $('#server_status_wrapper').fadeIn(500)
+        status.fadeOut(250, () => {
+            render()
+            status.fadeIn(500)
         })
     } else {
-        document.getElementById('landingPlayerLabel').innerHTML = pLabel
-        document.getElementById('player_count').innerHTML = pVal
+        render()
     }
     
 }
@@ -423,24 +433,31 @@ async function dlAsync(login = true) {
     const serv = distro.getServerById(care.server())
     if(!serv) throw new Error('No compatible distribution')
     const raw = serv.rawServer
-    care.loader(raw.ktz?.loader === 'neoforge')
+    care.loader(raw.ktz?.loader === 'neoforge' || raw.id === 'sunlitvalley')
     care.snapshot()
     setLaunchDetails(Lang.queryJS('landing.dlAsync.validatingFileIntegrity'))
-    const {versionData, modLoaderData} = await prepareFiles(ConfigManager, distro, raw, {
+    let {versionData, modLoaderData} = await prepareFiles(ConfigManager, distro, raw, {
         checked: (n, total) => setLaunchPercentage(Math.floor(n * 100 / total)),
         downloading: () => setLaunchDetails(Lang.queryJS('landing.dlAsync.downloadingFiles')),
         hooks: care.hooks
     })
     care.server()
     care.stage('pack')
-    if(raw.ktz?.packManifest != null){
+    if(raw.id === 'sunlitvalley'){
+        await require('./assets/js/sunlitpack').prepare(ConfigManager, care.hooks)
+        care.server()
+    } else if(raw.ktz?.packManifest != null){
         await require('./assets/js/astervalepackmanager').prepare(raw.id, raw, care.hooks)
     }
     if(!login){
         care.complete()
         return
     }
-    if(raw.ktz?.loader === 'neoforge' || String(modLoaderData?.id || '').startsWith('neoforge-')){
+    if(raw.id === 'sunlitvalley'){
+        care.stage('loader')
+        modLoaderData = await require('./assets/js/sunlitforge').ensureRuntime(ConfigManager, modLoaderData)
+        care.server()
+    } else if(raw.ktz?.loader === 'neoforge' || String(modLoaderData?.id || '').startsWith('neoforge-')){
         care.stage('loader')
         const Builder = require('./assets/js/neoforgeprocessbuilder')
         const installer = new Builder(serv, versionData, modLoaderData, null, remote.app.getVersion())

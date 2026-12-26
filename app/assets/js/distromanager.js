@@ -11,7 +11,8 @@ const api = new ConfiguredDistributionAPI(
         instanceDir: ConfigManager.getInstanceDirectory()
     }),
     exports.REMOTE_DISTRO_URL,
-    false
+    false,
+    require('./sunlitvalley').profile
 )
 
 exports.DistroAPI = api

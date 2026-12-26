@@ -3,6 +3,8 @@ const path = require('node:path')
 const { createHash, randomUUID } = require('node:crypto')
 const AdmZip = require('adm-zip')
 const { download, digest } = require('./transfer')
+const { filename, renderFix } = require('./sunlitrenderfix')
+const { recoverOptions } = require('./sunlitsavedoptions')
 const pack = require('../sunlitvalley/manifest.json')
 
 const id = 'sunlitvalley'
@@ -124,7 +126,8 @@ async function prepare(config, hooks = {}) {
 
     const base = verify(await fs.readFile(cached(pack.base)), pack.base)
     const korean = verify(await fs.readFile(path.join(__dirname, '../sunlitvalley/korean.zip')), pack.locale)
-    for(const [key, member] of overrides(base, korean)) {
+    const members = overrides(base, korean)
+    for(const [key, member] of members) {
         // Complementary Reimagined is listed both in the manifest and the overrides.
         if(seen.has(key)) {
             verify(member.getData(), seen.get(key))
@@ -142,6 +145,9 @@ async function prepare(config, hooks = {}) {
         pending.push({target, member})
     }
 
+    const patch = renderFix(pack.files)
+    const patchFile = path.join(root, 'mods', filename)
+    const installPatch = !await matches(patchFile, {size: patch.length, hash: sha256(patch)})
     const total = pending.reduce((n, item) => n + (item.entry?.size ?? item.member.header.size), 0)
     let transferred = 0, last = 0
     const controller = new AbortController()
@@ -158,8 +164,10 @@ async function prepare(config, hooks = {}) {
             }
         }
         controller.signal.throwIfAborted()
+        if(installPatch) await write(patchFile, patch)
+        await recoverOptions(root, members.get('configureddefaults/options.txt').getData())
         if(!current) await write(state, stateData)
-        return pending.length
+        return pending.length + Number(installPatch)
     } finally {
         hooks.cancel?.(null)
     }

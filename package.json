@@ -1,6 +1,6 @@
 {
   "name": "ktzlauncher",
-  "version": "3.5.5",
+  "version": "3.5.6",
   "productName": "KTZ Launcher",
   "description": "KTZ Minecraft Server Launcher",
   "author": "Daniel Scalzi (https://github.com/dscalzi/), peunsu (https://github.com/peunsu), Katozarasi",
@@ -26,7 +26,8 @@
     "test:launch-guard": "node tools/test-launch-guard.js",
     "test:launcher-runtime": "node tools/test-launcher-runtime.js",
     "test:skins": "node tools/test-skin-manager.js",
-    "verify:release": "node tools/verify-release.js dist",
+    "test:sunlit": "node tools/test-sunlit-options.js && node tools/test-sunlit-render.js",
+    "verify:release": "npm run test:sunlit && node tools/verify-release.js dist",
     "pack:astervale": "node tools/build-astervale-pack.js",
     "generate:mods": "node tools/generate-server-mods.js",
     "generate:astervale": "node tools/apply-server-config.js astervale",

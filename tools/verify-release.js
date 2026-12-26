@@ -48,6 +48,7 @@ async function main(){
     assert.equal(sunlit.loader, profile.ktz.loader + '-' + profile.ktz.loaderVersion)
     assert.equal(sunlit.files.length, 364)
     for(const name of ['js/sunlitvalley.js', 'js/sunlitpack.js', 'js/sunlitforge.js', 'sunlitvalley/manifest.json',
+        'js/sunlitrenderfix.js', 'js/sunlitsavedoptions.js', 'sunlitvalley/render-fix.js',
         'sunlitvalley/korean.zip', 'images/servers/sunlitvalley_bg.png']){
         const relative = 'app/assets/' + name
         const packaged = asar.extractFile(archive, path.normalize(relative))

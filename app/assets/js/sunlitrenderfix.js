@@ -10,7 +10,7 @@ license="MIT"
 
 [[mods]]
 modId="ktz_sunlit_render_fix"
-version="1.0.0"
+version="1.0.1"
 displayName="KTZ Sunlit Render Fix"
 displayTest="IGNORE_ALL_VERSION"
 description="Prevents concurrent modification during Platform client model loading."
@@ -31,6 +31,7 @@ function renderFix(files) {
     const archive = new AdmZip()
     const script = fs.readFileSync(path.join(__dirname, '../sunlitvalley/render-fix.js'), 'utf8')
     for(const [name, contents] of [
+        ['pack.mcmeta', JSON.stringify({pack: {pack_format: 15, description: 'KTZ Sunlit Render Fix'}})],
         ['META-INF/mods.toml', metadata],
         ['META-INF/coremods.json', JSON.stringify({ktz_sunlit_render_fix: 'coremods/render-fix.js'})],
         ['coremods/render-fix.js', script.replace(/\r\n/g, '\n')]

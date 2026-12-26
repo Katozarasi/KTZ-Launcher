@@ -8,6 +8,10 @@ assert.throws(() => renderFix([]), /Platform version/)
 const data = renderFix(files)
 assert.deepEqual(data, renderFix(files))
 const zip = new AdmZip(data)
+// Forge 1.20.1 scans every mod as a resource pack, including lowcodefml patches.
+const {pack} = JSON.parse(zip.readAsText('pack.mcmeta'))
+assert.equal(pack.pack_format, 15)
+assert.ok(pack.description.trim())
 const entry = JSON.parse(zip.readAsText('META-INF/coremods.json')).ktz_sunlit_render_fix
 const script = zip.readAsText(entry)
 const op = {NEW: 187, DUP: 89, INVOKESPECIAL: 183, PUTSTATIC: 179}

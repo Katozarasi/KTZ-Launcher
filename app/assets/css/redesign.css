@@ -220,7 +220,7 @@ body.ktz-redesign { background: var(--ktz-bg) !important; color: var(--ktz-text)
 .ktz-redesign #ktzServerPreview { border: 1px solid var(--ktz-border); background: var(--ktz-hero-image) center / cover; }
 .ktz-redesign .ktzServerCard { background: #ffffff05; border: 1px solid var(--ktz-border); }
 .ktzServerCard[data-server-id="sunlitvalley"] .ktzServerCardImage { background-position: right center; }
-.serverListingImg[src$="sunlitvalley_bg.png"] { object-fit: cover; object-position: right center; }
+.serverListingImg[src$="sunlitvalley_bg.png"], .ktzPackIcon[src$="sunlitvalley_bg.png"] { object-fit: cover; object-position: right center; }
 /* Keep both faces above the news panel and the caption clear of the illustration. */
 #ktzDashboard[data-home-server="sunlitvalley"] .ktzNewsPanel { flex: 0 1 31%; min-height: 166px; margin-top: auto; }
 #ktzDashboard[data-home-server="sunlitvalley"]::after { background: linear-gradient(0deg, #080c18fa 0%, #080c18a6 33%, #080c1810 65%), radial-gradient(ellipse 46% 47% at 6% 81%, #080c18e6, transparent); }

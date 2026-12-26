@@ -178,6 +178,9 @@
             byId('ktzDashboard').dataset.homeServer = raw.id
             byId('ktzHeroName').textContent = name || raw.name
             byId('ktzLibraryName').textContent = name || raw.name
+            const icon = byId('ktzLibraryIcon')
+            const thumbnail = raw.ktz?.thumbnail || raw.icon || 'assets/images/servers/default_thumb.svg'
+            if(icon.getAttribute('src') !== thumbnail) icon.src = thumbnail
             byId('ktzHeroVersion').textContent = `Minecraft ${raw.minecraftVersion}`
             byId('ktzLibraryGameVersion').textContent = `Minecraft ${raw.minecraftVersion}`
             // Java defaults are resolved asynchronously by the existing startup flow.

@@ -175,6 +175,7 @@
             if(!server || requestId !== refreshId) return
             const raw = server.rawServer
             const name = typeof ktzLocalizedServerName === 'function' ? ktzLocalizedServerName(raw) : raw.name
+            byId('ktzDashboard').dataset.homeServer = raw.id
             byId('ktzHeroName').textContent = name || raw.name
             byId('ktzLibraryName').textContent = name || raw.name
             byId('ktzHeroVersion').textContent = `Minecraft ${raw.minecraftVersion}`

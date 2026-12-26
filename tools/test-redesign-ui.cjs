@@ -56,7 +56,7 @@ for(const server of distro.servers){
         server.ktz.news = null
         server.ktz.rss = null
         // Only this disposable distribution uses bundled images; external requests stay blocked.
-        for(const field of ['landingBackground', 'serverSelectBackground']){
+        for(const field of ['landingBackground', 'serverSelectBackground', 'thumbnail']){
             server.ktz[field] = bundledServerImage(server.ktz[field])
         }
     }
@@ -149,6 +149,8 @@ async function test(){
     check('Server selector exposes Aster Vale, Tokemon and Sunlit Valley', await execute("JSON.stringify(Array.from(document.querySelectorAll('.ktzServerCard')).map(el=>el.dataset.serverId)) === JSON.stringify(['astervale','tokemon','sunlitvalley'])"))
     await capture('server-selection')
     const sunlit = await execute("require('./assets/js/sunlitvalley').profile.ktz")
+    check('Sunlit Valley uses the same illustration across the launcher', sunlit.thumbnail === sunlit.serverSelectBackground && sunlit.thumbnail === sunlit.landingBackground)
+    check('Sunlit Valley uses the selected Korean server name', sunlit.i18n.ko_KR.name === '선릿벨리 서버')
     check('Sunlit Valley art ships with the app', [sunlit.thumbnail, sunlit.serverSelectBackground, sunlit.landingBackground].every(url => url.startsWith('file:')))
     await execute("document.querySelector('[data-server-id=sunlitvalley]').onclick()")
     check('Sunlit Valley card selects Minecraft 1.20.1', await execute("ktzSelectedServerId === 'sunlitvalley' && document.getElementById('ktzServerPreviewVersion').textContent === '1.20.1'"))
@@ -165,6 +167,7 @@ async function test(){
     check('Sunlit Valley selection is saved and returns to home', await execute("ConfigManager.getSelectedServer() === 'sunlitvalley' && getCurrentView() === VIEWS.landing"))
     await execute("(async () => { onDistroRefresh(await DistroAPI.refreshDistributionOrFallback()) })()")
     await checkHeroBackground('sunlitvalley', 'Sunlit Valley after distribution refresh', sunlit.landingBackground)
+    await waitFor(`document.getElementById('ktzHeroName').textContent === ${JSON.stringify(sunlit.i18n[locale].name)}`)
     check('Sunlit Valley survives a refresh without being written to the shared server list',
         fs.readJsonSync(path.join(profile, 'config.json')).selectedServer === 'sunlitvalley' &&
         !fs.readJsonSync(path.join(profile, 'distribution_dev.json')).servers.some(server => server.id === 'sunlitvalley'))
